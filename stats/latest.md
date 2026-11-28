@@ -1,17 +1,17 @@
-# Zahlen – Stand 28.11.2026 18:08 (Europe/Berlin)
+# Zahlen – Stand 28.11.2026 21:10 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik G
-Posts gezählt: 80 · Views gesamt: 39.879 · Zuwachs 24 h: 622
+Posts gezählt: 80 · Views gesamt: 40.278 · Zuwachs 24 h: 644
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
-| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 2 | – | – | 0 |  |
-| 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 2 | – | – | 0 |  |
+| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 173 | – | – | 3 |  |
+| 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 208 | – | – | 0 |  |
 | 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 223 | 16 | 223 | 3 |  |
-| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.205 | 431 | 1.205 | 26 |  |
-| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 207 | 15 | 192 | 2 |  |
+| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.223 | 449 | 1.205 | 26 |  |
+| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 211 | 19 | 192 | 2 |  |
 | 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.004 | 139 | 865 | 9 |  |
 | 2026-11-25 | tiktok | GTA 6 radio debate: the radio is half of every G | 226 | 0 | 225 | 8 |  |
 | 2026-11-25 | youtube | GTA 6 Radio: On or Off? #shorts | 131 | 3 | 93 | 2 |  |
