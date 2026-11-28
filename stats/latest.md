@@ -1,18 +1,20 @@
-# Zahlen – Stand 28.11.2026 13:04 (Europe/Berlin)
+# Zahlen – Stand 28.11.2026 18:08 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik G
-Posts gezählt: 80 · Views gesamt: 40.396 · Zuwachs 24 h: 88
+Posts gezählt: 80 · Views gesamt: 39.879 · Zuwachs 24 h: 622
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
-| 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 222 | – | – | 3 |  |
-| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.177 | – | – | 24 |  |
-| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 196 | 4 | 192 | 2 |  |
-| 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.001 | 138 | 865 | 9 |  |
+| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 2 | – | – | 0 |  |
+| 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 2 | – | – | 0 |  |
+| 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 223 | 16 | 223 | 3 |  |
+| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.205 | 431 | 1.205 | 26 |  |
+| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 207 | 15 | 192 | 2 |  |
+| 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.004 | 139 | 865 | 9 |  |
 | 2026-11-25 | tiktok | GTA 6 radio debate: the radio is half of every G | 226 | 0 | 225 | 8 |  |
-| 2026-11-25 | youtube | GTA 6 Radio: On or Off? #shorts | 131 | 12 | 93 | 2 |  |
+| 2026-11-25 | youtube | GTA 6 Radio: On or Off? #shorts | 131 | 3 | 93 | 2 |  |
 | 2026-11-24 | tiktok | GTA 6 tips nobody asked for: close the guides an | 266 | 0 | 265 | 6 |  |
 | 2026-11-24 | youtube | GTA 6 Tip: Stop Using Guides #shorts | 324 | 1 | 318 | 3 |  |
 | 2026-11-23 | tiktok | GTA 6 map question: where in Leonida are you goi | 233 | 0 | 231 | 1 |  |
@@ -29,11 +31,9 @@ Posts gezählt: 80 · Views gesamt: 40.396 · Zuwachs 24 h: 88
 | 2026-11-19 | youtube | GTA 6 Is Finally Out #shorts | 55 | 0 | 37 | 0 |  |
 | 2026-11-19 | tiktok | GTA 6 release day is finally here after 13 years | 213 | 0 | 213 | 0 |  |
 | 2026-11-19 | youtube | Kai Cenat fights an alligator in GTA 6 #shorts | 6.574 | 0 | 2.963 | 47 | Kai Cenat GTA 6 |
-| 2026-11-19 | tiktok | Kai Cenat fights an alligator in GTA 6 and Flori | 242 | 0 | 241 | 2 | Kai Cenat GTA 6 |
-| 2026-11-19 | tiktok | Kai Cenat picks the paint job for his GTA 6 car  | 520 | 17 | 305 | 18 | Kai Cenat GTA 6 |
 
 ## Pusnik IRL
-Posts gezählt: 20 · Views gesamt: 5.821 · Zuwachs 24 h: 0
+Posts gezählt: 20 · Views gesamt: 5.822 · Zuwachs 24 h: 1
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Posts gezählt: 20 · Views gesamt: 5.821 · Zuwachs 24 h: 0
 | 2026-11-17 | tiktok | TJR finds out his car for the day has no automat | 691 | 0 | 691 | 6 | TJR |
 | 2026-11-17 | youtube | TJR Tests A $200K SUV 🚙 #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 | 2026-11-17 | tiktok | TJR puts a $200,000 SUV through one very importa | 718 | 0 | 717 | 7 | TJR |
-| 2026-11-16 | youtube | TJR's Brother Has No Idea 🤫 #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
+| 2026-11-16 | youtube | TJR's Brother Has No Idea 🤫 #TJR #shorts | 1 | 1 | 0 | 0 | TJR |
 | 2026-11-16 | tiktok | TJR's brother has no idea what is about to happe | 242 | 0 | 242 | 1 | TJR |
 | 2026-11-16 | youtube | TJR Swaps His Life For A Broke Car #shorts | 0 | 0 | 0 | 0 | TJR |
 | 2026-11-16 | tiktok | TJR swaps his life for a day and gets handed the | 253 | 0 | 252 | 4 | TJR |
@@ -61,8 +61,8 @@ Posts gezählt: 20 · Views gesamt: 5.821 · Zuwachs 24 h: 0
 ## Kampagnen
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
-| Kai Cenat GTA 6 | 8 | 11.823 | 6.574 | – |
-| TJR | 18 | 4.970 | 748 | 0 von 18 |
+| Kai Cenat GTA 6 | 8 | 11.830 | 6.574 | – |
+| TJR | 18 | 4.971 | 748 | 0 von 18 |
 | Warzone S1 | 6 | 1.480 | 252 | – |
 | MW4 DMZ | 3 | 779 | 277 | – |
 | JasonTheWeen | 2 | 851 | 849 | – |
