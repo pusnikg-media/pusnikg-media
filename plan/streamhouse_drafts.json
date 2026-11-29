@@ -7,7 +7,8 @@
    "clip": "sh3-000/A_pimp",
    "postId": "266cb01c-f37b-4239-9fa9-f93337857b0a",
    "format": "A",
-   "status": "entwurf"
+   "status": "entwurf",
+   "pruefung": "Tag @flyestmanonearth (JoJo im Ton genannt)"
   },
   {
    "datum": "2026-12-01",
@@ -15,7 +16,8 @@
    "clip": "sh3-000/B_london",
    "postId": "fd1b42f0-f891-4880-9f75-c2b4f55d0210",
    "format": "B",
-   "status": "entwurf"
+   "status": "entwurf",
+   "pruefung": "Meme, keine Namen"
   },
   {
    "datum": "2026-12-02",
@@ -23,7 +25,8 @@
    "clip": "sh3-000/A_respect",
    "postId": "2eb433d0-dfcb-4302-90f2-34655d2b36e6",
    "format": "A",
-   "status": "entwurf"
+   "status": "wartet auf Namen",
+   "pruefung": "Sprecherin im Pool unbekannt – Name vor den Titel + Tag, Steven bitte nennen"
   },
   {
    "datum": "2026-12-02",
@@ -31,7 +34,8 @@
    "clip": "sh3-002/B_drawers",
    "postId": "83767fc2-f75b-4e5b-a00e-45508932765f",
    "format": "B",
-   "status": "entwurf"
+   "status": "entwurf",
+   "pruefung": "Meme, keine Namen"
   },
   {
    "datum": "2026-12-03",
@@ -39,7 +43,8 @@
    "clip": "sh3-002/A_sky1",
    "postId": "a0b529e0-2fd4-472a-a1ab-cedb91855518",
    "format": "A",
-   "status": "entwurf"
+   "status": "entwurf",
+   "pruefung": "@bignoel_official (Einblendung), @djskyhighbaby (im Ton genannt)"
   },
   {
    "datum": "2026-12-03",
@@ -47,7 +52,8 @@
    "clip": "sh3-003/B_chatgpt",
    "postId": "85090b31-3e2e-44b8-9290-55cf291ed9c5",
    "format": "B",
-   "status": "entwurf"
+   "status": "entwurf",
+   "pruefung": "Meme, keine Namen"
   },
   {
    "datum": "2026-12-04",
@@ -55,7 +61,8 @@
    "clip": "sh3-000/A_follow",
    "postId": "bfa36b1b-07bb-476a-8bb5-7583e088800d",
    "format": "A",
-   "status": "entwurf"
+   "status": "wartet auf Namen",
+   "pruefung": "drei Personen auf dem Sofa unbekannt – Namen/Tags von Steven"
   },
   {
    "datum": "2026-12-04",
@@ -63,7 +70,8 @@
    "clip": "sh3-001/A_5k",
    "postId": "99566b23-9a87-498c-a385-e1e65bbb2bf6",
    "format": "A",
-   "status": "entwurf"
+   "status": "wartet auf Namen",
+   "pruefung": "Mann mit roter Mütze + Frau (Von Dutch) unbekannt – Namen/Tags von Steven"
   },
   {
    "datum": "2026-12-05",
@@ -71,7 +79,8 @@
    "clip": "sh3-003/A_winner",
    "postId": "68911944-54b4-4286-90e8-c5ab27685857",
    "format": "A",
-   "status": "entwurf"
+   "status": "entwurf",
+   "pruefung": "@kshiday (im Ton genannt); Host-Tag entfernt (nicht verifiziert)"
   },
   {
    "datum": "2026-12-05",
@@ -79,7 +88,8 @@
    "clip": "sh3-002/A_sky2",
    "postId": "03f63327-cb8b-4552-9dd2-ba1a693b44d7",
    "format": "A",
-   "status": "entwurf"
+   "status": "wartet auf Namen",
+   "pruefung": "Sprecherin vermutlich DJ SkyHigh Baby, NICHT verifiziert – Steven bestätigen"
   },
   {
    "datum": "2026-12-06",
@@ -87,7 +97,9 @@
    "clip": "sh3-001/A_sign",
    "postId": "edc94b7e-c574-4a32-a3a7-705aa55934ca",
    "format": "A",
-   "status": "entwurf"
+   "status": "verworfen",
+   "pruefung": "Untertitel unlesbar/falsche Angabe (Ethika, nicht CWE); Entwurf in vidIQ ungenutzt lassen"
   }
- ]
+ ],
+ "status_werte": "entwurf = Text steht, Namen ok, wartet auf Stevens Prüfung | wartet auf Namen | geprueft (nur diese dürfen bei Freigabe veröffentlicht werden) | verworfen. Neu gerenderte Clips (rev 2 vom 29.11. 13:xx) brauchen draft_update mit neuem Video."
 }

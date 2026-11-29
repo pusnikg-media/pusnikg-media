@@ -20,27 +20,30 @@
  "clips": [
   {
    "id": "A_sky1",
-   "a": 631.2,
-   "b": 653.5,
+   "a": 630.8,
+   "b": 653.2,
    "caption": "Noel Says DJ SkyHigh Baby Got PISSED Over One Extra Take 😳",
    "captions": true,
-   "cta": "Watch the full episode 3 on CWETV"
+   "cta": "Watch the full episode 3 on CWETV",
+   "rev": 2
   },
   {
    "id": "A_sky2",
    "a": 653.9,
-   "b": 669.4,
-   "caption": "DJ SkyHigh Baby Is NOT Letting The Studio Rules Slide 😤",
+   "b": 668.35,
+   "caption": "She Won't Let The Studio Rules Slide 😤",
    "captions": true,
-   "cta": "Episode 3 officially out now on chickenwrapent.com"
+   "cta": "Episode 3 officially out now on chickenwrapent.com",
+   "rev": 2
   },
   {
    "id": "B_drawers",
-   "a": 534.0,
+   "a": 538.1,
    "b": 553.2,
    "style": "mini",
    "caption": "When your \"best verse\" is a list of underwear needs 😭",
-   "cta": "Watch Streamhouse LA on CWETV"
+   "cta": "Watch Streamhouse LA on CWETV",
+   "rev": 2
   }
  ]
 }
