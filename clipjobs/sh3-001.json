@@ -3,5 +3,36 @@
  "source": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-001.mp4",
  "layout": "native",
  "min_len": 10,
- "fix": {}
+ "fix": {
+  "fuck": "f*ck",
+  "fucking": "f*cking",
+  "fucked": "f*cked",
+  "shit": "sh*t",
+  "bullshit": "bullsh*t",
+  "bitch": "b*tch",
+  "bitches": "b*tches",
+  "nigga": "n***a",
+  "niggas": "n***as",
+  "JoJo": "JoJo",
+  "Jojo": "JoJo",
+  "Chica": "Chica"
+ },
+ "clips": [
+  {
+   "id": "A_5k",
+   "a": 171.0,
+   "b": 192.4,
+   "caption": "Everybody Thinks They're Taking Home The $5K 💰",
+   "captions": true,
+   "cta": "Watch Streamhouse LA on CWETV"
+  },
+  {
+   "id": "A_sign",
+   "a": 476.4,
+   "b": 498.3,
+   "caption": "Signing The CWE Wall Like A SUPERSTAR 😭",
+   "captions": true,
+   "cta": "Download CWETV to watch the full episode"
+  }
+ ]
 }
