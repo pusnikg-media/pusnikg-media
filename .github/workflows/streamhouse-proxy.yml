@@ -24,33 +24,29 @@ jobs:
       DROPBOX_URL: ${{ vars.STREAMHOUSE_DROPBOX_URL || 'https://www.dropbox.com/scl/fo/68t49rqzcvuffntw3qmty/AIGR1wbsa9OSNZklG3imopQ?rlkey=ikq0idqs5qbd806xf9odg3d0b&dl=1' }}
       TAG: streamhouse-proxy
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4   # the repo is ~6 GB (Livewatch raw files): only the needed folders, no blobs of history
         with:
           ref: main
-      - name: Free disk
+          sparse-checkout: |
+            pipeline/streamhouse
+            plan
+          filter: blob:none
+      - name: Disk + ffmpeg
         run: |
-          df -h / /mnt | cat
-          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/lib/jvm /opt/az 2>/dev/null || true
-          sudo apt-get clean || true
-          df -h / /mnt | cat
+          df -h / | cat   # runner: one 145 GB disk, ~77 GB free (44 GB members + proxys fit without any cleanup)
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           ffmpeg -version | head -1
       - name: Probe (speed + format of the first 200 MB)
         if: inputs.mode == 'probe'
         run: |
-          mkdir -p /mnt/sh && sudo chown -R "$USER" /mnt/sh
           start=$(date +%s)
-          curl -sL --retry 3 "$DROPBOX_URL" | head -c 209715200 > /mnt/sh/head.bin || true
-          echo "200 MB in $(( $(date +%s) - start )) s"; ls -l /mnt/sh/head.bin
-          python3 - <<'PY'
-          import struct
-          d=open('/mnt/sh/head.bin','rb').read(); print(d[:4])
-          PY
+          curl -sL --retry 3 "$DROPBOX_URL" | head -c 1073741824 > /dev/null || true
+          echo "1 GB in $(( $(date +%s) - start )) s"
       - name: Download, split, encode, upload
         if: inputs.mode == 'run'
         run: |
           set -o pipefail
-          W=/mnt/sh; [ "$(df --output=avail -BG /mnt | tail -1 | tr -dc 0-9)" -ge 55 ] || W=/home/runner/sh
-          sudo mkdir -p "$W" && sudo chown -R "$USER" "$W"; echo "work dir $W"
+          W=/home/runner/sh; mkdir -p "$W"; echo "work dir $W"
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Streamhouse proxys" --notes "1080p proxy segments of Streamhouse LA (generated)" --prerelease
           ONLY=""; [ -n "${{ inputs.only }}" ] && ONLY="--only ${{ inputs.only }}"
           SKIP=""
@@ -60,12 +56,12 @@ jobs:
           fi
           start=$(date +%s)
           curl -sL --retry 5 --retry-all-errors "$DROPBOX_URL" | python3 pipeline/streamhouse/zipsplit.py "$W/members" $ONLY $SKIP
-          echo "download+split in $(( $(date +%s) - start )) s"; ls -l "$W/members"; df -h / /mnt | cat
+          echo "download+split in $(( $(date +%s) - start )) s"; ls -l "$W/members"; df -h / | cat
           python3 pipeline/streamhouse/proxy.py "$W/members" "$W/out" "$TAG" "${{ inputs.seg }}" "$W/streamhouse_proxys.json"
       - name: Commit manifest
         if: inputs.mode == 'run' && always()
         run: |
-          M=$(ls /mnt/sh/streamhouse_proxys.json /home/runner/sh/streamhouse_proxys.json 2>/dev/null | head -1); [ -n "$M" ] || exit 0
+          M=$(ls /home/runner/sh/streamhouse_proxys.json 2>/dev/null | head -1); [ -n "$M" ] || exit 0
           git config user.name "Pusnik G Bot"; git config user.email "bot@users.noreply.github.com"
           for i in 1 2 3 4 5; do
             git fetch -q --depth=1 origin main && git reset -q --hard origin/main || { sleep 5; continue; }
