@@ -1,10 +1,43 @@
 {
  "ok": true,
  "name": "sh3-003",
- "sig": "300ff5036715",
+ "sig": "785fa5947d9d",
  "attempts": 1,
  "source": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-003.mp4",
  "scan": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-003/scan/scan.json",
- "clips": [],
- "phase": "scanned"
+ "clips": [
+  {
+   "id": "A_winner",
+   "ok": true,
+   "seconds": 24.42,
+   "title": "K SHIDAY WINS THE BEST VERSE CHALLENGE 🏆",
+   "file": "sh3-003_A_winner.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-003/qa/sh3-003_A_winner.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "K Shiday WINS The Best Verse Challenge 🏆",
+   "sig": "aa9b982d5734",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-003/sh3-003_A_winner.mp4"
+  },
+  {
+   "id": "B_chatgpt",
+   "ok": true,
+   "seconds": 11.09,
+   "title": "5 MINUTES TO WRITE A VERSE AND CHATGPT I",
+   "file": "sh3-003_B_chatgpt.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-003/qa/sh3-003_B_chatgpt.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "5 minutes to write a verse and ChatGPT is down 😭",
+   "style": "mini",
+   "hints": [
+    "Mini-Text hat 10 Wörter – höchstens 5 (sonst style box nehmen)"
+   ],
+   "sig": "7154c4bd2a3a",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-003/sh3-003_B_chatgpt.mp4"
+  }
+ ],
+ "phase": "rendered"
 }
