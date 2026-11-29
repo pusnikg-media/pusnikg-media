@@ -173,7 +173,9 @@ def check_postplan(plan, names, konten, root=ROOT, warn=None):
         assert s["konto"] in konten, f"unbekanntes Konto: {s}"
         if s["kampagne"] not in names and warn is not None: warn.append(f"Kampagne '{s['kampagne']}' fehlt in plan/waechter.json (kampagnen) – Zeile ergänzen")
     for s in slots:
-        assert re.fullmatch(r"\d\d:\d\d", s["zeit"]) and s["zeit"] <= REAL["postzeit_ende"], f"nie nach 19:30: {s}"
+        # Ausnahme (Stevens Anweisung 19.11., team_state "KAI-CENAT-WACHE"): Livewatch-Clips der Kai-Wache bis 23.11. 00:30 ohne Zeitgrenze
+        kai_wache = s["kampagne"] == "Kai Cenat GTA 6" and "2026-11-19" <= s["datum"] <= "2026-11-22"
+        assert re.fullmatch(r"\d\d:\d\d", s["zeit"]) and (s["zeit"] <= REAL["postzeit_ende"] or kai_wache), f"nie nach 19:30: {s}"
         assert s["zeit"] != "18:00", "nie zur Short-Zeit"
     for k in {(s["konto"], s["datum"], s["zeit"]) for s in slots}:
         assert len({s["clip"] for s in plan if (s["konto"], s["datum"], s["zeit"]) == k}) == 1, f"zwei Clips im selben Slot: {k}"
@@ -181,7 +183,9 @@ def check_postplan(plan, names, konten, root=ROOT, warn=None):
     for konto in konten:                                                                                   # höchstens 2 pro Konto und Tag (ohne Ausnahme-Kampagnen)
         for d in {s["datum"] for s in slots}:
             assert sum(1 for s in slots if s["konto"] == konto and s["datum"] == d and s["kampagne"] not in caps) <= 2, (konto, d)
-            for kamp, mx in caps.items(): assert sum(1 for s in slots if s["konto"] == konto and s["datum"] == d and s["kampagne"] == kamp) <= mx, (konto, d, kamp)
+            for kamp, mx in caps.items():
+                if kamp == "Kai Cenat GTA 6" and "2026-11-19" <= d <= "2026-11-22": continue  # Kai-Wache-Ausnahme (siehe oben)
+                assert sum(1 for s in slots if s["konto"] == konto and s["datum"] == d and s["kampagne"] == kamp) <= mx, (konto, d, kamp)
     for s in plan:                                                                                          # gerendert? (fehlende Ergebnisdatei = nur Warnung)
         job, _, cid = s["clip"].partition("/"); f = os.path.join(root, "clips", job, "result.json")
         if os.path.exists(f) and cid and warn is not None and cid not in [c["id"] for c in json.load(open(f))["clips"]]: warn.append(f"{s['clip']} nicht in {job}/result.json")
