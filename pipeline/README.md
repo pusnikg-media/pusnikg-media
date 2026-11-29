@@ -123,3 +123,9 @@ Gerendert und Standbilder angesehen: ninja + nadeshot (Facecam rechts), tarik + 
 
 ## Clip-Regression (Fable-Nacht 16.11.2026) – `tests/clip_regression.py`
 Rendert native/native+captions/Hook/Sonderzeichen/full/full+track/framed/split/split-auto-ohne-Cam und eine Quelle ohne Ton auf einer synthetischen Quelle; Hash über dekodierte Frames und Ton, dazu Sync-Prüfung (Bild-/Tondauer < 0,1 s) und Frameanzahl. `python3 tests/clip_regression.py save VORHER` → Code ändern → `compare VORHER` (Exit 1 bei Abweichung). Im Repo: `tests/fixtures/clip_hashes.json` (Golden je ffmpeg-Build; auf fremdem Build prüft `test_clip_regression.py` nur die Struktur) und `python3 tests/clip_regression.py golden` zum Aktualisieren NACH bewusster Änderung. Dauer ca. 1 Min.
+
+## Streamhouse LA (seit 29.11.2026)
+- **Proxys:** Action `streamhouse-proxy` (`workflow_dispatch`: `mode` probe|run, `only`, `seg`, `new_only`) streamt die Dropbox-ZIP (44 GB, keine Range-Requests) durch `pipeline/streamhouse/zipsplit.py` (Stored-Members + Data-Descriptor, Test `tests/test_streamhouse_zipsplit.py`) auf Platte, `proxy.py` kodiert 1080p-Segmente à 840 s (CRF 26) und lädt sie sofort als Release-Assets `streamhouse-proxy` hoch (`sh-ep<N>-<nnn>.mp4`); Manifest `plan/streamhouse_proxys.json`. Nur die Ordner `pipeline/streamhouse` + `plan` werden ausgecheckt (Repo ~6 GB).
+- **Neue Folge:** `streamhouse-watch` (alle 3 h) vergleicht per HEAD die ZIP-Größe (`plan/streamhouse_dropbox.json`) und startet bei Änderung `streamhouse-proxy` mit `new_only=true`.
+- **Clipfabrik v8:** Clip-Feld `cta` (kleine weiße Zeile unter dem Bild). Format A = `layout: native` + `caption` (Titelkasten) + `captions: true` + `cta`; Format B = `native` + `style: mini` + `caption` + `cta`. Vorgaben: `plan/streamhouse.json`; Stand: `claude/streamhouse-stand.md`.
+- **Reflab-Gruppen:** `plan/reflab.json` → `gruppen.<name>`; `python3 pipeline/reflab/reflab.py run . <name>` schreibt `refs/<name>/`.

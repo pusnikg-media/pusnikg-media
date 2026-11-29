@@ -12,7 +12,7 @@ SCHRITT 0 – LESEN (jeweils `?t=$(date +%s)` anhängen, Basis `https://raw.gith
 1. `stats/alerts.md` (Wächter; `stand_utc` älter als 15 h = Wächter tot; offene Probleme zu Streamhouse zuerst melden).
 2. `plan/team_state.md` – steht dort die Zeile **„Streamhouse: FREI“**, darfst du veröffentlichen. Steht sie NICHT dort: nur Entwürfe (siehe Schritt 5), nie `vidiq_social_post_publish`.
 3. `plan/streamhouse.json` (Regeln, Cast + Handles, CTAs, Formate, Hashtags, TikTok-Einstellungen, Postregeln) – verbindlich.
-4. `claude/streamhouse-stand.md` – nur wenn dort die Zeile „AGENT-ÜBERNAHME: JA“ steht, arbeitest du; sonst beende ohne Nachricht (Stevens Chat-Session liefert den ersten Schwung und trägt die Übergabe ein).
+4. `plan/streamhouse_drafts.json` (bereits angelegte Entwürfe mit postId – nicht doppelt anlegen; beim Veröffentlichen diese postIds nehmen, `vidiq_social_post_draft_get` für die aktuelle revision) und `claude/streamhouse-stand.md` – nur wenn dort die Zeile „AGENT-ÜBERNAHME: JA“ steht, arbeitest du; sonst beende ohne Nachricht (Stevens Chat-Session liefert den ersten Schwung und trägt die Übergabe ein).
 5. `plan/streamhouse_proxys.json` (Episoden → Segmente mit `url`, `start` in s; Segmentlänge `seg_seconds`) und `plan/streamhouse_dropbox.json` (`neu: true` = neue Folge ist da, Proxys werden gerade gebaut: dann in diesem Lauf nur melden „neue Folge, Proxys kommen“, nicht rendern; montags/dienstags besonders darauf achten).
 6. `claude/streamhouse-analyse.md` (was bei uns läuft) und – wenn vorhanden – `refs/streamhouse/report.json` + `plan/streamhouse.json` → `formate` (Vorbilder-Erkenntnisse).
 

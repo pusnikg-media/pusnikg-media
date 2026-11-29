@@ -1,0 +1,93 @@
+{
+ "note": "vidIQ-ENTWUERFE fuer Pusnik IRL (IG + TikTok + YouTube), Stand 29.11.2026. NICHTS veroeffentlicht/eingeplant. publishAt = nur geplante Zeit (Berlin, Winterzeit). Veroeffentlichen NUR bei 'Streamhouse: FREI' in plan/team_state.md: vidiq_social_post_draft_get(postId) -> revision -> vidiq_social_post_publish; bei spaeterem Start Zeiten per vidiq_social_post_draft_update verschieben (publishAt je Ziel). Danach postplan.json-Eintrag je Clip (kampagne 'Streamhouse LA').",
+ "drafts": [
+  {
+   "datum": "2026-12-01",
+   "zeit": "15:00",
+   "clip": "sh3-000/A_pimp",
+   "postId": "266cb01c-f37b-4239-9fa9-f93337857b0a",
+   "format": "A",
+   "status": "entwurf"
+  },
+  {
+   "datum": "2026-12-01",
+   "zeit": "19:00",
+   "clip": "sh3-000/B_london",
+   "postId": "fd1b42f0-f891-4880-9f75-c2b4f55d0210",
+   "format": "B",
+   "status": "entwurf"
+  },
+  {
+   "datum": "2026-12-02",
+   "zeit": "15:00",
+   "clip": "sh3-000/A_respect",
+   "postId": "2eb433d0-dfcb-4302-90f2-34655d2b36e6",
+   "format": "A",
+   "status": "entwurf"
+  },
+  {
+   "datum": "2026-12-02",
+   "zeit": "19:00",
+   "clip": "sh3-002/B_drawers",
+   "postId": "83767fc2-f75b-4e5b-a00e-45508932765f",
+   "format": "B",
+   "status": "entwurf"
+  },
+  {
+   "datum": "2026-12-03",
+   "zeit": "15:00",
+   "clip": "sh3-002/A_sky1",
+   "postId": "a0b529e0-2fd4-472a-a1ab-cedb91855518",
+   "format": "A",
+   "status": "entwurf"
+  },
+  {
+   "datum": "2026-12-03",
+   "zeit": "19:00",
+   "clip": "sh3-003/B_chatgpt",
+   "postId": "85090b31-3e2e-44b8-9290-55cf291ed9c5",
+   "format": "B",
+   "status": "entwurf"
+  },
+  {
+   "datum": "2026-12-04",
+   "zeit": "15:00",
+   "clip": "sh3-000/A_follow",
+   "postId": "bfa36b1b-07bb-476a-8bb5-7583e088800d",
+   "format": "A",
+   "status": "entwurf"
+  },
+  {
+   "datum": "2026-12-04",
+   "zeit": "19:00",
+   "clip": "sh3-001/A_5k",
+   "postId": "99566b23-9a87-498c-a385-e1e65bbb2bf6",
+   "format": "A",
+   "status": "entwurf"
+  },
+  {
+   "datum": "2026-12-05",
+   "zeit": "15:00",
+   "clip": "sh3-003/A_winner",
+   "postId": "68911944-54b4-4286-90e8-c5ab27685857",
+   "format": "A",
+   "status": "entwurf"
+  },
+  {
+   "datum": "2026-12-05",
+   "zeit": "19:00",
+   "clip": "sh3-002/A_sky2",
+   "postId": "03f63327-cb8b-4552-9dd2-ba1a693b44d7",
+   "format": "A",
+   "status": "entwurf"
+  },
+  {
+   "datum": "2026-12-06",
+   "zeit": "15:00",
+   "clip": "sh3-001/A_sign",
+   "postId": "edc94b7e-c574-4a32-a3a7-705aa55934ca",
+   "format": "A",
+   "status": "entwurf"
+  }
+ ]
+}
