@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "log": [
+  "ˈɑːkstɑːɹ hɐz ˈoʊnli ɹᵻlˈiːst ɪɾ ˌɔn plˈeɪ stˈeɪʃən fˈaɪv ænd ˈɛksbˈɑːks sˈɪɹiz ˈɛks ænd ˈɛs.\n2: 3.55s  pˌiːsˈiː plˈeɪɚz, ɑːɹ juː wˈeɪɾɪŋ ɔːɹ bˈaɪɪŋ ɐ kˈɑːnsoʊl?\n3: 2.38s  fˈɑːloʊ fɔːɹ mˈoːɹ dʒˌiːtˌiːˈeɪ sˈɪks.\nTTS_OK 4 lines 14.95s\n\u001b[0;93m2026-11-29 07:02:34.073926197 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+  "PREFLIGHT_OK 4 lines, 10 shots, 16.21 s\nGTA@0.24 6@0.61 is@1.23 out,@1.39 but@1.83 not@1.90 on@2.10 PC.@2.25\nRockstar@0.23 has@0.83 only@1.09 released@1.31 it@1.71 on@2.01 PlayStation@2.17 five@2.41 and@3.28 Xbox@3.50 Series@3.74 X@4.38 and@4.70 S.@4.90\nPC@0.23 players,@0.58 are@1.47 you@1.49 waiting@1.61 or@1.86 buying@2.15 a@2.38 console?@2.58\nFollow@0.24 for@0.68 more@0.88 GTA@1.04 6.@1.23\nWORDS_OK 4 lines\n\nTOTAL 16.21 shots 10 captions 11\nRENDER_OK /home/runner/work_pusnikg-2026-11-29-pc-ai-tt/pusnikg-2026-11-29-pc-ai-tt.mp4 16.21s",
+  "QA_OK 16.21s -14.4 LUFS frames: /home/runner/work_pusnikg-2026-11-29-pc-ai-tt/pusnikg-2026-11-29-pc-ai-tt_qa_0.png /home/runner/work_pusnikg-2026-11-29-pc-ai-tt/pusnikg-2026-11-29-pc-ai-tt_qa_mid.png /home/runner/work_pusnikg-2026-11-29-pc-ai-tt/pusnikg-2026-11-29-pc-ai-tt_qa_end.png"
+ ],
+ "renderer": "v3 HyperFrames",
+ "seconds": 16.21,
+ "music": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus02.m4a",
+ "urls": {
+  "video": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/pusnikg-2026-11-29-pc-ai-tt.mp4",
+  "pngs": [
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-11-29-pc-ai-tt_qa_0.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-11-29-pc-ai-tt_qa_mid.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-11-29-pc-ai-tt_qa_end.png"
+  ]
+ },
+ "name": "pusnikg-2026-11-29-pc-ai-tt",
+ "attempts": 1
+}
