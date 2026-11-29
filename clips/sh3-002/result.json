@@ -1,7 +1,7 @@
 {
  "ok": true,
  "name": "sh3-002",
- "sig": "096d1b1a4d34",
+ "sig": "7dd99f3fbe1e",
  "attempts": 1,
  "source": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-002.mp4",
  "scan": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/scan/scan.json",
@@ -9,7 +9,7 @@
   {
    "id": "A_sky1",
    "ok": true,
-   "seconds": 22.59,
+   "seconds": 23.04,
    "title": "NOEL SAYS DJ SKYHIGH BABY GOT PISSED OVE",
    "file": "sh3-002_A_sky1.mp4",
    "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/qa/sh3-002_A_sky1.jpg",
@@ -20,30 +20,27 @@
    "hints": [
     "Kontextsatz hat 11 Wörter – auf höchstens 8 kürzen (Name, Pointe, Emoji)"
    ],
-   "sig": "c8f7c1aa6c62",
+   "sig": "267b2589f3dc",
    "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/sh3-002_A_sky1.mp4"
   },
   {
    "id": "A_sky2",
    "ok": true,
-   "seconds": 15.5,
-   "title": "DJ SKYHIGH BABY IS NOT LETTING THE STUDI",
+   "seconds": 14.46,
+   "title": "SHE WON'T LET THE STUDIO RULES SLIDE 😤",
    "file": "sh3-002_A_sky2.mp4",
    "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/qa/sh3-002_A_sky2.jpg",
    "layout": "native",
    "tracked": false,
    "punches": 0,
-   "caption": "DJ SkyHigh Baby Is NOT Letting The Studio Rules Slide 😤",
-   "hints": [
-    "Kontextsatz hat 10 Wörter – auf höchstens 8 kürzen (Name, Pointe, Emoji)"
-   ],
-   "sig": "5542b0d54ab8",
+   "caption": "She Won't Let The Studio Rules Slide 😤",
+   "sig": "6d24bbab4873",
    "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/sh3-002_A_sky2.mp4"
   },
   {
    "id": "B_drawers",
    "ok": true,
-   "seconds": 19.33,
+   "seconds": 15.12,
    "title": "WHEN YOUR \"BEST VERSE\" IS A LIST OF UNDE",
    "file": "sh3-002_B_drawers.mp4",
    "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/qa/sh3-002_B_drawers.jpg",
@@ -55,7 +52,7 @@
    "hints": [
     "Mini-Text hat 10 Wörter – höchstens 5 (sonst style box nehmen)"
    ],
-   "sig": "68eb0867b957",
+   "sig": "b3c462e11520",
    "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/sh3-002_B_drawers.mp4"
   }
  ],
