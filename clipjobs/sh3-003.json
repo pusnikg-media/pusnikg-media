@@ -15,7 +15,9 @@
   "niggas": "n***as",
   "JoJo": "JoJo",
   "Jojo": "JoJo",
-  "Chica": "Chica"
+  "Chica": "Chica",
+  "Keisha": "K",
+  "Day": "Shiday"
  },
  "clips": [
   {
@@ -24,15 +26,17 @@
    "b": 621.0,
    "caption": "K Shiday WINS The Best Verse Challenge 🏆",
    "captions": true,
-   "cta": "Download CWETV to watch the full episode"
+   "cta": "Download CWETV to watch the full episode",
+   "rev": 2
   },
   {
    "id": "B_chatgpt",
    "a": 44.0,
    "b": 55.2,
    "style": "mini",
-   "caption": "5 minutes to write a verse and ChatGPT is down 😭",
-   "cta": "Watch the full episode 3 on CWETV"
+   "caption": "5 min to write a verse, ChatGPT is down 😭",
+   "cta": "Watch the full episode 3 on CWETV",
+   "rev": 2
   }
  ]
 }
