@@ -1,16 +1,16 @@
-# Zahlen – Stand 29.11.2026 12:22 (Europe/Berlin)
+# Zahlen – Stand 29.11.2026 13:06 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik G
-Posts gezählt: 80 · Views gesamt: 40.431 · Zuwachs 24 h: 115
+Posts gezählt: 80 · Views gesamt: 40.429 · Zuwachs 24 h: 113
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
 | 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 226 | – | – | 3 |  |
 | 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 265 | – | – | 0 |  |
 | 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 229 | 7 | 223 | 3 |  |
-| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.251 | 74 | 1.205 | 26 |  |
+| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.248 | 71 | 1.205 | 26 |  |
 | 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 217 | 21 | 192 | 2 |  |
 | 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.004 | 3 | 865 | 9 |  |
 | 2026-11-25 | tiktok | GTA 6 radio debate: the radio is half of every G | 226 | 0 | 225 | 8 |  |
@@ -61,7 +61,7 @@ Posts gezählt: 20 · Views gesamt: 5.822 · Zuwachs 24 h: 1
 ## Kampagnen
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
-| Kai Cenat GTA 6 | 8 | 11.832 | 6.574 | – |
+| Kai Cenat GTA 6 | 8 | 11.833 | 6.574 | – |
 | TJR | 18 | 4.971 | 748 | 0 von 18 |
 | Warzone S1 | 6 | 1.480 | 252 | – |
 | MW4 DMZ | 3 | 779 | 277 | – |
