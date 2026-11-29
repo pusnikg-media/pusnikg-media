@@ -1,0 +1,56 @@
+# Streamhouse LA: schaut alle 3 h per HEAD (0 Traffic), ob sich die Dropbox-ZIP veraendert hat (neue Folge, i.d.R. Mo 18:00 US = Di ca. 02:00 UTC).
+# Aenderung -> plan/streamhouse_dropbox.json (neu: true) + Proxy-Lauf nur fuer die neue Folge (streamhouse-proxy, new_only).
+name: streamhouse-watch
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: streamhouse-watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      DROPBOX_URL: ${{ vars.STREAMHOUSE_DROPBOX_URL || 'https://www.dropbox.com/scl/fo/68t49rqzcvuffntw3qmty/AIGR1wbsa9OSNZklG3imopQ?rlkey=ikq0idqs5qbd806xf9odg3d0b&dl=1' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check size
+        run: |
+          size=$(curl -sIL --retry 3 "$DROPBOX_URL" | tr -d '\r' | awk 'tolower($1)=="content-length:"{v=$2} END{print v}')
+          echo "size=$size"
+          [ -n "$size" ] && [ "$size" -gt 1000000 ] || { echo "no size - skipped"; exit 0; }
+          python3 - "$size" <<'PY'
+          import json, os, sys, time
+          size = int(sys.argv[1]); p = "plan/streamhouse_dropbox.json"
+          d = json.load(open(p)) if os.path.exists(p) else {}
+          now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+          changed = bool(d.get("known_size")) and d["known_size"] != size
+          first = not d.get("known_size")
+          if first: d.update(known_size=size, baseline=now)  # first run: the 3 episodes already processed = baseline
+          if changed: d.update(neu=True, neu_seit=now, vorher=d["known_size"], known_size=size)
+          d["size"] = size
+          if first or changed: open(p, "w").write(json.dumps(d, indent=1))  # status file only changes on news (no hourly commits)
+          open(os.environ["GITHUB_ENV"], "a").write(f"CHANGED={'1' if changed else '0'}\n")
+          PY
+      - name: Publish status
+        run: |
+          git config user.name "Pusnik G Bot"; git config user.email "bot@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            [ -f plan/streamhouse_dropbox.json ] || exit 0
+            cp plan/streamhouse_dropbox.json /home/runner/sd.json
+            git fetch -q --depth=1 origin main && git reset -q --hard origin/main || { sleep 5; continue; }
+            cp /home/runner/sd.json plan/streamhouse_dropbox.json
+            git add plan/streamhouse_dropbox.json; git diff --cached --quiet && break
+            git add plan/streamhouse_dropbox.json; git commit -q -m "streamhouse: dropbox status" && git push -q origin HEAD:main && break; sleep 8
+          done
+      - name: New episode -> proxys
+        if: env.CHANGED == '1'
+        run: gh workflow run streamhouse-proxy.yml -f mode=run -f new_only=true

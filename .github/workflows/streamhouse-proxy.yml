@@ -9,6 +9,7 @@ on:
       mode: {description: "probe or run", default: "probe"}
       only: {description: "member numbers to keep, e.g. 2,3 (empty = all)", default: ""}
       seg: {description: "segment length in s", default: "840"}
+      new_only: {description: "true = skip episodes already listed in plan/streamhouse_proxys.json (new episode)", default: "false"}
 permissions:
   contents: write
 concurrency:
@@ -52,8 +53,13 @@ jobs:
           sudo mkdir -p "$W" && sudo chown -R "$USER" "$W"; echo "work dir $W"
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Streamhouse proxys" --notes "1080p proxy segments of Streamhouse LA (generated)" --prerelease
           ONLY=""; [ -n "${{ inputs.only }}" ] && ONLY="--only ${{ inputs.only }}"
+          SKIP=""
+          if [ "${{ inputs.new_only }}" = "true" ] && [ -f plan/streamhouse_proxys.json ]; then
+            python3 -c "import json;[print(e['source_name']) for e in json.load(open('plan/streamhouse_proxys.json'))['episodes'] if e['segments']]" > "$W/skip.txt"
+            SKIP="--skip-file $W/skip.txt"; cat "$W/skip.txt"
+          fi
           start=$(date +%s)
-          curl -sL --retry 5 --retry-all-errors "$DROPBOX_URL" | python3 pipeline/streamhouse/zipsplit.py "$W/members" $ONLY
+          curl -sL --retry 5 --retry-all-errors "$DROPBOX_URL" | python3 pipeline/streamhouse/zipsplit.py "$W/members" $ONLY $SKIP
           echo "download+split in $(( $(date +%s) - start )) s"; ls -l "$W/members"; df -h / /mnt | cat
           python3 pipeline/streamhouse/proxy.py "$W/members" "$W/out" "$TAG" "${{ inputs.seg }}" "$W/streamhouse_proxys.json"
       - name: Commit manifest
@@ -64,6 +70,13 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q --depth=1 origin main && git reset -q --hard origin/main || { sleep 5; continue; }
             cp "$M" plan/streamhouse_proxys.json
-            git add plan/streamhouse_proxys.json; git diff --cached --quiet && break
+            python3 - <<'PY'
+          import json, os
+          p = "plan/streamhouse_dropbox.json"
+          if os.path.exists(p):
+              d = json.load(open(p))
+              if d.get("neu"): d.update(neu=False); open(p, "w").write(json.dumps(d, indent=1))
+          PY
+            git add plan/streamhouse_proxys.json plan/streamhouse_dropbox.json; git diff --cached --quiet && break
             git commit -q -m "streamhouse: proxys" && git push -q origin HEAD:main && break; sleep 8
           done

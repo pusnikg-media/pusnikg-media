@@ -70,6 +70,13 @@ def main():
     members.sort(key=ep_num, reverse=True)
     os.makedirs(work, exist_ok=True)
     manifest = {"updated": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "tag": tag, "seg_seconds": seg, "episodes": []}
+    old = os.environ.get("PROXY_MANIFEST", "plan/streamhouse_proxys.json")  # keep episodes from earlier runs (new-episode runs only add)
+    done = set()
+    if os.path.exists(old):
+        try: manifest["episodes"] = [e for e in json.load(open(old)).get("episodes", []) if e.get("segments")]
+        except Exception: pass
+    for m in members: done.add(ep_num(m))
+    manifest["episodes"] = [e for e in manifest["episodes"] if e["ep"] not in done]
     for m in members:
         ep = ep_num(m); pr = probe(m["path"])
         info = {"ep": ep, "source_name": m["name"], "source": pr, "segments": []}

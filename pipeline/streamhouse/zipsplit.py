@@ -1,6 +1,6 @@
 """Streaming ZIP splitter for Dropbox folder downloads (stored members + data descriptors, zip64, NO range requests).
 
-  curl -L <dropbox ...dl=1> | python3 zipsplit.py OUTDIR [--only 1,3] [--list]
+  curl -L <dropbox ...dl=1> | python3 zipsplit.py OUTDIR [--only 1,3] [--skip-file names.txt]
 
 Dropbox streams "STREAM HOUSE LA EP1.mp4" as stored (method 0) with flag 8 and zero sizes in the local header,
 so the end of a member is only known from the data descriptor that follows it.  A descriptor candidate (PK\\x07\\x08)
@@ -51,7 +51,7 @@ def find_end(b, n, eof):
         s = p + 1
 
 
-def read_zip(f, outdir, only=None, log=print):
+def read_zip(f, outdir, only=None, log=print, skip_names=()):
     """Split the stream. Returns [{"idx", "name", "size", "path"|None}] (idx counts files, not directories)."""
     r, members, idx = Reader(f), [], 0
     while True:
@@ -62,7 +62,7 @@ def read_zip(f, outdir, only=None, log=print):
         name = r.take(nl).decode("utf-8", "replace"); r.take(el)
         isdir = name.endswith("/")
         if not isdir: idx += 1
-        want = not isdir and (only is None or idx in only)
+        want = not isdir and (only is None or idx in only) and name not in skip_names  # skip_names: episodes that already have proxys
         path = os.path.join(outdir, f"{idx:02d}_{safe(name)}") if want else None
         out = open(path, "wb") if want else None
         n, c = 0, 0
@@ -110,5 +110,8 @@ if __name__ == "__main__":
     outdir = a[0]
     os.makedirs(outdir, exist_ok=True)
     import json
-    res = read_zip(sys.stdin.buffer, outdir, only, log=lambda s: print(s, flush=True))
+    skip = set()
+    if "--skip-file" in a:  # one member name per line (already encoded episodes)
+        skip = {l.strip() for l in open(a[a.index("--skip-file") + 1], encoding="utf-8") if l.strip()}
+    res = read_zip(sys.stdin.buffer, outdir, only, log=lambda s: print(s, flush=True), skip_names=skip)
     json.dump(res, open(os.path.join(outdir, "members.json"), "w"), indent=1)

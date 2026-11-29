@@ -45,3 +45,9 @@ def test_only(tmp_path):
     z = build([("a.mp4", b"x" * 1000), ("b.mp4", b"y" * 2000)])
     res = zipsplit.read_zip(io.BytesIO(z), str(tmp_path), {2}, log=lambda s: None)
     assert res[0]["path"] is None and open(res[1]["path"], "rb").read() == b"y" * 2000
+
+
+def test_skip_names(tmp_path):
+    z = build([("EP1.mp4", b"x" * 1000), ("EP2.mp4", b"y" * 2000)])
+    res = zipsplit.read_zip(io.BytesIO(z), str(tmp_path), None, log=lambda s: None, skip_names={"EP1.mp4"})
+    assert [m["path"] is None for m in res] == [True, False]
