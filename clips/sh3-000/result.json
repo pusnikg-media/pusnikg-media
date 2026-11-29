@@ -1,10 +1,68 @@
 {
  "ok": true,
  "name": "sh3-000",
- "sig": "0d068418cc83",
+ "sig": "595b45a86f0e",
  "attempts": 1,
  "source": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-000.mp4",
  "scan": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/scan/scan.json",
- "clips": [],
- "phase": "scanned"
+ "clips": [
+  {
+   "id": "A_pimp",
+   "ok": true,
+   "seconds": 20.88,
+   "title": "JOJO'S PIMP SKIT HAS HER QUESTIONING HER",
+   "file": "sh3-000_A_pimp.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/qa/sh3-000_A_pimp.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "JoJo's Pimp Skit Has Her Questioning Her CRUSH 😭",
+   "sig": "99adfa84e743",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/sh3-000_A_pimp.mp4"
+  },
+  {
+   "id": "A_respect",
+   "ok": true,
+   "seconds": 15.42,
+   "title": "SHE'D RATHER FIGHT FOR RESPECT THAN OVER",
+   "file": "sh3-000_A_respect.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/qa/sh3-000_A_respect.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "She'd Rather Fight For RESPECT Than Over A Man 😳",
+   "sig": "de146dee4f80",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/sh3-000_A_respect.mp4"
+  },
+  {
+   "id": "A_follow",
+   "ok": true,
+   "seconds": 23.81,
+   "title": "WHO FOLLOWED WHO FIRST ON INSTAGRAM?! 😳",
+   "file": "sh3-000_A_follow.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/qa/sh3-000_A_follow.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "Who Followed Who FIRST On Instagram?! 😳",
+   "sig": "f83eb6c81343",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/sh3-000_A_follow.mp4"
+  },
+  {
+   "id": "B_london",
+   "ok": true,
+   "seconds": 17.55,
+   "title": "\"FROM LONDON\" WITH AN LA ACCENT 😭",
+   "file": "sh3-000_B_london.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/qa/sh3-000_B_london.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "\"From London\" with an LA accent 😭",
+   "style": "mini",
+   "sig": "8688be9a32b3",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/sh3-000_B_london.mp4"
+  }
+ ],
+ "phase": "rendered"
 }
