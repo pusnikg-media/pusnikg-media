@@ -3,5 +3,36 @@
  "source": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-003.mp4",
  "layout": "native",
  "min_len": 10,
- "fix": {}
+ "fix": {
+  "fuck": "f*ck",
+  "fucking": "f*cking",
+  "fucked": "f*cked",
+  "shit": "sh*t",
+  "bullshit": "bullsh*t",
+  "bitch": "b*tch",
+  "bitches": "b*tches",
+  "nigga": "n***a",
+  "niggas": "n***as",
+  "JoJo": "JoJo",
+  "Jojo": "JoJo",
+  "Chica": "Chica"
+ },
+ "clips": [
+  {
+   "id": "A_winner",
+   "a": 596.6,
+   "b": 621.0,
+   "caption": "K Shiday WINS The Best Verse Challenge 🏆",
+   "captions": true,
+   "cta": "Download CWETV to watch the full episode"
+  },
+  {
+   "id": "B_chatgpt",
+   "a": 44.0,
+   "b": 55.2,
+   "style": "mini",
+   "caption": "5 minutes to write a verse and ChatGPT is down 😭",
+   "cta": "Watch the full episode 3 on CWETV"
+  }
+ ]
 }
