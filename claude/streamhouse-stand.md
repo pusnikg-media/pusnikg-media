@@ -21,13 +21,13 @@ Vorgeschlagene Slots (Berlin, ab Di 1.12.; 2/Tag, 4 h Abstand, nie 18:00, vor 19
 | Mi 2.12. 15:00 | sh3-000/A_respect | A | She'd Rather Fight For RESPECT Than Over A Man 😳 | **wartet auf Namen** (Sprecherin unbekannt) |
 | Mi 2.12. 19:00 | sh3-002/B_drawers | B | When your "best verse" is a list of underwear needs 😭 | Entwurf |
 | Do 3.12. 15:00 | sh3-002/A_sky1 | A | Noel Says DJ SkyHigh Baby Got PISSED Over One Extra Take 😳 | Entwurf; @bignoel_official (Einblendung), @djskyhighbaby (im Ton) |
-| Do 3.12. 19:00 | sh3-003/B_chatgpt | B | 5 min to write a verse, ChatGPT is down 😭 | Entwurf |
+| Do 3.12. 19:00 | sh3-003/B_chatgpt | B | 5 min to write a verse, ChatGPT is down 😭 | Entwurf; @bignoel_official (Einblendung im Clip) |
 | Fr 4.12. 15:00 | sh3-000/A_follow | A | Who Followed Who FIRST On Instagram?! 😳 | **wartet auf Namen** (3 Personen unbekannt) |
 | Fr 4.12. 19:00 | sh3-001/A_5k | A | Everybody Thinks They're Taking Home The $5K 💰 | **wartet auf Namen** (Mann rote Mütze + Frau unbekannt) |
 | Sa 5.12. 15:00 | sh3-003/A_winner | A | K Shiday WINS The Best Verse Challenge 🏆 | Entwurf; @kshiday (im Ton) |
 | Sa 5.12. 19:00 | sh3-002/A_sky2 | A | She Won't Let The Studio Rules Slide 😤 | **wartet auf Namen** (vermutlich DJ SkyHigh Baby, nicht verifiziert) |
 Verworfen: sh3-001/A_sign (Untertitel unlesbar, falsche Angabe) – Entwurf in vidIQ ungenutzt lassen.
-Folge: Die Quelldatei heißt „STREAM HOUSE LA EP3 MASTERver2.mp4“ (4K, 54 min). Ob Folge 3 schon draußen ist (soll Mo 30.11. 18:00 US erscheinen), ist unbekannt → frühester Post Di 1.12. 15:00; Stevens erster Check: „Ist Folge 3 draußen?“ (5 Clips nennen „Episode 3 out now / full episode 3“). Kommt Folge 4 (Dropbox-Größe ändert sich), gilt für neue Clips die neue Folge.
+Folge: Die Quelldatei heißt „STREAM HOUSE LA EP3 MASTERver2.mp4“ (4K, 54 min). Ob Folge 3 schon draußen ist (soll Mo 30.11. 18:00 US erscheinen), ist unbekannt → frühester Post Di 1.12. 15:00; Stevens erster Check: „Ist Folge 3 draußen?“ (5 Clips nennen „Episode 3 out now / full episode 3“). Kommt Folge 4 (Dropbox-Größe ändert sich), gilt für neue Clips die neue Folge; ob die EP3-Entwürfe dann noch rausgehen, entscheidet Steven.
 Zensur: Schimpfwörter in Untertiteln per `fix` (f*ck, sh*t, b*tch); Clips mit dem N-Wort wurden NICHT gewählt.
 
 ## Was Steven von Hand tun muss
