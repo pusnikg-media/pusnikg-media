@@ -1,17 +1,36 @@
 {
  "note": "Streamhouse LA (CWETV / Chicken Wrap Entertainment) - Vorgaben fuer Clipfabrik-Jobs und Clipping-Agent. Stand 29.11.2026. Kurzfassung der Kampagnenregeln (claude/streamhouse-kampagne.md liegt nicht im Repo). Stil-Erkenntnisse: claude/streamhouse-analyse.md + refs/streamhouse/report.json (Reflab-Gruppe).",
  "konto": "Pusnik IRL",
- "plattformen": ["tiktok", "instagram", "youtube"],
+ "plattformen": [
+  "tiktok",
+  "instagram",
+  "youtube"
+ ],
  "quelle": {
   "proxys": "plan/streamhouse_proxys.json (Release streamhouse-proxy, 1080p, Segmente 14 min)",
   "regel": "Posts nur aus der AKTUELLEN Folge (hoechste EP-Nummer). Neue Folge jeden Montag 18:00 US (Di ca. 02:00 UTC); streamhouse-watch erkennt sie ueber die ZIP-Groesse und stoesst die Proxys an. Jobname pro Segment: sh<ep>-<nnn> (z.B. sh3-004)."
  },
  "cast": {
-  "Morgan Westbrooks": "@morgandwestbrooks", "India Love": "@indialove", "Casanova": "@one_cnova", "DJ SkyHigh Baby": "@djskyhighbaby",
-  "Michaela": "@sheismichaela", "Phee": "@romanaceanddancepole", "Island Boi": "@islandboij242", "Castro \"CJ\" Dean": "@cjkilla",
-  "Lyricc": "@assistanttothestarz", "Vegas Ky": "@vegas_ky", "Jojo": "@flyestmanonearth", "D Mac": "@mrmacster9", "Chica": "@chicachicaduhhh_",
-  "K Shiday": "@kshiday", "Noel": "@bignoel_official", "Diamond The Body": "@DiamondTheBodyy", "Tru Carr": "@trucarr_", "EKE": "@eke.thename",
-  "Speedy": "@speedy1808", "Conrad": "@boutabag_rad"
+  "Morgan Westbrooks": "@morgandwestbrooks",
+  "India Love": "@indialove",
+  "Casanova": "@one_cnova",
+  "DJ SkyHigh Baby": "@djskyhighbaby",
+  "Michaela": "@sheismichaela",
+  "Phee": "@romanaceanddancepole",
+  "Island Boi": "@islandboij242",
+  "Castro \"CJ\" Dean": "@cjkilla",
+  "Lyricc": "@assistanttothestarz",
+  "Vegas Ky": "@vegas_ky",
+  "Jojo": "@flyestmanonearth",
+  "D Mac": "@mrmacster9",
+  "Chica": "@chicachicaduhhh_",
+  "K Shiday": "@kshiday",
+  "Noel": "@bignoel_official",
+  "Diamond The Body": "@DiamondTheBodyy",
+  "Tru Carr": "@trucarr_",
+  "EKE": "@eke.thename",
+  "Speedy": "@speedy1808",
+  "Conrad": "@boutabag_rad"
  },
  "tag_regel": "Wer im Clip zu sehen ist, wird in der Caption getaggt. Bei Unsicherheit (Gesicht/Name nicht eindeutig) gegenpruefen (Kontaktbogen, Untertitel, Mehrfach-Nennung) - nie raten, im Zweifel nur den sicher erkannten Cast taggen.",
  "whisper_fix_hinweis": "Whisper verhoert Namen: in jedem Job `fix` mit den Schreibweisen (z.B. {\"India\": \"India\", \"Vegas Kai\": \"Vegas Ky\", \"Casanova\": \"Casanova\"}) - nach dem Scan im Transkript die Fehlhoerungen suchen.",
@@ -24,15 +43,30 @@
  "cta_regel": "Rotieren (Clip 1 = CTA 1, Clip 2 = CTA 2 ...). CTA steht (a) klein und schlicht im Bild (Clip-Feld `cta`, ohne Link-Zusatz wenn zu lang: Bildzeile max ~45 Zeichen, die URL-Variante im Bild als 'Episode {ep} out now on chickenwrapent.com') UND (b) als letzte Zeile der Caption. Genau EIN CTA pro Post. KEIN Pusnik-Logo, kein Wasserzeichen.",
  "formate": {
   "A": {
-   "name": "Titel + Untertitel + CTA (Kampagnenpflicht-Standard)",
-   "clip": {"layout": "framed", "title": "CAST-NAME zuerst, max 6 Woerter, jeder Titel anders", "captions": true, "cta": "<CTA im Bild>", "hook": "auto optional"},
-   "titel_beispiele": ["India Love CRASHED OUT After Vegas Ky Did THIS!", "Casanova Wants EVERYONE Out Of The House", "Michaela Exposes Phee To Her Face"],
-   "hinweis": "Titel (Anton, gross, weiss) = Cast-Name zuerst; Doppelpunkt faerbt den Teil davor gelb. Untertitel = Karaoke-Wortgruppen aus dem Originalton. Titel max ca. 28 Zeichen pro Zeile ist die Grenze der Schrift - bei Fail 'title too long' kuerzen."
+   "name": "Titel im Bild (weisser Kasten) + Untertitel + CTA – Kampagnen-Standard, nach @cweplug",
+   "clip": {
+    "layout": "native",
+    "caption": "<Cast-Name zuerst + Pointe, 60-95 Zeichen, 1-2 Emojis>",
+    "captions": true,
+    "cta": "<CTA im Bild>"
+   },
+   "titel_beispiele": [
+    "India Love CRASHED OUT After Vegas Ky Did THIS! 😭",
+    "K Shiday ABSOLUTELY LOST IT After Jojo Picked Michaela Over Her 😳",
+    "Casanova Wants EVERYONE Out Of The House 💀"
+   ],
+   "hinweis": "Das ist der Stil des Beispielkontos @cweplug (Reflab 29.11.: 16:9-Bild mittig auf Schwarz, 2-3 Zeilen weisser Kasten ueber dem Bild, 25-31 s, 1.5-3.3 K Views). Cast-Name zuerst, jeder Titel anders, GROSS nur 1-2 Woerter. result.json-'hints' (Kontextsatz 3-8 Woerter) gelten hier NICHT, der Titel darf laenger sein (max ~95 Zeichen / 3 Zeilen)."
   },
   "B": {
-   "name": "Meme-Stil (POV / When you ... ueber einer Reaktion) - Test",
-   "clip": {"layout": "native", "caption": "POV: <Situation> 😭 oder When you <...> 💀", "style": "box oder mini", "captions": true, "cta": "<CTA im Bild>"},
-   "hinweis": "Nur Reaktionen/Gesichter mit klarer Mimik, 10-20 s. A/B auf YouTube, Auswertung nach 72 h (views_72h)."
+   "name": "Meme-Stil (POV / When you ...) – Test, nach @cwedailyplug",
+   "clip": {
+    "layout": "native",
+    "style": "mini",
+    "caption": "POV: <Situation>: oder That one friend who <...>: (max ~100 Zeichen, KEIN Kasten)",
+    "captions": false,
+    "cta": "<CTA im Bild>"
+   },
+   "hinweis": "Stil von @cwedailyplug (Reflab 29.11.: kurze Clips 7-10 s, weisse Schrift mit Kontur ohne Kasten ueber der Reaktion, Pointe sofort, 4.3-9.8 K Views). Nur Reaktionen/Mimik/Chaos, 7-15 s, kein Untertitel noetig (Text IST der Witz)."
   }
  },
  "auswahl": "Spass/Drama statt Checkliste: Streit, Crash-outs, starke Reaktionen, zitierfaehige Saetze, Flirts, Twists - alles was Kommentare bringt. Lieber viele gute als wenige perfekte. Laenge 15-25 s (Analyse 29.11.: kurze Clips halten besser), Pointe/Streit in den ersten 2 s (a so setzen, dass das Satzende davor nicht mehr gebraucht wird), nur EIN Moment pro Clip.",
@@ -43,12 +77,32 @@
   "hashtags_tiktok": "genau 5: #streamhouselacwe #streamhousela #cwetv #chickenwrapentertainment #realitytv",
   "youtube": "Titel = Clip-Titel + ' #shorts' (max 100 Zeichen), Beschreibung = Caption"
  },
- "tiktok_einstellungen": {"brandContent": true, "privacyLevel": "PUBLIC_TO_EVERYONE", "allowComment": true, "isAiGenerated": false, "musicUsageConfirmed": true, "hinweis": "Partnerschaft/Offenlegung sofort mitsetzen (Stevens Anweisung 15.11. + 29.11.). Marke per @-Handle in der Caption, falls bekannt."},
+ "tiktok_einstellungen": {
+  "brandContent": true,
+  "privacyLevel": "PUBLIC_TO_EVERYONE",
+  "allowComment": true,
+  "isAiGenerated": false,
+  "musicUsageConfirmed": true,
+  "hinweis": "Partnerschaft/Offenlegung sofort mitsetzen (Stevens Anweisung 15.11. + 29.11.). Marke per @-Handle in der Caption, falls bekannt."
+ },
  "posten": {
   "start": "2 Posts/Tag, mind. 3 h Abstand, spaetestens 19:30 Berlin, nie um 18:00 (Tages-Short). Standardslots 15:00 und 19:00 Berlin.",
   "freigabe": "ERST veroeffentlichen, wenn Steven bestaetigt hat: Bio ist angepasst UND das 24-h-Aufwaermen ist durch. Bis dahin NUR Entwuerfe (vidiq_social_post_draft_create) bzw. Plan in claude/streamhouse-stand.md - kein vidiq_social_post_publish, kein Postplan-Eintrag. Steven schreibt im Chat 'Streamhouse frei' -> dann steht in plan/team_state.md 'Streamhouse: FREI'.",
   "story_pflicht": "Pro Clip muss Steven von Hand je eine Instagram- und eine TikTok-Story mit Link/QR posten und danach bei Content Rewards einreichen. Nach JEDEM veroeffentlichten Clip Push an Steven (PushNotification) mit Live-Links + Erinnerung.",
   "ig_story_link": "https://www.cwenetwork.com/buy?campaign=motionclipping",
   "tiktok_story_qr": "https://drive.google.com/file/d/1rY8qEjLsF-hlztbKBRWSedyR660EHePh/view"
- }
+ },
+ "reflab_erkenntnisse": {
+  "quelle": "refs/streamhouse/report.json (Lauf 29.11.2026; 17 Clips analysiert)",
+  "cweplug": "Kampagnen-Beispielkonto: Clips 25-31 s, Bild nativ 16:9 mittig auf Schwarz, weisser Titelkasten (2-3 Zeilen, Cast-Name zuerst, Emojis) oben, kleiner QR im Bild, keine Schnitte (0 pro 10 s), Hook = erster Satz im Ton sofort (speech_starts ca. 0-1.6 s), 1.5-3.3 K Views.",
+  "cwedailyplug": "Meme-Konto: Clips nur 7-10 s, ohne Kasten, 'That one friend ...'-Text ueber der Szene, 4.3-9.8 K Views (hoechster Wert der Gruppe fuer dieses Material).",
+  "reality_tv_konten": "loveislandusa/katiebk91/nickviall: 3-5 Schnitte pro 10 s bei Recaps, Sprecher setzt in der ersten Sekunde ein; Hook-Text im Titel ('As requested', 'Bryce is rich...in love.'); Reichweite 100 K-3 M. Median aller 17 Clips: 31 s, 0 Schnitte, Sprache ab 0.01 s, 1.7 Woerter/s.",
+  "regeln_daraus": [
+   "Clip beginnt mit gesprochenem Satz in Sekunde 0-1 (a auf den Wortanfang, kein Vorlauf).",
+   "Format B zuerst mit 7-12 s testen: kuerzer = hoehere Reichweite beim Kampagnen-Konto.",
+   "Titel/Kasten oben ueber dem Bild, Bild mittig auf Schwarz (native), CTA klein darunter.",
+   "Kein Schnitt-Effekt, kein Zoom noetig: Referenzen schneiden nicht (0 Schnitte)."
+  ]
+ },
+ "quelle_reihenfolge": "A und B im Wechsel; nach 72 h Auswertung (views_72h aus stats/latest.json) – gewinnt B klar (>=2x), 60 % B / 40 % A."
 }
