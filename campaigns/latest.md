@@ -1,4 +1,4 @@
-# Kampagnen-Radar – 29.11.2026 06:16 UTC
+# Kampagnen-Radar – 29.11.2026 11:22 UTC
 
 Automatisch von Content Rewards (öffentliche Seiten, ohne Login). Vorauswahl nach festen Regeln – vor dem Beitritt das Briefing lesen. Beitreten kann nur Steven. NEW = seit dem letzten Lauf neu.
 
@@ -12,13 +12,13 @@ Automatisch von Content Rewards (öffentliche Seiten, ohne Login). Vorauswahl na
 - **GTA 6** (Pusnik G): 5K $ Pool, 4700 Clipper ⚠ steht nicht mehr in der Liste (beendet oder voll?)
 - **Kai Cenat - $10,000 GTA 6 Pool Campaign** (Pusnik G): 10K $ Pool, 3400 Clipper ⚠ steht nicht mehr in der Liste (beendet oder voll?)
 
-## Pusnik G – beste offene Kampagnen (9 passen)
+## Pusnik G – beste offene Kampagnen (8 passen)
 
-- **BenDaDonnn x Puffco GTA 6** (Launch Clipping) – 1 $/1K, 6.9K $ frei, 700 $ in 24 h ausgezahlt, Auszahlung ab 2K Views, 209 Clipper, TT/IG/YT/X/facebook, Entertainment, seit 1 week ago
+- **BenDaDonnn x Puffco GTA 6** (Launch Clipping) – 1 $/1K, 6.8K $ frei, 700 $ in 24 h ausgezahlt, Auszahlung ab 2K Views, 209 Clipper, TT/IG/YT/X/facebook, Entertainment, seit 1 week ago
   Achtung: Material liegt bei (2 Dateien)
   Clip BenDaDonnn using PuffCo products while playing GTA 6!
   https://contentrewards.com/c/campaigns/bb66f9eb-b90e-4dd0-8cee-9f3cd566c9a0
-- **RoAutomation (Roblox)** (ClipMatrix) – 2 $/1K, 2K $ frei, 423 $ in 24 h ausgezahlt, Auszahlung ab 1K Views, 98 Clipper, TT/IG/YT, Roblox, seit 4 days ago
+- **RoAutomation (Roblox)** (ClipMatrix) – 2 $/1K, 2K $ frei, 411 $ in 24 h ausgezahlt, Auszahlung ab 1K Views, 98 Clipper, TT/IG/YT, Roblox, seit 4 days ago
   Achtung: Material liegt bei (4 Dateien); 1 Regel(n) erst nach Beitritt sichtbar
   RoAutomation is an all-in-one AI studio for making Roblox games. Its agents help you go from an idea to a playable game: plan it, build the world and game systems, make the UI and assets, playtest, prep the launch, and read your g
   https://contentrewards.com/c/campaigns/098c2c7a-a338-4638-a53f-3de82008151c
@@ -26,7 +26,7 @@ Automatisch von Content Rewards (öffentliche Seiten, ohne Login). Vorauswahl na
   Achtung: Publikum: 60 % USA/Tier 1 verlangt; Logo/Wasserzeichen Pflicht; Material liegt bei (3 Dateien)
   FaZe Flank Invitational (Call of Duty), live on Twitch Nov 10 to 12. Clip the draft, clutch plays and reactions from the official broadcast only. FaZe Flank logo on every clip, required caption tags, 60%+ US audience. $2 CPM, up t
   https://contentrewards.com/c/campaigns/200ea21b-be80-4db8-b552-8e32b148604e
-- **FR $10,000 BICHOU MIAMI GTA 6** (Burst Clipping) – 1 $/1K, 3K $ frei, 1.2K $ in 24 h ausgezahlt, Auszahlung ab 5K Views, 263 Clipper, TT/IG/YT/X, Kick, seit 1 week ago
+- **FR $10,000 BICHOU MIAMI GTA 6** (Burst Clipping) – 1 $/1K, 2.7K $ frei, 1.1K $ in 24 h ausgezahlt, Auszahlung ab 5K Views, 258 Clipper, TT/IG/YT/X, Kick, seit 1 week ago
   Achtung: Material liegt bei (2 Dateien)
   Clippe le contenu des streams de Bichou et gagne 1$ pour chaque 1000 vues.
   https://contentrewards.com/c/campaigns/f0b0fbac-c754-45e5-96f6-aef8796dac91
@@ -34,30 +34,30 @@ Automatisch von Content Rewards (öffentliche Seiten, ohne Login). Vorauswahl na
   Achtung: Material liegt bei (5 Dateien)
   Clip and edit videos for an upcoming Minecraft server called HardcoreSMP. Our brief is in the google doc.
   https://contentrewards.com/c/campaigns/5354eab8-c428-483f-9d34-09c8db7fc324
-- **Roblox App Clipping | Rig Directors** (ClipScales) – 1 $/1K, 862 $ frei, 99 $ in 24 h ausgezahlt, Auszahlung ab 1K Views, 33 Clipper, TT/IG/YT, Gaming, seit 3 days ago
+- **Roblox App Clipping | Rig Directors** (ClipScales) – 1–1.25 $/1K, 857 $ frei, 55 $ in 24 h ausgezahlt, Auszahlung ab 1K Views, 34 Clipper, TT/IG/YT, Gaming, seit 3 days ago
   Achtung: Material liegt bei (1 Dateien); 1 Regel(n) erst nach Beitritt sichtbar
   Create short-form content clipping for Rig Directors, an AI animation tool for Roblox developers. Easy Virality. Earn Big.
   https://contentrewards.com/c/campaigns/bd74e532-4a7c-4da7-9d25-76a99142b79b
-- **Lysium/Benji Ramos Clips** (Lysium) – 1.5 $/1K, 359 $ frei, Auszahlung ab 1K Views, 93 Clipper, TT/IG/YT/X, GTA, seit 1 month ago
+- **Lysium/Benji Ramos Clips** (Lysium) – 1.5 $/1K, 358 $ frei, 1 $ in 24 h ausgezahlt, Auszahlung ab 1K Views, 93 Clipper, TT/IG/YT/X, GTA, seit 1 month ago
   Achtung: Bewerbung/Vorab-Freigabe nötig; Material liegt bei (1 Dateien)
   Pushing clips of Lysium as Benji Ramos in NoPixel V or GTA VI clips or reaction to RP Moments. Find high energy, funny, unexpected, or story-driven moments with enough context to understand the scene. No drama bait. All clips requ
   https://contentrewards.com/c/campaigns/6d896f33-152f-42a9-92f4-662199228349
-- **AI Game Making Clipping | Nilo** (ClipScales) – 0.85–1 $/1K, 483 $ frei, 49 $ in 24 h ausgezahlt, Auszahlung ab 1K Views, 38 Clipper, TT/YT, Gaming, seit 1 week ago
+- **AI Game Making Clipping | Nilo** (ClipScales) – 0.85–1 $/1K, 459 $ frei, 58 $ in 24 h ausgezahlt, Auszahlung ab 1K Views, 39 Clipper, TT/YT, Gaming, seit 1 week ago
   Achtung: Material liegt bei (2 Dateien)
   Create original, engaging short-form videos clipping Nilo, an AI that makes games. Easy Virality. Earn Big.
   https://contentrewards.com/c/campaigns/c62ae0ca-97b7-4038-9c20-d0016add93cc
 
-## Pusnik IRL – beste offene Kampagnen (24 passen)
+## Pusnik IRL – beste offene Kampagnen (23 passen)
 
 - **Dr. Guillaume Dulude - Psychology Clipping** (Clipping Culture, verifiziert) – 2 $/1K, 6.6K $ frei, 1.2K $ in 24 h ausgezahlt, Auszahlung ab 1K Views, 255 Clipper, TT/IG/YT, Entertainment, seit 6 days ago
   Achtung: Material liegt bei (1 Dateien)
   Clip Dr. Guillaume Dulude talking about psychology and human behavior. Use his talks, interviews, podcast moments, and lessons. Each clip should teach one clear idea. Make viewers want to follow Guillaume for more. Post on TikTok,
   https://contentrewards.com/c/campaigns/463491d6-3df2-4dd2-ae32-1d1d5d8b1735
-- **Let Him Mansplain Podcast Clipping** (ClipLaunch, verifiziert) – 0.5–1 $/1K, 4.3K $ frei, 1.1K $ in 24 h ausgezahlt, Auszahlung ab 6K Views, 135 Clipper, TT/IG/YT, Podcasts, seit 3 weeks ago
+- **Let Him Mansplain Podcast Clipping** (ClipLaunch, verifiziert) – 0.5–1 $/1K, 4.2K $ frei, 1.2K $ in 24 h ausgezahlt, Auszahlung ab 6K Views, 135 Clipper, TT/IG/YT, Podcasts, seit 3 weeks ago
   Achtung: Material liegt bei (3 Dateien)
   Clip for Let Him Mansplain, the weekly podcast asking where all the good men went! Host Lily Kate gets men to open up about dating and marriage from a Christian point of view. The goal is to help women find good men! Clip content 
   https://contentrewards.com/c/campaigns/705f6e21-38af-408c-9e55-c77e4611bf09
-- **Michael Sartain's Clipping Army** (Michael Sartain's Clipper Army) – 1–2 $/1K, 3.1K $ frei, 200 $ in 24 h ausgezahlt, Auszahlung ab 9.5K Views, 34 Clipper, TT/IG/YT/X/facebook, Personal Brand, seit 3 months ago
+- **Michael Sartain's Clipping Army** (Michael Sartain's Clipper Army) – 1–2 $/1K, 3.1K $ frei, 100 $ in 24 h ausgezahlt, Auszahlung ab 9.5K Views, 34 Clipper, TT/IG/YT/X/facebook, Personal Brand, seit 3 months ago
   Achtung: Material liegt bei (2 Dateien); 1 Regel(n) erst nach Beitritt sichtbar
   Please check the link for GUIDELINES to submit, all of the details are included there, including a link to our clipping chat.
   https://contentrewards.com/c/campaigns/86842687-ba2b-4638-a024-995dcf3d25a3
@@ -65,28 +65,28 @@ Automatisch von Content Rewards (öffentliche Seiten, ohne Login). Vorauswahl na
   Achtung: Material liegt bei (3 Dateien); 1 Regel(n) erst nach Beitritt sichtbar
   Clip Hoodrich’s streams into engaging short-form content about credit, funding, business, and entertaining stream moments. Earn $1.00 per 1,000 verified views.
   https://contentrewards.com/c/campaigns/60e19a6d-066c-4090-8728-02eb6bd789ef
-- **Lucas Clipping Cycle 2** (Lucas clipping) – 1 $/1K, 1.8K $ frei, 200 $ in 24 h ausgezahlt, Auszahlung ab 5K Views, 36 Clipper, TT/IG/YT, Fan Page, seit 2 months ago
-  Achtung: Material liegt bei (2 Dateien)
-  Clippe Lucas - créateur lifestyle luxe & mindset (Dubaï). Transforme ses vlogs, ses rushs Cannes/Côte d'Azur et ses passages où il parle en clips courts pour TikTok, Insta & YT Shorts. Payé aux vues. Comptes dédiés à son image.
-  https://contentrewards.com/c/campaigns/2ade1fa0-ef91-40c6-af02-6ec52d2f5685
 - **Millionaire Hot Takes | Viral Clipping** (Crawford Legacy Group) – 2.75 $/1K, 300 $ frei, Auszahlung ab 9.1K Views, 47 Clipper, TT/IG, Content Creator, seit 2 months ago
   Achtung: Material liegt bei (4 Dateien)
   Get paid to make @CashOnlyJohn one of the most recognizable names in business, wealth, and entrepreneurship. We're rewarding creators who turn Jonathan Crawford's most powerful, entertaining, controversial, and attention-grabbing 
   https://contentrewards.com/c/campaigns/07d35069-c63d-4382-bf14-0a70921f7693
-- **Average Rob Clips** (Humm Clipping) – 1.15 $/1K, 310 $ frei, 239 $ in 24 h ausgezahlt, Auszahlung ab 4K Views, 10 Clipper, TT/IG/YT/X/facebook, Entertainment, seit 2 days ago
-  Achtung: Material liegt bei (3 Dateien)
-  🎬 Average Rob, one of Belgium's biggest entertainment creators. Clip his content, post on TikTok / Instagram / YouTube / X. Paid per view, no fees. Clip, post, earn. All info in the "clipper guidelines" (must-read). Content in Eng
-  https://contentrewards.com/c/campaigns/8a7a2555-6081-4910-8ab6-97995354a5ee
-- **Podcast Clipping | Patricia AI App** (ClipScales) – 1.5 $/1K, 509 $ frei, 195 $ in 24 h ausgezahlt, Auszahlung ab 1K Views, 75 Clipper, TT/IG/YT/X/facebook, Business Podcast, seit 3 days ago
+- **Podcast Clipping | Patricia AI App** (ClipScales) – 1.5 $/1K, 474 $ frei, 226 $ in 24 h ausgezahlt, Auszahlung ab 1K Views, 80 Clipper, TT/IG/YT/X/facebook, Business Podcast, seit 3 days ago
   Achtung: Material liegt bei (1 Dateien); 1 Regel(n) erst nach Beitritt sichtbar
   Clip the Patricia Podcast, a podcast with the founder of the AI app. Easy Virality. Earn Big.
   https://contentrewards.com/c/campaigns/0d3ec947-b74d-47bc-98b3-b420caba97a4
+- **Lucas Clipping Cycle 2** (Lucas clipping) – 1 $/1K, 1.8K $ frei, 100 $ in 24 h ausgezahlt, Auszahlung ab 5K Views, 36 Clipper, TT/IG/YT, Fan Page, seit 2 months ago
+  Achtung: Material liegt bei (2 Dateien)
+  Clippe Lucas - créateur lifestyle luxe & mindset (Dubaï). Transforme ses vlogs, ses rushs Cannes/Côte d'Azur et ses passages où il parle en clips courts pour TikTok, Insta & YT Shorts. Payé aux vues. Comptes dédiés à son image.
+  https://contentrewards.com/c/campaigns/2ade1fa0-ef91-40c6-af02-6ec52d2f5685
+- **It's Personal Podcast Clipping Campaign** (Tykoonclips) – 2 $/1K, 1K $ frei, Auszahlung ab 750 Views, 86 Clipper, TT/IG/YT, News & Politics, seit 4 months ago
+  Achtung: Material liegt bei (1 Dateien)
+  We're looking for clippers who can take long form interviews and turn them into scroll stopping short form content. Strong hooks, bold captions, clean edits.
+  https://contentrewards.com/c/campaigns/6fe4c1aa-c8ca-4836-836b-01ab2540b337
 
-## Sonstige (weder Gaming noch Personen-Clips, 32 offen) – nur falls ein drittes Konto dazukommt
+## Sonstige (weder Gaming noch Personen-Clips, 34 offen) – nur falls ein drittes Konto dazukommt
 
-- eBay Live: Ovechkin, Bam Margera & Evan Mobley (TopDRWR Distribution) – 4 $/1K, 2.7K $ frei, Sports
+- eBay Live: Ovechkin, Bam Margera & Evan Mobley (TopDRWR Distribution) – 4 $/1K, 2.6K $ frei, Sports
 - Card Breaks with Emma Roberts | Fanatics Live (TopDRWR Distribution) – 4 $/1K, 3.8K $ frei, Sports
-- [VIRAL] Slime Mart V3 Clipping (Clip Influence) – 1.5 $/1K, 12.4K $ frei, Entertainment
+- Daise — Dollfaces + Charm Bracelets Clipping (Clip Influence) – 2 $/1K, 6.7K $ frei, Entertainment
+- [VIRAL] Slime Mart V3 Clipping (Clip Influence) – 1.5 $/1K, 11.6K $ frei, Entertainment
 - Kitsch x Nic Vans (Clip Farm) – 1.5 $/1K, 36.7K $ frei, Entertainment
-- Jo Koy: Comedy Special (Eclipse) – 1.25 $/1K, 6K $ frei, Entertainment
-- BOXABL (Clip Farm) – 0.5 $/1K, 145.4K $ frei, Business
+- Fundingpips Clipping (FundingPips) – 6 $/1K, 1.6K $ frei, Technology
