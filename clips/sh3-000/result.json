@@ -1,7 +1,7 @@
 {
  "ok": true,
  "name": "sh3-000",
- "sig": "595b45a86f0e",
+ "sig": "06e3d590b666",
  "attempts": 1,
  "source": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-000.mp4",
  "scan": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/scan/scan.json",
@@ -51,16 +51,16 @@
   {
    "id": "B_london",
    "ok": true,
-   "seconds": 17.55,
-   "title": "\"FROM LONDON\" WITH AN LA ACCENT 😭",
+   "seconds": 13.79,
+   "title": "\"DON'T YOU HEAR MY UK ACCENT?\" 😭",
    "file": "sh3-000_B_london.mp4",
    "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/qa/sh3-000_B_london.jpg",
    "layout": "native",
    "tracked": false,
    "punches": 0,
-   "caption": "\"From London\" with an LA accent 😭",
+   "caption": "\"Don't you hear my UK accent?\" 😭",
    "style": "mini",
-   "sig": "8688be9a32b3",
+   "sig": "404c67aa08c1",
    "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-000/sh3-000_B_london.mp4"
   }
  ],
