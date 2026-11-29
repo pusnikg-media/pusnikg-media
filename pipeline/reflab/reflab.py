@@ -21,7 +21,7 @@ def sh(cmd, t=600):
     except Exception as e: return subprocess.CompletedProcess(cmd, 1, "", str(e))
 
 
-def measure(path, out=None, vid=None, model=None):
+def measure(path, out=None, vid=None, model=None, rel="refs/latest"):
     import numpy as np
     p = cf.probe(path); d = p["dur"]; m = {"seconds": round(d, 1), "size": f"{p['w']}x{p['h']}"}
     cuts = cf.scene_cuts(path)
@@ -39,7 +39,7 @@ def measure(path, out=None, vid=None, model=None):
         os.makedirs(out, exist_ok=True)
         cf.run(["ffmpeg", "-y", "-v", "error", "-t", "3", "-i", path, "-vf", "fps=4,scale=150:-2,tile=12x1", "-frames:v", "1", "-q:v", "6", os.path.join(out, vid + "_hook.jpg")])
         cf.run(["ffmpeg", "-y", "-v", "error", "-i", path, "-vf", f"fps=12/{max(d, 1):.2f},scale=150:-2,tile=12x1", "-frames:v", "1", "-q:v", "6", os.path.join(out, vid + "_flow.jpg")])
-        m["hook_sheet"] = f"{cf.RAW}/refs/latest/{vid}_hook.jpg"; m["flow_sheet"] = f"{cf.RAW}/refs/latest/{vid}_flow.jpg"
+        m["hook_sheet"] = f"{cf.RAW}/{rel}/{vid}_hook.jpg"; m["flow_sheet"] = f"{cf.RAW}/{rel}/{vid}_flow.jpg"
     return m
 
 
@@ -100,11 +100,19 @@ def summary(rows):
     out["n"] = len(rows); return out
 
 
-def run(root):
-    c = json.load(open(os.path.join(root, "plan", "reflab.json"))); out = os.path.join(root, "refs", "latest")
+def run(root, group=None):
+    """group=None: the main list (refs/latest). group="streamhouse": plan/reflab.json -> "gruppen"."streamhouse" (own accounts,
+    own report in refs/streamhouse/; keys like scan/top/max/ours/urls/reddit may be set per group, else the defaults of the file)."""
+    c = json.load(open(os.path.join(root, "plan", "reflab.json")))
+    rel = "refs/latest"
+    if group:
+        g = (c.get("gruppen") or {}).get(group)
+        if not g: sys.exit(f"unknown group {group!r}")
+        c = dict({k: v for k, v in c.items() if k not in ("accounts", "urls", "ours", "reddit", "gruppen")}, **g); rel = f"refs/{group}"
+    out = os.path.join(root, *rel.split("/"))
     if os.path.isdir(out):
         for f in os.listdir(out): os.remove(os.path.join(out, f))
-    os.makedirs(out, exist_ok=True); tmp = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "reflab"); os.makedirs(tmp, exist_ok=True)
+    os.makedirs(out, exist_ok=True); tmp = os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "reflab" + (group or "")); os.makedirs(tmp, exist_ok=True)
     model = c.get("whisper", "small.en"); rep = {"refs": [], "ours": [], "problems": []}
     todo = [{"url": u, "account": "link", "views": None, "title": ""} for u in c.get("urls", [])]
     for acc in c.get("accounts", []):
@@ -115,14 +123,14 @@ def run(root):
         f, info, err = fetch(it["url"], tmp)
         if not f: rep["problems"].append(f"{it['url']}: download failed ({err})"); continue
         vid = "r%02d" % i
-        try: m = measure(f, out, vid, model)
+        try: m = measure(f, out, vid, model, rel)
         except Exception as e: rep["problems"].append(f"{it['url']}: {str(e)[-150:]}"); continue
         m.update(url=it["url"], account=it["account"], views=info.get("view_count") or it.get("views"), likes=info.get("like_count"),
                  title=(info.get("title") or it.get("title") or "")[:90], caption=(info.get("description") or "")[:200])
         rep["refs"].append(m); print("REF", vid, m.get("views"), m["seconds"], m["cuts_per_10s"])
     for d in c.get("ours", []):
         for j, f in enumerate(sorted(glob.glob(os.path.join(root, d, "*.mp4")))[:6]):
-            try: m = measure(f, out, "o%02d" % len(rep["ours"]), model); m["file"] = os.path.relpath(f, root); rep["ours"].append(m)
+            try: m = measure(f, out, "o%02d" % len(rep["ours"]), model, rel); m["file"] = os.path.relpath(f, root); rep["ours"].append(m)
             except Exception as e: rep["problems"].append(f"{f}: {str(e)[-150:]}")
     rep["reddit"] = reddit(c.get("reddit", []), rep["problems"])
     rep["median_refs"] = summary(rep["refs"]); rep["median_ours"] = summary(rep["ours"])
@@ -133,6 +141,7 @@ def run(root):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if len(a) == 2 and a[0] == "run": run(a[1])
+    elif len(a) == 3 and a[0] == "run": run(a[1], a[2])
     elif len(a) >= 2 and a[0] == "measure":
         for f in a[1:]: print(os.path.basename(f), json.dumps(measure(f, model="small.en"), ensure_ascii=False))
     else: sys.exit(__doc__)

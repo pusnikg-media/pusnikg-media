@@ -42,12 +42,14 @@ jobs:
         run: |
           git config user.name "Pusnik G Bot"; git config user.email "bot@users.noreply.github.com"
           python3 pipeline/reflab/reflab.py run . || true
-          [ -f refs/latest/report.json ] || exit 0
-          O=/home/runner/refs_out; rm -rf "$O"; mkdir -p "$O"; cp -r refs/latest/. "$O/"
+          python3 pipeline/reflab/reflab.py run . streamhouse || true   # group "gruppen.streamhouse" -> refs/streamhouse/
+          [ -f refs/latest/report.json ] || [ -f refs/streamhouse/report.json ] || exit 0
+          O=/home/runner/refs_out; rm -rf "$O"; mkdir -p "$O"
+          for g in latest streamhouse; do [ -f "refs/$g/report.json" ] && { mkdir -p "$O/$g"; cp -r "refs/$g/." "$O/$g/"; }; done
           for i in 1 2 3 4; do
             git fetch -q --depth=1 origin main && git reset -q --hard origin/main || { sleep 5; continue; }
-            rm -rf refs/latest; mkdir -p refs/latest; cp -r "$O/." refs/latest/
-            git add -A refs/latest; git diff --cached --quiet && break
+            for g in latest streamhouse; do [ -d "$O/$g" ] && { rm -rf "refs/$g"; mkdir -p "refs/$g"; cp -r "$O/$g/." "refs/$g/"; git add -A "refs/$g"; }; done
+            git diff --cached --quiet && break
             git commit -q -m "reflab: report" && git push -q origin HEAD:main && { echo PUBLISHED; break; }
             sleep 8
           done
