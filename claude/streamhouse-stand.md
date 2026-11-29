@@ -1,4 +1,6 @@
-# Streamhouse LA – Stand (29.11.2026)
+# Streamhouse LA – Stand (29.11.2026, aktualisiert nach Freigabe)
+
+**FREIGABE ERTEILT (Steven, 29.11.):** Alle 10 Entwürfe sind für TikTok + Instagram in vidIQ EINGEPLANT (Slots siehe Tabelle, nicht zurücknehmbar, auch die 4 Clips ohne Namen). YouTube: Gratisplan = 3 Uploads/Tag → pimp, london, respect sind fertig eingeplant, die anderen 7 YouTube-Ziele gehen ab 30.11. 09:00 Berlin tageweise raus (Reminder + Agent). Postplan-Einträge sind angelegt (Einreichen-Issue folgt).
 
 Auftrag von Steven (29.11.): Aus den Folgen der Reality-Show „Streamhouse LA“ (CWETV) laufend Kampagnen-Clips für Content Rewards auf **Pusnik IRL**. Das Projekt-Doc `claude/streamhouse-kampagne.md` liegt NICHT im Repo – es gilt die Kurzfassung aus dem Auftrag (jetzt in `plan/streamhouse.json`).
 

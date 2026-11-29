@@ -1,5 +1,5 @@
 {
- "note": "vidIQ-ENTWUERFE fuer Pusnik IRL (IG + TikTok + YouTube), Stand 29.11.2026. NICHTS veroeffentlicht/eingeplant. publishAt = nur geplante Zeit (Berlin, Winterzeit). Veroeffentlichen NUR bei 'Streamhouse: FREI' in plan/team_state.md: vidiq_social_post_draft_get(postId) -> revision -> vidiq_social_post_publish; bei spaeterem Start Zeiten per vidiq_social_post_draft_update verschieben (publishAt je Ziel). Danach postplan.json-Eintrag je Clip (kampagne 'Streamhouse LA').",
+ "note": "vidIQ-ENTWUERFE fuer Pusnik IRL (IG + TikTok + YouTube), Stand 29.11.2026. NICHTS veroeffentlicht/eingeplant. publishAt = nur geplante Zeit (Berlin, Winterzeit). Veroeffentlichen NUR bei 'Streamhouse: FREI' in plan/team_state.md: vidiq_social_post_draft_get(postId) -> revision -> vidiq_social_post_publish; bei spaeterem Start Zeiten per vidiq_social_post_draft_update verschieben (publishAt je Ziel). Danach postplan.json-Eintrag je Clip (kampagne 'Streamhouse LA'). | 29.11. 13:2x: Steven hat 'Streamhouse frei' gegeben. TikTok+Instagram aller 10 Entwuerfe sind in vidIQ EINGEPLANT (nicht zuruecknehmbar). YouTube: vidIQ-Gratisplan erlaubt nur 3 Uploads/Tag -> 3 Clips fertig (pimp, london, respect), 7 YouTube-Ziele noch OFFEN (Feld youtube.status=offen): ab 30.11. 09:00 Berlin (Reset 08:00 UTC) taeglich bis zu 3 per vidiq_social_post_publish mit publicationIds=[publicationId] veroeffentlichen, in Slot-Reihenfolge, spaetestens am Tag vor dem Slot.",
  "drafts": [
   {
    "datum": "2026-12-01",
@@ -7,8 +7,13 @@
    "clip": "sh3-000/A_pimp",
    "postId": "266cb01c-f37b-4239-9fa9-f93337857b0a",
    "format": "A",
-   "status": "entwurf",
-   "pruefung": "Tag @flyestmanonearth (JoJo im Ton genannt)"
+   "status": "veroeffentlicht-eingeplant",
+   "pruefung": "Tag @flyestmanonearth (JoJo im Ton genannt)",
+   "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
+   "tiktok_instagram": "eingeplant",
+   "youtube": {
+    "status": "eingeplant"
+   }
   },
   {
    "datum": "2026-12-01",
@@ -16,8 +21,13 @@
    "clip": "sh3-000/B_london",
    "postId": "fd1b42f0-f891-4880-9f75-c2b4f55d0210",
    "format": "B",
-   "status": "entwurf",
-   "pruefung": "Meme, keine Namen"
+   "status": "veroeffentlicht-eingeplant",
+   "pruefung": "Meme, keine Namen",
+   "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
+   "tiktok_instagram": "eingeplant",
+   "youtube": {
+    "status": "eingeplant"
+   }
   },
   {
    "datum": "2026-12-02",
@@ -25,8 +35,13 @@
    "clip": "sh3-000/A_respect",
    "postId": "2eb433d0-dfcb-4302-90f2-34655d2b36e6",
    "format": "A",
-   "status": "wartet auf Namen",
-   "pruefung": "Sprecherin im Pool unbekannt – Name vor den Titel + Tag, Steven bitte nennen"
+   "status": "veroeffentlicht-eingeplant",
+   "pruefung": "Sprecherin im Pool unbekannt – Name vor den Titel + Tag, Steven bitte nennen",
+   "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
+   "tiktok_instagram": "eingeplant",
+   "youtube": {
+    "status": "eingeplant"
+   }
   },
   {
    "datum": "2026-12-02",
@@ -34,8 +49,14 @@
    "clip": "sh3-002/B_drawers",
    "postId": "83767fc2-f75b-4e5b-a00e-45508932765f",
    "format": "B",
-   "status": "entwurf",
-   "pruefung": "Meme, keine Namen"
+   "status": "veroeffentlicht-eingeplant",
+   "pruefung": "Meme, keine Namen",
+   "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
+   "tiktok_instagram": "eingeplant",
+   "youtube": {
+    "status": "offen",
+    "publicationId": "e0faca84-bb70-4cc1-a1f9-9f98d85cc5f9"
+   }
   },
   {
    "datum": "2026-12-03",
@@ -43,8 +64,14 @@
    "clip": "sh3-002/A_sky1",
    "postId": "a0b529e0-2fd4-472a-a1ab-cedb91855518",
    "format": "A",
-   "status": "entwurf",
-   "pruefung": "@bignoel_official (Einblendung), @djskyhighbaby (im Ton genannt)"
+   "status": "veroeffentlicht-eingeplant",
+   "pruefung": "@bignoel_official (Einblendung), @djskyhighbaby (im Ton genannt)",
+   "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
+   "tiktok_instagram": "eingeplant",
+   "youtube": {
+    "status": "offen",
+    "publicationId": "19732830-0855-4313-bb8e-d83ace80230a"
+   }
   },
   {
    "datum": "2026-12-03",
@@ -52,8 +79,14 @@
    "clip": "sh3-003/B_chatgpt",
    "postId": "85090b31-3e2e-44b8-9290-55cf291ed9c5",
    "format": "B",
-   "status": "entwurf",
-   "pruefung": "@bignoel_official (Namenseinblendung im Clip)"
+   "status": "veroeffentlicht-eingeplant",
+   "pruefung": "@bignoel_official (Namenseinblendung im Clip)",
+   "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
+   "tiktok_instagram": "eingeplant",
+   "youtube": {
+    "status": "offen",
+    "publicationId": "71db8a39-bdc1-4920-b783-dc57094627a2"
+   }
   },
   {
    "datum": "2026-12-04",
@@ -61,8 +94,14 @@
    "clip": "sh3-000/A_follow",
    "postId": "bfa36b1b-07bb-476a-8bb5-7583e088800d",
    "format": "A",
-   "status": "wartet auf Namen",
-   "pruefung": "drei Personen auf dem Sofa unbekannt – Namen/Tags von Steven"
+   "status": "veroeffentlicht-eingeplant",
+   "pruefung": "drei Personen auf dem Sofa unbekannt – Namen/Tags von Steven",
+   "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
+   "tiktok_instagram": "eingeplant",
+   "youtube": {
+    "status": "offen",
+    "publicationId": "8edebfd1-d98f-4eae-9458-bde89427157e"
+   }
   },
   {
    "datum": "2026-12-04",
@@ -70,8 +109,14 @@
    "clip": "sh3-001/A_5k",
    "postId": "99566b23-9a87-498c-a385-e1e65bbb2bf6",
    "format": "A",
-   "status": "wartet auf Namen",
-   "pruefung": "Mann mit roter Mütze + Frau (Von Dutch) unbekannt – Namen/Tags von Steven"
+   "status": "veroeffentlicht-eingeplant",
+   "pruefung": "Mann mit roter Mütze + Frau (Von Dutch) unbekannt – Namen/Tags von Steven",
+   "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
+   "tiktok_instagram": "eingeplant",
+   "youtube": {
+    "status": "offen",
+    "publicationId": "e76ea500-cb6b-4146-83a3-b8604d58f036"
+   }
   },
   {
    "datum": "2026-12-05",
@@ -79,8 +124,14 @@
    "clip": "sh3-003/A_winner",
    "postId": "68911944-54b4-4286-90e8-c5ab27685857",
    "format": "A",
-   "status": "entwurf",
-   "pruefung": "@kshiday (im Ton genannt); Host-Tag entfernt (nicht verifiziert)"
+   "status": "veroeffentlicht-eingeplant",
+   "pruefung": "@kshiday (im Ton genannt); Host-Tag entfernt (nicht verifiziert)",
+   "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
+   "tiktok_instagram": "eingeplant",
+   "youtube": {
+    "status": "offen",
+    "publicationId": "df4f54cd-3162-4129-83d6-cb8bf0063c6f"
+   }
   },
   {
    "datum": "2026-12-05",
@@ -88,8 +139,14 @@
    "clip": "sh3-002/A_sky2",
    "postId": "03f63327-cb8b-4552-9dd2-ba1a693b44d7",
    "format": "A",
-   "status": "wartet auf Namen",
-   "pruefung": "Sprecherin vermutlich DJ SkyHigh Baby, NICHT verifiziert – bei Bestätigung Titel 'DJ SkyHigh Baby …' + Tag @djskyhighbaby und Entwurf per draft_update (YouTube publishAt danach neu setzen)"
+   "status": "veroeffentlicht-eingeplant",
+   "pruefung": "Sprecherin vermutlich DJ SkyHigh Baby, NICHT verifiziert – bei Bestätigung Titel 'DJ SkyHigh Baby …' + Tag @djskyhighbaby und Entwurf per draft_update (YouTube publishAt danach neu setzen)",
+   "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
+   "tiktok_instagram": "eingeplant",
+   "youtube": {
+    "status": "offen",
+    "publicationId": "addcd86b-d73b-489b-8e24-745586c53241"
+   }
   },
   {
    "datum": "2026-12-06",
