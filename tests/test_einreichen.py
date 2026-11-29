@@ -173,7 +173,7 @@ def check_postplan(plan, names, konten, root=ROOT, warn=None):
         assert s["konto"] in konten, f"unbekanntes Konto: {s}"
         if s["kampagne"] not in names and warn is not None: warn.append(f"Kampagne '{s['kampagne']}' fehlt in plan/waechter.json (kampagnen) – Zeile ergänzen")
     for s in slots:
-        # Ausnahme (Stevens Anweisung 19.11., team_state "KAI-CENAT-WACHE"): Livewatch-Clips der Kai-Wache bis 23.11. 00:30 ohne Zeitgrenze
+        # Ausnahme (Stevens Anweisung 19.11., team_state "KAI-CENAT-WACHE"): Livewatch-Clips der Kai-Wache bis 23.11. 00:30 (nur der Konsistenztest lässt sie zu; der Wächter meldet solche Posts weiterhin als „nach 19:30“)
         kai_wache = s["kampagne"] == "Kai Cenat GTA 6" and "2026-11-19" <= s["datum"] <= "2026-11-22"
         assert re.fullmatch(r"\d\d:\d\d", s["zeit"]) and (s["zeit"] <= REAL["postzeit_ende"] or kai_wache), f"nie nach 19:30: {s}"
         assert s["zeit"] != "18:00", "nie zur Short-Zeit"
