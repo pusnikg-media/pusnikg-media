@@ -1,0 +1,133 @@
+{
+ "updated": "2026-11-29T11:29:50Z",
+ "tag": "streamhouse-proxy",
+ "seg_seconds": 840,
+ "episodes": [
+  {
+   "ep": 3,
+   "source_name": "STREAM HOUSE LA EP3 MASTERver2.mp4",
+   "source": {
+    "w": 3840,
+    "h": 2160,
+    "dur": 3249.813333,
+    "bytes": 18292970840
+   },
+   "segments": [
+    {
+     "asset": "sh-ep3-000.mp4",
+     "start": 0,
+     "bytes": 247566702,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-000.mp4"
+    },
+    {
+     "asset": "sh-ep3-001.mp4",
+     "start": 840,
+     "bytes": 296685468,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-001.mp4"
+    },
+    {
+     "asset": "sh-ep3-002.mp4",
+     "start": 1680,
+     "bytes": 200424261,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-002.mp4"
+    },
+    {
+     "asset": "sh-ep3-003.mp4",
+     "start": 2520,
+     "bytes": 213776257,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-003.mp4"
+    }
+   ]
+  },
+  {
+   "ep": 2,
+   "source_name": "STREAM HOUSE LA EP2 MASTER.mp4",
+   "source": {
+    "w": 3840,
+    "h": 2160,
+    "dur": 3603.136,
+    "bytes": 20282500962
+   },
+   "segments": [
+    {
+     "asset": "sh-ep2-000.mp4",
+     "start": 0,
+     "bytes": 231194758,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep2-000.mp4"
+    },
+    {
+     "asset": "sh-ep2-001.mp4",
+     "start": 840,
+     "bytes": 208062744,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep2-001.mp4"
+    },
+    {
+     "asset": "sh-ep2-002.mp4",
+     "start": 1680,
+     "bytes": 179488849,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep2-002.mp4"
+    },
+    {
+     "asset": "sh-ep2-003.mp4",
+     "start": 2520,
+     "bytes": 182414115,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep2-003.mp4"
+    },
+    {
+     "asset": "sh-ep2-004.mp4",
+     "start": 3360,
+     "bytes": 64029153,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep2-004.mp4"
+    }
+   ]
+  },
+  {
+   "ep": 1,
+   "source_name": "STREAM HOUSE LA EP1.mp4",
+   "source": {
+    "w": 1920,
+    "h": 1080,
+    "dur": 4564.181333,
+    "bytes": 5886632671
+   },
+   "segments": [
+    {
+     "asset": "sh-ep1-000.mp4",
+     "start": 0,
+     "bytes": 244455315,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep1-000.mp4"
+    },
+    {
+     "asset": "sh-ep1-001.mp4",
+     "start": 840,
+     "bytes": 219392942,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep1-001.mp4"
+    },
+    {
+     "asset": "sh-ep1-002.mp4",
+     "start": 1680,
+     "bytes": 178796569,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep1-002.mp4"
+    },
+    {
+     "asset": "sh-ep1-003.mp4",
+     "start": 2520,
+     "bytes": 189210014,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep1-003.mp4"
+    },
+    {
+     "asset": "sh-ep1-004.mp4",
+     "start": 3360,
+     "bytes": 218018201,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep1-004.mp4"
+    },
+    {
+     "asset": "sh-ep1-005.mp4",
+     "start": 4200,
+     "bytes": 119439694,
+     "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep1-005.mp4"
+    }
+   ]
+  }
+ ]
+}
