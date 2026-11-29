@@ -1,10 +1,63 @@
 {
  "ok": true,
  "name": "sh3-002",
- "sig": "c42f05e54273",
+ "sig": "096d1b1a4d34",
  "attempts": 1,
  "source": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-002.mp4",
  "scan": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/scan/scan.json",
- "clips": [],
- "phase": "scanned"
+ "clips": [
+  {
+   "id": "A_sky1",
+   "ok": true,
+   "seconds": 22.59,
+   "title": "NOEL SAYS DJ SKYHIGH BABY GOT PISSED OVE",
+   "file": "sh3-002_A_sky1.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/qa/sh3-002_A_sky1.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "Noel Says DJ SkyHigh Baby Got PISSED Over One Extra Take 😳",
+   "hints": [
+    "Kontextsatz hat 11 Wörter – auf höchstens 8 kürzen (Name, Pointe, Emoji)"
+   ],
+   "sig": "c8f7c1aa6c62",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/sh3-002_A_sky1.mp4"
+  },
+  {
+   "id": "A_sky2",
+   "ok": true,
+   "seconds": 15.5,
+   "title": "DJ SKYHIGH BABY IS NOT LETTING THE STUDI",
+   "file": "sh3-002_A_sky2.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/qa/sh3-002_A_sky2.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "DJ SkyHigh Baby Is NOT Letting The Studio Rules Slide 😤",
+   "hints": [
+    "Kontextsatz hat 10 Wörter – auf höchstens 8 kürzen (Name, Pointe, Emoji)"
+   ],
+   "sig": "5542b0d54ab8",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/sh3-002_A_sky2.mp4"
+  },
+  {
+   "id": "B_drawers",
+   "ok": true,
+   "seconds": 19.33,
+   "title": "WHEN YOUR \"BEST VERSE\" IS A LIST OF UNDE",
+   "file": "sh3-002_B_drawers.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/qa/sh3-002_B_drawers.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "When your \"best verse\" is a list of underwear needs 😭",
+   "style": "mini",
+   "hints": [
+    "Mini-Text hat 10 Wörter – höchstens 5 (sonst style box nehmen)"
+   ],
+   "sig": "68eb0867b957",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-002/sh3-002_B_drawers.mp4"
+  }
+ ],
+ "phase": "rendered"
 }
