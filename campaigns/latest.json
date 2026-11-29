@@ -1,7 +1,9 @@
 {
- "at": "2026-11-29T11:22:04+00:00",
+ "at": "2026-11-29T12:08:42+00:00",
  "errors": [],
- "new": [],
+ "new": [
+  "5ef17705-4888-44d0-836a-8ecdc074e547"
+ ],
  "items": [
   {
    "first": "2026-11-24T06:18:36+00:00",
@@ -22,7 +24,7 @@
    "budget": 4000.0,
    "clippers": 18,
    "age": "5d",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -79,7 +81,7 @@
    "budget": 4000.0,
    "clippers": 5,
    "age": "5d",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -120,57 +122,6 @@
    "gone": false
   },
   {
-   "first": "2026-11-16T07:48:38+00:00",
-   "id": "2e7ca35e-4cff-4755-bae8-8f9f5d727c0b",
-   "url": "https://contentrewards.com/c/campaigns/2e7ca35e-4cff-4755-bae8-8f9f5d727c0b",
-   "title": "Daise — Dollfaces + Charm Bracelets Clipping",
-   "brand": "Clip Influence",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram"
-   ],
-   "pool": false,
-   "rate": 2.0,
-   "rate_max": 2.0,
-   "spent": 3300.0,
-   "budget": 10000.0,
-   "clippers": 44,
-   "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
-   "brief": [],
-   "platform_rates": {
-    "instagram": {
-     "rate": 2.0,
-     "min_payout": 2.0,
-     "max_payout": 300.0
-    },
-    "tiktok": {
-     "rate": 2.0,
-     "min_payout": 2.0,
-     "max_payout": 300.0
-    }
-   },
-   "description": "Get Paid $2/thousand views to clip for Daise — Dollfaces + Charm Bracelets! Create viral clips showcasing the Dollfaces + Charm Bracelets and get paid. (THEME PAGES).",
-   "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Entertainment",
-   "files": 3,
-   "detail_at": "2026-11-28T18:03:32+00:00",
-   "paid_24h": 500.0,
-   "left": 6700.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (3 Dateien)"
-   ],
-   "score": 15.0,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-11-28T06:20:17+00:00",
    "id": "207e5f31-b800-4b65-a9ba-c63609ac26c0",
    "url": "https://contentrewards.com/c/campaigns/207e5f31-b800-4b65-a9ba-c63609ac26c0",
@@ -184,11 +135,11 @@
    "pool": false,
    "rate": 1.5,
    "rate_max": 1.5,
-   "spent": 8400.0,
+   "spent": 8500.0,
    "budget": 20000.0,
    "clippers": 77,
    "age": "2d",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -208,8 +159,8 @@
    "category": "Entertainment",
    "files": 3,
    "detail_at": "2026-11-28T06:20:17+00:00",
-   "paid_24h": 4700.0,
-   "left": 11600.0,
+   "paid_24h": 4800.0,
+   "left": 11500.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": true,
@@ -240,7 +191,7 @@
    "budget": 10500.0,
    "clippers": 255,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -298,9 +249,9 @@
    "rate_max": 1.5,
    "spent": 3300.0,
    "budget": 40000.0,
-   "clippers": 174,
+   "clippers": 175,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -357,7 +308,7 @@
    "budget": 4000.0,
    "clippers": 1900,
    "age": "6mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -414,7 +365,7 @@
    "budget": 17500.0,
    "clippers": 23,
    "age": "3w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -463,7 +414,7 @@
    "budget": 173000.0,
    "clippers": 993,
    "age": "4mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "youtube": {
@@ -526,9 +477,9 @@
    "rate_max": 2.0,
    "spent": 1900.0,
    "budget": 12400.0,
-   "clippers": 36,
+   "clippers": 37,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -585,9 +536,9 @@
    "rate_max": 2.0,
    "spent": 97400.0,
    "budget": 100100.0,
-   "clippers": 427,
+   "clippers": 424,
    "age": "5mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "youtube": {
@@ -646,7 +597,7 @@
    "budget": 23000.0,
    "clippers": 82,
    "age": "3mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -707,7 +658,7 @@
    "budget": 10000.0,
    "clippers": 209,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -773,7 +724,7 @@
    "budget": 1000.0,
    "clippers": 3,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -827,7 +778,7 @@
    "budget": 3000.0,
    "clippers": 98,
    "age": "5d",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -886,7 +837,7 @@
    "budget": 258399.99999999997,
    "clippers": 4400,
    "age": "6mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -945,7 +896,7 @@
    "budget": 26300.0,
    "clippers": 108,
    "age": "2mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1004,7 +955,7 @@
    "budget": 10500.0,
    "clippers": 135,
    "age": "3w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1058,11 +1009,11 @@
    "pool": false,
    "rate": 1.5,
    "rate_max": 1.5,
-   "spent": 1545.0,
+   "spent": 1600.0,
    "budget": 4000.0,
    "clippers": 129,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1093,8 +1044,8 @@
    "files": 1,
    "hidden_rules": 1,
    "detail_at": "2026-11-29T11:22:04+00:00",
-   "paid_24h": 300.0,
-   "left": 2455.0,
+   "paid_24h": 400.0,
+   "left": 2400.0,
    "views_needed": 666,
    "account": "Sonstige",
    "ok": true,
@@ -1126,7 +1077,7 @@
    "budget": 5000.0,
    "clippers": 28,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1185,7 +1136,7 @@
    "budget": 5300.0,
    "clippers": 50,
    "age": "2mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1237,7 +1188,7 @@
    "budget": 3200.0,
    "clippers": 82,
    "age": "4d",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1297,7 +1248,7 @@
    "budget": 2500.0,
    "clippers": 33,
    "age": "4w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1355,7 +1306,7 @@
    "budget": 8500.0,
    "clippers": 19,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [
     "Only clip the official FaZe Flank Invitational broadcast (twitch.tv/faze, twitch.tv/zoomaa) or the players' own POV streams",
     "Keep the FaZe Flank Invitational logo on screen for the whole clip, never over the action",
@@ -1430,7 +1381,7 @@
    "budget": 1500.0,
    "clippers": 9,
    "age": "3w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1538,9 +1489,9 @@
    "rate_max": 1.0,
    "spent": 7300.0,
    "budget": 10000.0,
-   "clippers": 258,
+   "clippers": 260,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1601,7 +1552,7 @@
    "budget": 7000.0,
    "clippers": 11,
    "age": "2mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [
     "Jesus debe aparecer en minimo el 85% del video",
     "El video debe durar minimo 15 segundos",
@@ -1666,7 +1617,7 @@
    "budget": 20000.0,
    "clippers": 34,
    "age": "3mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1735,7 +1686,7 @@
    "budget": 12000.0,
    "clippers": 46,
    "age": "2mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [
     "✅ Publica mínimo 2 videos cortos al día en todas las redes",
     "✅ Sabri tiene que aparecer hablando minimo un 75% del video.",
@@ -1817,7 +1768,7 @@
    "budget": 5000.0,
    "clippers": 15,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1876,7 +1827,7 @@
    "budget": 2500.0,
    "clippers": 23,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1931,11 +1882,11 @@
    "pool": false,
    "rate": 1.0,
    "rate_max": 1.0,
-   "spent": 469.0,
+   "spent": 471.0,
    "budget": 10000.0,
    "clippers": 29,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1967,7 +1918,7 @@
    "hidden_rules": 1,
    "detail_at": "2026-11-28T06:20:17+00:00",
    "paid_24h": 0,
-   "left": 9531.0,
+   "left": 9529.0,
    "views_needed": 2000,
    "account": "Sonstige",
    "ok": true,
@@ -2001,7 +1952,7 @@
    "budget": 2000.0,
    "clippers": 61,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2047,6 +1998,51 @@
    "gone": false
   },
   {
+   "first": "2026-11-29T12:08:42+00:00",
+   "id": "5ef17705-4888-44d0-836a-8ecdc074e547",
+   "url": "https://contentrewards.com/c/campaigns/5ef17705-4888-44d0-836a-8ecdc074e547",
+   "title": "Stealthy.lol [Faceless Screen Recording] - $2 CPM",
+   "brand": "Clip Max",
+   "verified": false,
+   "platforms": [
+    "tiktok"
+   ],
+   "pool": false,
+   "rate": 2.0,
+   "rate_max": 2.0,
+   "spent": 460.0,
+   "budget": 2000.0,
+   "clippers": 25,
+   "age": "3w",
+   "last": "2026-11-29T12:08:42+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 2.0,
+     "min_payout": 4.0,
+     "max_payout": 300.0
+    }
+   },
+   "description": "The easiest campaign ever! Join our Discord to receive ready-made clips from ClipMax. No editing, recording or clipping needed! Simply: * Join Discord and get your clips. * Post them on TikTok. * Use the required bio and hashtags. That’s it! We do the work, you post and earn.",
+   "status": "Accepting clips",
+   "launched": "3 weeks ago",
+   "category": "Technology",
+   "files": 5,
+   "detail_at": "2026-11-29T12:08:42+00:00",
+   "paid_24h": 0,
+   "left": 1540.0,
+   "views_needed": 2000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (5 Dateien)"
+   ],
+   "score": 8.0,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-11-16T07:48:38+00:00",
    "id": "07d35069-c63d-4382-bf14-0a70921f7693",
    "url": "https://contentrewards.com/c/campaigns/07d35069-c63d-4382-bf14-0a70921f7693",
@@ -2064,7 +2060,7 @@
    "budget": 2300.0,
    "clippers": 47,
    "age": "2mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [
     "@CashOnlyJon",
     "Up to $250 Per Reel + $1,000 Bonus",
@@ -2138,7 +2134,7 @@
    "budget": 1500.0,
    "clippers": 13,
    "age": "3w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2175,6 +2171,63 @@
    "gone": false
   },
   {
+   "first": "2026-11-16T07:48:38+00:00",
+   "id": "2ade1fa0-ef91-40c6-af02-6ec52d2f5685",
+   "url": "https://contentrewards.com/c/campaigns/2ade1fa0-ef91-40c6-af02-6ec52d2f5685",
+   "title": "Lucas Clipping Cycle 2",
+   "brand": "Lucas clipping",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 3200.0,
+   "budget": 4900.0,
+   "clippers": 38,
+   "age": "2mo",
+   "last": "2026-11-29T12:08:42+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 5.0,
+     "max_payout": 150.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 5.0,
+     "max_payout": 150.0
+    },
+    "youtube": {
+     "rate": 1.0,
+     "min_payout": 5.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "Clippe Lucas - créateur lifestyle luxe & mindset (Dubaï). Transforme ses vlogs, ses rushs Cannes/Côte d'Azur et ses passages où il parle en clips courts pour TikTok, Insta & YT Shorts. Payé aux vues. Comptes dédiés à son image.",
+   "status": "Accepting clips",
+   "launched": "2 months ago",
+   "category": "Fan Page",
+   "files": 2,
+   "detail_at": "2026-11-29T06:16:30+00:00",
+   "paid_24h": 200.0,
+   "left": 1700.0,
+   "views_needed": 5000,
+   "account": "Pusnik IRL",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (2 Dateien)"
+   ],
+   "score": 7.7,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-11-18T06:24:15+00:00",
    "id": "40046522-56d9-45ad-9198-faea8eca90c6",
    "url": "https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6",
@@ -2192,7 +2245,7 @@
    "budget": 2000.0,
    "clippers": 9,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2298,11 +2351,11 @@
    "pool": false,
    "rate": 1.5,
    "rate_max": 1.5,
-   "spent": 526.0,
+   "spent": 527.0,
    "budget": 1000.0,
    "clippers": 80,
    "age": "5d",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2338,8 +2391,8 @@
    "files": 1,
    "hidden_rules": 1,
    "detail_at": "2026-11-27T06:23:17+00:00",
-   "paid_24h": 226.0,
-   "left": 474.0,
+   "paid_24h": 227.0,
+   "left": 473.0,
    "views_needed": 1000,
    "account": "Pusnik IRL",
    "ok": true,
@@ -2369,11 +2422,11 @@
    "pool": false,
    "rate": 1.15,
    "rate_max": 1.15,
-   "spent": 807.0,
+   "spent": 808.0,
    "budget": 1100.0,
    "clippers": 10,
    "age": "3d",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -2408,13 +2461,13 @@
    "category": "Entertainment",
    "files": 3,
    "detail_at": "2026-11-28T12:07:16+00:00",
-   "paid_24h": 256.0,
-   "left": 293.0,
+   "paid_24h": 257.0,
+   "left": 292.0,
    "views_needed": 4000,
    "account": "Pusnik IRL",
    "ok": false,
    "why_not": [
-    "nur noch 293 $ im Topf"
+    "nur noch 292 $ im Topf"
    ],
    "flags": [
     "Material liegt bei (3 Dateien)"
@@ -2441,7 +2494,7 @@
    "budget": 1000.0,
    "clippers": 2,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2498,7 +2551,7 @@
    "budget": 5000.0,
    "clippers": 18,
    "age": "3w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "x": {
@@ -2568,7 +2621,7 @@
    "budget": 4000.0,
    "clippers": 21,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -2635,7 +2688,7 @@
    "budget": 1500.0,
    "clippers": 27,
    "age": "3w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2673,63 +2726,6 @@
   },
   {
    "first": "2026-11-16T07:48:38+00:00",
-   "id": "2ade1fa0-ef91-40c6-af02-6ec52d2f5685",
-   "url": "https://contentrewards.com/c/campaigns/2ade1fa0-ef91-40c6-af02-6ec52d2f5685",
-   "title": "Lucas Clipping Cycle 2",
-   "brand": "Lucas clipping",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 3100.0,
-   "budget": 4900.0,
-   "clippers": 36,
-   "age": "2mo",
-   "last": "2026-11-29T11:22:04+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 5.0,
-     "max_payout": 150.0
-    },
-    "instagram": {
-     "rate": 1.0,
-     "min_payout": 5.0,
-     "max_payout": 150.0
-    },
-    "youtube": {
-     "rate": 1.0,
-     "min_payout": 5.0,
-     "max_payout": 150.0
-    }
-   },
-   "description": "Clippe Lucas - créateur lifestyle luxe & mindset (Dubaï). Transforme ses vlogs, ses rushs Cannes/Côte d'Azur et ses passages où il parle en clips courts pour TikTok, Insta & YT Shorts. Payé aux vues. Comptes dédiés à son image.",
-   "status": "Accepting clips",
-   "launched": "2 months ago",
-   "category": "Fan Page",
-   "files": 2,
-   "detail_at": "2026-11-29T06:16:30+00:00",
-   "paid_24h": 100.0,
-   "left": 1800.0,
-   "views_needed": 5000,
-   "account": "Pusnik IRL",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (2 Dateien)"
-   ],
-   "score": 6.9,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-16T07:48:38+00:00",
    "id": "6fe4c1aa-c8ca-4836-836b-01ab2540b337",
    "url": "https://contentrewards.com/c/campaigns/6fe4c1aa-c8ca-4836-836b-01ab2540b337",
    "title": "It's Personal Podcast Clipping Campaign",
@@ -2747,7 +2743,7 @@
    "budget": 5000.0,
    "clippers": 86,
    "age": "4mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2804,7 +2800,7 @@
    "budget": 1500.0,
    "clippers": 31,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2862,7 +2858,7 @@
    "budget": 25000.0,
    "clippers": 917,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {},
    "description": "Clip content from Lacy's social media accounts (TikTok, IG, YT) READ THE RULES AND REQUIREMENTS HERE: Campaign ending 21st of December.",
@@ -2904,7 +2900,7 @@
    "budget": 353000.0,
    "clippers": 362,
    "age": "12mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [
     "Ne pas dénigrer l'image de Yomi Denzel et d'autres créateurs",
     "Content requirements",
@@ -2973,7 +2969,7 @@
    "budget": 1000.0,
    "clippers": 5700,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3025,7 +3021,7 @@
    "budget": 2000.0,
    "clippers": 519,
    "age": "2mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3071,7 +3067,7 @@
    "budget": 2000.0,
    "clippers": 111,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3105,75 +3101,6 @@
    "gone": false
   },
   {
-   "first": "2026-11-22T12:01:10+00:00",
-   "id": "76893dce-b122-4a37-8042-c8d7229d086d",
-   "url": "https://contentrewards.com/c/campaigns/76893dce-b122-4a37-8042-c8d7229d086d",
-   "title": "VAVADA",
-   "brand": "VAVADA",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube",
-    "x",
-    "facebook"
-   ],
-   "pool": false,
-   "rate": 0.5,
-   "rate_max": 0.5,
-   "spent": 4500.0,
-   "budget": 5000.0,
-   "clippers": 308,
-   "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 0.5,
-     "min_payout": 0.5,
-     "max_payout": 500.0
-    },
-    "instagram": {
-     "rate": 0.5,
-     "min_payout": 0.5,
-     "max_payout": 500.0
-    },
-    "youtube": {
-     "rate": 0.5,
-     "min_payout": 0.5,
-     "max_payout": 500.0
-    },
-    "facebook": {
-     "rate": 0.5,
-     "min_payout": 0.5,
-     "max_payout": 500.0
-    },
-    "x": {
-     "rate": 0.5,
-     "min_payout": 0.5,
-     "max_payout": 500.0
-    }
-   },
-   "description": "VAVADA — Post Clips & Get Views Create and post engaging clips in English on your own account. Choose a format that works for your audience: sports, gaming, humour, highlights or other entertaining content.",
-   "status": "Accepting clips",
-   "launched": "2 weeks ago",
-   "category": "Gambling",
-   "files": 1,
-   "detail_at": "2026-11-28T18:03:32+00:00",
-   "paid_24h": 900.0,
-   "left": 500.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (1 Dateien)"
-   ],
-   "score": 6.3,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-11-24T18:10:27+00:00",
    "id": "fe4d1c34-4ed5-4895-9995-0d63bb5cb5a8",
    "url": "https://contentrewards.com/c/campaigns/fe4d1c34-4ed5-4895-9995-0d63bb5cb5a8",
@@ -3188,11 +3115,11 @@
    "pool": false,
    "rate": 1.0,
    "rate_max": 2.0,
-   "spent": 951.0,
+   "spent": 952.0,
    "budget": 2300.0,
    "clippers": 25,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -3218,8 +3145,8 @@
    "files": 3,
    "hidden_rules": 1,
    "detail_at": "2026-11-28T06:20:17+00:00",
-   "paid_24h": 57.0,
-   "left": 1349.0,
+   "paid_24h": 58.0,
+   "left": 1348.0,
    "views_needed": 1500,
    "account": "Pusnik IRL",
    "ok": true,
@@ -3252,7 +3179,7 @@
    "budget": 5000.0,
    "clippers": 27,
    "age": "2mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3319,7 +3246,7 @@
    "budget": 20000.0,
    "clippers": 1700,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {},
    "description": "Get paid to clip the best/funniest moments from CORE content! ⬇️",
@@ -3336,6 +3263,75 @@
    "why_not": [],
    "flags": [
     "Material liegt bei (4 Dateien)"
+   ],
+   "score": 6.2,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-11-22T12:01:10+00:00",
+   "id": "76893dce-b122-4a37-8042-c8d7229d086d",
+   "url": "https://contentrewards.com/c/campaigns/76893dce-b122-4a37-8042-c8d7229d086d",
+   "title": "VAVADA",
+   "brand": "VAVADA",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "x",
+    "facebook"
+   ],
+   "pool": false,
+   "rate": 0.5,
+   "rate_max": 0.5,
+   "spent": 4600.0,
+   "budget": 5000.0,
+   "clippers": 308,
+   "age": "2w",
+   "last": "2026-11-29T12:08:42+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 0.5,
+     "min_payout": 0.5,
+     "max_payout": 500.0
+    },
+    "instagram": {
+     "rate": 0.5,
+     "min_payout": 0.5,
+     "max_payout": 500.0
+    },
+    "youtube": {
+     "rate": 0.5,
+     "min_payout": 0.5,
+     "max_payout": 500.0
+    },
+    "facebook": {
+     "rate": 0.5,
+     "min_payout": 0.5,
+     "max_payout": 500.0
+    },
+    "x": {
+     "rate": 0.5,
+     "min_payout": 0.5,
+     "max_payout": 500.0
+    }
+   },
+   "description": "VAVADA — Post Clips & Get Views Create and post engaging clips in English on your own account. Choose a format that works for your audience: sports, gaming, humour, highlights or other entertaining content.",
+   "status": "Accepting clips",
+   "launched": "2 weeks ago",
+   "category": "Gambling",
+   "files": 1,
+   "detail_at": "2026-11-28T18:03:32+00:00",
+   "paid_24h": 1000.0,
+   "left": 400.0,
+   "views_needed": 1000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (1 Dateien)"
    ],
    "score": 6.2,
    "joined": null,
@@ -3360,7 +3356,7 @@
    "budget": 3000.0,
    "clippers": 27,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3422,7 +3418,7 @@
    "budget": 5000.0,
    "clippers": 17,
    "age": "3mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -3461,6 +3457,68 @@
    "gone": false
   },
   {
+   "first": "2026-11-28T06:20:17+00:00",
+   "id": "c8bda3e4-2635-40a1-a21a-d034accc016a",
+   "url": "https://contentrewards.com/c/campaigns/c8bda3e4-2635-40a1-a21a-d034accc016a",
+   "title": "J2 Hundred Clipping  | $1,000 Budget!",
+   "brand": "MGCPM",
+   "verified": false,
+   "platforms": [
+    "tiktok"
+   ],
+   "pool": false,
+   "rate": 0.85,
+   "rate_max": 0.85,
+   "spent": 486.0,
+   "budget": 1000.0,
+   "clippers": 25,
+   "age": "2d",
+   "last": "2026-11-29T12:08:42+00:00",
+   "brief": [
+    "Must use recent content linked (YouTube videos + Kick Streams)",
+    "Must use content no longer than 1 month old",
+    "Must use #j2hundred + #j2 on every post",
+    "Every caption must direct viewers to J2’s stream (see guide for examples)",
+    "Must mention J2’s name on any on screen text (J2 goes here…. For example)",
+    "Content/Captions mustn't tarnish his image( can’t make him look bad)",
+    "Must have US, UK, EUR, CAN, AUS or NZ audience",
+    "Creator requirements",
+    "An",
+    "experienced clipper",
+    "able to pull the best moments from",
+    "live streams",
+    "and",
+    "YouTube videos",
+    "and repurpose them as quality clips built for virality!"
+   ],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 1.2,
+     "max_payout": 80.0
+    }
+   },
+   "description": "J2 Hundred one of the biggest streamers in the UK with over 4M+ followers across platforms! He streams on Kick and has some crazy content that’s perfect for short form. This campaign will be solely built around promoting those moments while following ALL campaign guidelines!",
+   "status": "Accepting clips",
+   "launched": "yesterday",
+   "category": "Personal Brand",
+   "files": 4,
+   "views": 290900,
+   "detail_at": "2026-11-28T06:20:17+00:00",
+   "paid_24h": 159.0,
+   "left": 514.0,
+   "views_needed": 1200,
+   "account": "Pusnik IRL",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (4 Dateien)"
+   ],
+   "score": 6.0,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-11-16T07:48:38+00:00",
    "id": "19859ab5-057c-4cff-847c-93155c896827",
    "url": "https://contentrewards.com/c/campaigns/19859ab5-057c-4cff-847c-93155c896827",
@@ -3479,7 +3537,7 @@
    "budget": 2500.0,
    "clippers": 122,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [
     "NEWEST EPISODE - CLIP THIS ONE:",
     "youtu.be/hfaCgw_alj0",
@@ -3534,68 +3592,6 @@
    "gone": false
   },
   {
-   "first": "2026-11-28T06:20:17+00:00",
-   "id": "c8bda3e4-2635-40a1-a21a-d034accc016a",
-   "url": "https://contentrewards.com/c/campaigns/c8bda3e4-2635-40a1-a21a-d034accc016a",
-   "title": "J2 Hundred Clipping  | $1,000 Budget!",
-   "brand": "MGCPM",
-   "verified": false,
-   "platforms": [
-    "tiktok"
-   ],
-   "pool": false,
-   "rate": 0.85,
-   "rate_max": 0.85,
-   "spent": 485.0,
-   "budget": 1000.0,
-   "clippers": 25,
-   "age": "2d",
-   "last": "2026-11-29T11:22:04+00:00",
-   "brief": [
-    "Must use recent content linked (YouTube videos + Kick Streams)",
-    "Must use content no longer than 1 month old",
-    "Must use #j2hundred + #j2 on every post",
-    "Every caption must direct viewers to J2’s stream (see guide for examples)",
-    "Must mention J2’s name on any on screen text (J2 goes here…. For example)",
-    "Content/Captions mustn't tarnish his image( can’t make him look bad)",
-    "Must have US, UK, EUR, CAN, AUS or NZ audience",
-    "Creator requirements",
-    "An",
-    "experienced clipper",
-    "able to pull the best moments from",
-    "live streams",
-    "and",
-    "YouTube videos",
-    "and repurpose them as quality clips built for virality!"
-   ],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 1.2,
-     "max_payout": 80.0
-    }
-   },
-   "description": "J2 Hundred one of the biggest streamers in the UK with over 4M+ followers across platforms! He streams on Kick and has some crazy content that’s perfect for short form. This campaign will be solely built around promoting those moments while following ALL campaign guidelines!",
-   "status": "Accepting clips",
-   "launched": "yesterday",
-   "category": "Personal Brand",
-   "files": 4,
-   "views": 290900,
-   "detail_at": "2026-11-28T06:20:17+00:00",
-   "paid_24h": 158.0,
-   "left": 515.0,
-   "views_needed": 1200,
-   "account": "Pusnik IRL",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (4 Dateien)"
-   ],
-   "score": 5.9,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-11-29T06:16:30+00:00",
    "id": "f410a2da-2434-490a-b26d-c9821d811d78",
    "url": "https://contentrewards.com/c/campaigns/f410a2da-2434-490a-b26d-c9821d811d78",
@@ -3611,11 +3607,11 @@
    "pool": false,
    "rate": 1.5,
    "rate_max": 1.5,
-   "spent": 401.0,
+   "spent": 402.0,
    "budget": 1000.0,
    "clippers": 67,
    "age": "3d",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3645,8 +3641,8 @@
    "category": "Movie Clips",
    "files": 5,
    "detail_at": "2026-11-29T06:16:30+00:00",
-   "paid_24h": 31.0,
-   "left": 599.0,
+   "paid_24h": 32.0,
+   "left": 598.0,
    "views_needed": 666,
    "account": "Sonstige",
    "ok": true,
@@ -3676,7 +3672,7 @@
    "budget": 12300.0,
    "clippers": 62,
    "age": "4mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -3706,6 +3702,72 @@
    "flags": [
     "Material liegt bei (2 Dateien)",
     "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 5.7,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-11-26T06:19:19+00:00",
+   "id": "a708a408-035f-4cdc-8ec5-67edbf5709f8",
+   "url": "https://contentrewards.com/c/campaigns/a708a408-035f-4cdc-8ec5-67edbf5709f8",
+   "title": "Viral Clips Logo Campaign",
+   "brand": "Lilia Clips",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "pool": false,
+   "rate": 0.75,
+   "rate_max": 0.75,
+   "spent": 888.0,
+   "budget": 1000.0,
+   "clippers": 50,
+   "age": "5d",
+   "last": "2026-11-29T12:08:42+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 0.75,
+     "min_payout": 1.5,
+     "max_payout": 100.0
+    },
+    "instagram": {
+     "rate": 0.75,
+     "min_payout": 1.5,
+     "max_payout": 100.0
+    },
+    "youtube": {
+     "rate": 0.75,
+     "min_payout": 1.5,
+     "max_payout": 100.0
+    },
+    "x": {
+     "rate": 0.75,
+     "min_payout": 1.5,
+     "max_payout": 100.0
+    }
+   },
+   "description": "Viral Clips Logo Campaign",
+   "status": "Accepting clips",
+   "launched": "5 days ago",
+   "category": "Entertainment",
+   "files": 1,
+   "detail_at": "2026-11-29T11:22:04+00:00",
+   "paid_24h": 208.0,
+   "left": 112.0,
+   "views_needed": 2000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "nur noch 112 $ im Topf"
+   ],
+   "flags": [
+    "Logo/Wasserzeichen Pflicht",
+    "Material liegt bei (1 Dateien)"
    ],
    "score": 5.7,
    "joined": null,
@@ -3786,7 +3848,7 @@
    "budget": 1000.0,
    "clippers": 63,
    "age": "3mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3822,72 +3884,6 @@
    "gone": false
   },
   {
-   "first": "2026-11-26T06:19:19+00:00",
-   "id": "a708a408-035f-4cdc-8ec5-67edbf5709f8",
-   "url": "https://contentrewards.com/c/campaigns/a708a408-035f-4cdc-8ec5-67edbf5709f8",
-   "title": "Viral Clips Logo Campaign",
-   "brand": "Lilia Clips",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube",
-    "x"
-   ],
-   "pool": false,
-   "rate": 0.75,
-   "rate_max": 0.75,
-   "spent": 884.0,
-   "budget": 1000.0,
-   "clippers": 50,
-   "age": "5d",
-   "last": "2026-11-29T11:22:04+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 0.75,
-     "min_payout": 1.5,
-     "max_payout": 100.0
-    },
-    "instagram": {
-     "rate": 0.75,
-     "min_payout": 1.5,
-     "max_payout": 100.0
-    },
-    "youtube": {
-     "rate": 0.75,
-     "min_payout": 1.5,
-     "max_payout": 100.0
-    },
-    "x": {
-     "rate": 0.75,
-     "min_payout": 1.5,
-     "max_payout": 100.0
-    }
-   },
-   "description": "Viral Clips Logo Campaign",
-   "status": "Accepting clips",
-   "launched": "5 days ago",
-   "category": "Entertainment",
-   "files": 1,
-   "detail_at": "2026-11-29T11:22:04+00:00",
-   "paid_24h": 204.0,
-   "left": 116.0,
-   "views_needed": 2000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "nur noch 116 $ im Topf"
-   ],
-   "flags": [
-    "Logo/Wasserzeichen Pflicht",
-    "Material liegt bei (1 Dateien)"
-   ],
-   "score": 5.6,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-11-28T06:20:17+00:00",
    "id": "bd74e532-4a7c-4da7-9d25-76a99142b79b",
    "url": "https://contentrewards.com/c/campaigns/bd74e532-4a7c-4da7-9d25-76a99142b79b",
@@ -3902,11 +3898,11 @@
    "pool": false,
    "rate": 1.0,
    "rate_max": 1.25,
-   "spent": 143.0,
+   "spent": 144.0,
    "budget": 1000.0,
    "clippers": 34,
    "age": "4d",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3932,8 +3928,8 @@
    "files": 1,
    "hidden_rules": 1,
    "detail_at": "2026-11-28T06:20:17+00:00",
-   "paid_24h": 55.0,
-   "left": 857.0,
+   "paid_24h": 56.0,
+   "left": 856.0,
    "views_needed": 1000,
    "account": "Pusnik G",
    "ok": true,
@@ -3965,7 +3961,7 @@
    "budget": 2100.0,
    "clippers": 109,
    "age": "3mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "youtube": {
@@ -4025,7 +4021,7 @@
    "budget": 1000.0,
    "clippers": 93,
    "age": "2mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [
     "Give context to clips if possible.",
     "Give high energy moments but does not have to be loud=funny only situations.",
@@ -4102,7 +4098,7 @@
    "budget": 1000.0,
    "clippers": 65,
    "age": "3w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4167,7 +4163,7 @@
    "budget": 1000.0,
    "clippers": 41,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4211,6 +4207,59 @@
    "gone": false
   },
   {
+   "first": "2026-11-16T07:48:38+00:00",
+   "id": "2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
+   "url": "https://contentrewards.com/c/campaigns/2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
+   "title": "WatchMeWin Clipping",
+   "brand": "WMW CLIPPING",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "pool": false,
+   "rate": 0.5,
+   "rate_max": 0.8,
+   "spent": 38800.0,
+   "budget": 39200.0,
+   "clippers": 180,
+   "age": "9mo",
+   "last": "2026-11-29T12:08:42+00:00",
+   "brief": [],
+   "platform_rates": {
+    "instagram": {
+     "rate": 0.8,
+     "min_payout": 2.0,
+     "max_payout": 50.0
+    },
+    "tiktok": {
+     "rate": 0.5,
+     "min_payout": 2.0,
+     "max_payout": 50.0
+    }
+   },
+   "description": "Clippo un nopelni 🎬💸",
+   "status": "Accepting clips",
+   "launched": "9 months ago",
+   "category": "Entertainment",
+   "files": 3,
+   "hidden_rules": 1,
+   "detail_at": "2026-11-27T06:23:17+00:00",
+   "paid_24h": 200.0,
+   "left": 400.0,
+   "views_needed": 2500,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (3 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 5.2,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-11-21T18:00:14+00:00",
    "id": "079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
    "url": "https://contentrewards.com/c/campaigns/079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
@@ -4229,7 +4278,7 @@
    "budget": 1800.0,
    "clippers": 33,
    "age": "4w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4286,7 +4335,7 @@
    "budget": 2000.0,
    "clippers": 136,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [
     "MUST HAVE: \"The Other Side of Hard with Ken Rideout\" on screen for the full clip. Clips without it are rejected",
     "MUST BE 25 to 60 seconds. Shorter or longer clips are rejected",
@@ -4421,7 +4470,7 @@
    "budget": 1500.0,
    "clippers": 29,
    "age": "8mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "youtube": {
@@ -4478,7 +4527,7 @@
    "budget": 4000.0,
    "clippers": 320,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4537,7 +4586,7 @@
    "budget": 2000.0,
    "clippers": 20,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4597,7 +4646,7 @@
    "budget": 1100.0,
    "clippers": 17,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -4653,7 +4702,7 @@
    "budget": 1500.0,
    "clippers": 35,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4687,6 +4736,57 @@
    "gone": false
   },
   {
+   "first": "2026-11-26T18:10:21+00:00",
+   "id": "c62ae0ca-97b7-4038-9c20-d0016add93cc",
+   "url": "https://contentrewards.com/c/campaigns/c62ae0ca-97b7-4038-9c20-d0016add93cc",
+   "title": "AI Game Making Clipping | Nilo",
+   "brand": "ClipScales",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 0.85,
+   "rate_max": 1.0,
+   "spent": 542.0,
+   "budget": 1000.0,
+   "clippers": 39,
+   "age": "1w",
+   "last": "2026-11-29T12:08:42+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 300.0
+    },
+    "youtube": {
+     "rate": 0.85,
+     "min_payout": 0.85,
+     "max_payout": 300.0
+    }
+   },
+   "description": "Create original, engaging short-form videos clipping Nilo, an AI that makes games. Easy Virality. Earn Big.",
+   "status": "Accepting clips",
+   "launched": "1 week ago",
+   "category": "Gaming",
+   "files": 2,
+   "detail_at": "2026-11-26T18:10:21+00:00",
+   "paid_24h": 59.0,
+   "left": 458.0,
+   "views_needed": 1000,
+   "account": "Pusnik G",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (2 Dateien)"
+   ],
+   "score": 4.8,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-11-24T12:21:05+00:00",
    "id": "ebc7dd27-5d08-4d06-86d5-659706286077",
    "url": "https://contentrewards.com/c/campaigns/ebc7dd27-5d08-4d06-86d5-659706286077",
@@ -4704,7 +4804,7 @@
    "budget": 2000.0,
    "clippers": 64,
    "age": "5mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4740,57 +4840,6 @@
    "gone": false
   },
   {
-   "first": "2026-11-26T18:10:21+00:00",
-   "id": "c62ae0ca-97b7-4038-9c20-d0016add93cc",
-   "url": "https://contentrewards.com/c/campaigns/c62ae0ca-97b7-4038-9c20-d0016add93cc",
-   "title": "AI Game Making Clipping | Nilo",
-   "brand": "ClipScales",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 0.85,
-   "rate_max": 1.0,
-   "spent": 541.0,
-   "budget": 1000.0,
-   "clippers": 39,
-   "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 300.0
-    },
-    "youtube": {
-     "rate": 0.85,
-     "min_payout": 0.85,
-     "max_payout": 300.0
-    }
-   },
-   "description": "Create original, engaging short-form videos clipping Nilo, an AI that makes games. Easy Virality. Earn Big.",
-   "status": "Accepting clips",
-   "launched": "1 week ago",
-   "category": "Gaming",
-   "files": 2,
-   "detail_at": "2026-11-26T18:10:21+00:00",
-   "paid_24h": 58.0,
-   "left": 459.0,
-   "views_needed": 1000,
-   "account": "Pusnik G",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (2 Dateien)"
-   ],
-   "score": 4.7,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-11-16T18:15:41+00:00",
    "id": "796d5d55-c4ae-4172-9670-4afd85668a4d",
    "url": "https://contentrewards.com/c/campaigns/796d5d55-c4ae-4172-9670-4afd85668a4d",
@@ -4810,7 +4859,7 @@
    "budget": 6000.0,
    "clippers": 105,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4867,11 +4916,11 @@
    "pool": false,
    "rate": 1.0,
    "rate_max": 1.0,
-   "spent": 696.0,
+   "spent": 697.0,
    "budget": 1000.0,
    "clippers": 50,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -4891,8 +4940,8 @@
    "category": "Entertainment",
    "files": 6,
    "detail_at": "2026-11-27T06:23:17+00:00",
-   "paid_24h": 30.0,
-   "left": 304.0,
+   "paid_24h": 31.0,
+   "left": 303.0,
    "views_needed": 2000,
    "account": "Sonstige",
    "ok": false,
@@ -4925,7 +4974,7 @@
    "budget": 1000.0,
    "clippers": 39,
    "age": "3w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4984,9 +5033,9 @@
    "rate_max": 1.0,
    "spent": 8300.0,
    "budget": 9000.0,
-   "clippers": 84,
+   "clippers": 85,
    "age": "2mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5037,65 +5086,6 @@
    "gone": false
   },
   {
-   "first": "2026-11-16T07:48:38+00:00",
-   "id": "19d077ab-9fe1-4687-aa2e-f016328d462b",
-   "url": "https://contentrewards.com/c/campaigns/19d077ab-9fe1-4687-aa2e-f016328d462b",
-   "title": "Clips de Adriano Finucci - 1.5$ por 1000 visitas",
-   "brand": "Adriano Finucci Clipping",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 0.5,
-   "rate_max": 1.5,
-   "spent": 1451.0,
-   "budget": 3000.0,
-   "clippers": 45,
-   "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 0.5,
-     "min_payout": 2.5,
-     "max_payout": 60.0
-    },
-    "instagram": {
-     "rate": 1.5,
-     "min_payout": 10.0,
-     "max_payout": 75.0
-    },
-    "youtube": {
-     "rate": 0.5,
-     "min_payout": 2.5,
-     "max_payout": 50.0
-    }
-   },
-   "description": "Te vamos a pagar por cada mil vistas que consigas creando clips sobre Adriano Finucci.",
-   "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Personal Brand",
-   "files": 1,
-   "detail_at": "2026-11-29T11:22:04+00:00",
-   "paid_24h": 0,
-   "left": 1549.0,
-   "views_needed": 5000,
-   "account": "Pusnik IRL",
-   "ok": false,
-   "why_not": [
-    "nicht englisch: por cada"
-   ],
-   "flags": [
-    "Material liegt bei (1 Dateien)"
-   ],
-   "score": 4.5,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-11-17T18:15:18+00:00",
    "id": "ab5d3166-40cc-466e-ab4c-82d525624918",
    "url": "https://contentrewards.com/c/campaigns/ab5d3166-40cc-466e-ab4c-82d525624918",
@@ -5114,7 +5104,7 @@
    "budget": 1000.0,
    "clippers": 28,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5156,6 +5146,65 @@
    "gone": false
   },
   {
+   "first": "2026-11-16T07:48:38+00:00",
+   "id": "19d077ab-9fe1-4687-aa2e-f016328d462b",
+   "url": "https://contentrewards.com/c/campaigns/19d077ab-9fe1-4687-aa2e-f016328d462b",
+   "title": "Clips de Adriano Finucci - 1.5$ por 1000 visitas",
+   "brand": "Adriano Finucci Clipping",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 0.5,
+   "rate_max": 1.5,
+   "spent": 1500.0,
+   "budget": 3000.0,
+   "clippers": 45,
+   "age": "1mo",
+   "last": "2026-11-29T12:08:42+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 0.5,
+     "min_payout": 2.5,
+     "max_payout": 60.0
+    },
+    "instagram": {
+     "rate": 1.5,
+     "min_payout": 10.0,
+     "max_payout": 75.0
+    },
+    "youtube": {
+     "rate": 0.5,
+     "min_payout": 2.5,
+     "max_payout": 50.0
+    }
+   },
+   "description": "Te vamos a pagar por cada mil vistas que consigas creando clips sobre Adriano Finucci.",
+   "status": "Accepting clips",
+   "launched": "1 month ago",
+   "category": "Personal Brand",
+   "files": 1,
+   "detail_at": "2026-11-29T11:22:04+00:00",
+   "paid_24h": 0,
+   "left": 1500.0,
+   "views_needed": 5000,
+   "account": "Pusnik IRL",
+   "ok": false,
+   "why_not": [
+    "nicht englisch: por cada"
+   ],
+   "flags": [
+    "Material liegt bei (1 Dateien)"
+   ],
+   "score": 4.4,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-11-25T06:19:38+00:00",
    "id": "8e776e0c-9225-4ec0-8dce-2beba746435b",
    "url": "https://contentrewards.com/c/campaigns/8e776e0c-9225-4ec0-8dce-2beba746435b",
@@ -5174,7 +5223,7 @@
    "budget": 1000.0,
    "clippers": 13,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5216,59 +5265,6 @@
   },
   {
    "first": "2026-11-16T07:48:38+00:00",
-   "id": "2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
-   "url": "https://contentrewards.com/c/campaigns/2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
-   "title": "WatchMeWin Clipping",
-   "brand": "WMW CLIPPING",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram"
-   ],
-   "pool": false,
-   "rate": 0.5,
-   "rate_max": 0.8,
-   "spent": 38700.0,
-   "budget": 39200.0,
-   "clippers": 180,
-   "age": "9mo",
-   "last": "2026-11-29T11:22:04+00:00",
-   "brief": [],
-   "platform_rates": {
-    "instagram": {
-     "rate": 0.8,
-     "min_payout": 2.0,
-     "max_payout": 50.0
-    },
-    "tiktok": {
-     "rate": 0.5,
-     "min_payout": 2.0,
-     "max_payout": 50.0
-    }
-   },
-   "description": "Clippo un nopelni 🎬💸",
-   "status": "Accepting clips",
-   "launched": "9 months ago",
-   "category": "Entertainment",
-   "files": 3,
-   "hidden_rules": 1,
-   "detail_at": "2026-11-27T06:23:17+00:00",
-   "paid_24h": 100.0,
-   "left": 500.0,
-   "views_needed": 2500,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (3 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 4.3,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-16T07:48:38+00:00",
    "id": "e9962d08-d9d3-4ae4-a81e-1bb85819ead3",
    "url": "https://contentrewards.com/c/campaigns/e9962d08-d9d3-4ae4-a81e-1bb85819ead3",
    "title": "WatchMeWin Clipping Portugal",
@@ -5285,7 +5281,7 @@
    "budget": 2000.0,
    "clippers": 22,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5335,11 +5331,11 @@
    "pool": false,
    "rate": 0.5,
    "rate_max": 0.5,
-   "spent": 373.0,
+   "spent": 376.0,
    "budget": 1000.0,
    "clippers": 24,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5355,8 +5351,8 @@
    "files": 2,
    "hidden_rules": 2,
    "detail_at": "2026-11-28T06:20:17+00:00",
-   "paid_24h": 42.0,
-   "left": 627.0,
+   "paid_24h": 45.0,
+   "left": 624.0,
    "views_needed": 10000,
    "account": "Sonstige",
    "ok": false,
@@ -5391,7 +5387,7 @@
    "budget": 1000.0,
    "clippers": 31,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -5449,7 +5445,7 @@
    "budget": 2700.0,
    "clippers": 14,
    "age": "8mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5503,7 +5499,7 @@
    "budget": 1400.0,
    "clippers": 28,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -5562,11 +5558,11 @@
    "pool": false,
    "rate": 0.5,
    "rate_max": 0.5,
-   "spent": 482.0,
+   "spent": 484.0,
    "budget": 1000.0,
    "clippers": 145,
    "age": "1w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5591,8 +5587,8 @@
    "category": "Sports Podcast",
    "files": 4,
    "detail_at": "2026-11-28T06:20:17+00:00",
-   "paid_24h": 73.0,
-   "left": 518.0,
+   "paid_24h": 75.0,
+   "left": 516.0,
    "views_needed": 1000,
    "account": "Pusnik IRL",
    "ok": true,
@@ -5623,7 +5619,7 @@
    "budget": 1000.0,
    "clippers": 23,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5682,7 +5678,7 @@
    "budget": 2000.0,
    "clippers": 213,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -5751,7 +5747,7 @@
    "budget": 1400.0,
    "clippers": 31,
    "age": "4mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "youtube": {
@@ -5810,7 +5806,7 @@
    "budget": 2000.0,
    "clippers": 377,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -5868,7 +5864,7 @@
    "budget": 1000.0,
    "clippers": 22,
    "age": "2w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5935,7 +5931,7 @@
    "budget": 1000.0,
    "clippers": 51,
    "age": "3mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5987,7 +5983,7 @@
    "budget": 1000.0,
    "clippers": 154,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -6039,7 +6035,7 @@
    "budget": 1000.0,
    "clippers": 58,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -6106,7 +6102,7 @@
    "budget": 9000.0,
    "clippers": 3700,
    "age": "4w",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {},
    "description": "Get paid to clip JasonTheWeen's content! twitch.tv/jasontheween tiktok.com/@jasontheween instagram.com/jasontheween",
@@ -6114,7 +6110,7 @@
    "launched": "4 weeks ago",
    "category": "Entertainment",
    "files": 4,
-   "detail_at": "2026-11-29T11:22:04+00:00",
+   "detail_at": "2026-11-29T12:08:42+00:00",
    "paid_24h": 0,
    "left": null,
    "views_needed": null,
@@ -6190,7 +6186,7 @@
    "budget": 5000.0,
    "clippers": 25,
    "age": "1mo",
-   "last": "2026-11-29T11:22:04+00:00",
+   "last": "2026-11-29T12:08:42+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
