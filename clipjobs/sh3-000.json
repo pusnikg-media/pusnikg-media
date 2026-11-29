@@ -3,5 +3,52 @@
  "source": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-000.mp4",
  "layout": "native",
  "min_len": 10,
- "fix": {}
+ "fix": {
+  "fuck": "f*ck",
+  "fucking": "f*cking",
+  "fucked": "f*cked",
+  "shit": "sh*t",
+  "bullshit": "bullsh*t",
+  "bitch": "b*tch",
+  "bitches": "b*tches",
+  "nigga": "n***a",
+  "niggas": "n***as",
+  "JoJo": "JoJo",
+  "Jojo": "JoJo",
+  "Chica": "Chica"
+ },
+ "clips": [
+  {
+   "id": "A_pimp",
+   "a": 282.3,
+   "b": 303.0,
+   "caption": "JoJo's Pimp Skit Has Her Questioning Her CRUSH 😭",
+   "captions": true,
+   "cta": "Watch Streamhouse LA on CWETV"
+  },
+  {
+   "id": "A_respect",
+   "a": 340.2,
+   "b": 355.6,
+   "caption": "She'd Rather Fight For RESPECT Than Over A Man 😳",
+   "captions": true,
+   "cta": "Download CWETV to watch the full episode"
+  },
+  {
+   "id": "A_follow",
+   "a": 555.8,
+   "b": 579.2,
+   "caption": "Who Followed Who FIRST On Instagram?! 😳",
+   "captions": true,
+   "cta": "Watch the full episode 3 on CWETV"
+  },
+  {
+   "id": "B_london",
+   "a": 646.9,
+   "b": 664.3,
+   "style": "mini",
+   "caption": "\"From London\" with an LA accent 😭",
+   "cta": "Episode 3 officially out now on chickenwrapent.com"
+  }
+ ]
 }
