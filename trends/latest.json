@@ -1,7 +1,7 @@
 {
- "at": "2026-11-29T05:37:51+00:00",
+ "at": "2026-11-29T11:31:56+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
   "reddit r/GTA: HTTP 404"
  ],
@@ -9,60 +9,76 @@
   {
    "src": "kick",
    "area": "irl",
+   "channel": "elzeein",
+   "title": "sd",
+   "views": 47602,
+   "per_h": 1380,
+   "dur": 41,
+   "age_h": 34.5,
+   "category": "Special Events",
+   "page": "https://kick.com/elzeein/clips/clip_01M8FTKZ1RMGWNHVY04EBZV67T",
+   "video": "https://clips.kick.com/clips/56/clip_01M8FTKZ1RMGWNHVY04EBZV67T/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M8FTKZ1RMGWNHVY04EBZV67T",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
    "channel": "riox89",
    "title": "MAX WIN EZ",
-   "views": 7000,
-   "per_h": 1111,
+   "views": 7057,
+   "per_h": 578,
    "dur": 81,
-   "age_h": 6.3,
+   "age_h": 12.2,
    "category": "Slots & Casino",
    "page": "https://kick.com/riox89/clips/clip_01M8J77J2YVM2049XRGE4Y2V27",
    "video": "https://clips.kick.com/clips/fd/clip_01M8J77J2YVM2049XRGE4Y2V27/master.m3u8",
    "mature": true,
    "id": "k:clip_01M8J77J2YVM2049XRGE4Y2V27",
-   "new": true
+   "new": false
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "ac7ionman",
    "title": "gunshots",
-   "views": 5638,
-   "per_h": 2563,
+   "views": 5772,
+   "per_h": 713,
    "dur": 35,
-   "age_h": 2.2,
+   "age_h": 8.1,
    "category": "IRL",
    "page": "https://kick.com/ac7ionman/clips/clip_01M8JN8XR89Z6C781Q9FRGQNTQ",
    "video": "https://clips.kick.com/clips/7c/clip_01M8JN8XR89Z6C781Q9FRGQNTQ/master.m3u8",
    "mature": true,
    "id": "k:clip_01M8JN8XR89Z6C781Q9FRGQNTQ",
-   "new": true
+   "new": false
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "maddyson",
    "title": "форсил один дядя",
-   "views": 1944,
-   "per_h": 196,
+   "views": 2840,
+   "per_h": 180,
    "dur": 56,
-   "age_h": 9.9,
+   "age_h": 15.8,
    "category": "Just Chatting",
    "page": "https://kick.com/maddyson/clips/clip_01M8HTQ43XGDJEKTYP9XQF3MZQ",
    "video": "https://clips.kick.com/clips/a1/clip_01M8HTQ43XGDJEKTYP9XQF3MZQ/playlist.m3u8",
    "mature": true,
    "id": "k:clip_01M8HTQ43XGDJEKTYP9XQF3MZQ",
-   "new": true
+   "new": false
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "hazchiz",
    "title": "WIN GATES 2500 $800",
-   "views": 1890,
-   "per_h": 69,
+   "views": 1906,
+   "per_h": 57,
    "dur": 93,
-   "age_h": 27.5,
+   "age_h": 33.4,
    "category": "Slots & Casino",
    "page": "https://kick.com/hazchiz/clips/clip_01M8FYM5D340X5QVJWN057HFPQ",
    "video": "https://clips.kick.com/clips/d2/clip_01M8FYM5D340X5QVJWN057HFPQ/playlist.m3u8",
@@ -75,10 +91,10 @@
    "area": "irl",
    "channel": "hazchiz",
    "title": "WIN RULETA Y BACCARAT",
-   "views": 1817,
-   "per_h": 67,
+   "views": 1825,
+   "per_h": 55,
    "dur": 84,
-   "age_h": 27.3,
+   "age_h": 33.2,
    "category": "Slots & Casino",
    "page": "https://kick.com/hazchiz/clips/clip_01M8FZ0MQ795Z386YF6AGVYY0D",
    "video": "https://clips.kick.com/clips/00/clip_01M8FZ0MQ795Z386YF6AGVYY0D/playlist.m3u8",
@@ -89,17 +105,17 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "yung777mck",
-   "title": "хахахахахаха",
-   "views": 1440,
-   "per_h": 313,
+   "channel": "hazchiz",
+   "title": "BJ $600",
+   "views": 1641,
+   "per_h": 208,
    "dur": 30,
-   "age_h": 4.6,
+   "age_h": 7.9,
    "category": "Slots & Casino",
-   "page": "https://kick.com/yung777mck/clips/clip_01M8JCZG3B1F0YWQ6PF9XSG9TH",
-   "video": "https://clips.kick.com/clips/61/clip_01M8JCZG3B1F0YWQ6PF9XSG9TH/playlist.m3u8",
+   "page": "https://kick.com/hazchiz/clips/clip_01M8JP1F3Y04N905ERW6GQM45P",
+   "video": "https://clips.kick.com/clips/90/clip_01M8JP1F3Y04N905ERW6GQM45P/playlist.m3u8",
    "mature": true,
-   "id": "k:clip_01M8JCZG3B1F0YWQ6PF9XSG9TH",
+   "id": "k:clip_01M8JP1F3Y04N905ERW6GQM45P",
    "new": true
   },
   {
@@ -107,80 +123,25 @@
    "area": "irl",
    "channel": "bocade09",
    "title": "frango assado",
-   "views": 1363,
-   "per_h": 50,
+   "views": 1620,
+   "per_h": 49,
    "dur": 40,
-   "age_h": 27.5,
+   "age_h": 33.4,
    "category": "Just Chatting",
    "page": "https://kick.com/bocade09/clips/clip_01M8FYCGQNBDYGNZB4HNHV7HZH",
    "video": "https://clips.kick.com/clips/73/clip_01M8FYCGQNBDYGNZB4HNHV7HZH/master.m3u8",
    "mature": false,
    "id": "k:clip_01M8FYCGQNBDYGNZB4HNHV7HZH",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "bocade09",
-   "title": "cc",
-   "views": 1232,
-   "per_h": 45,
-   "dur": 180,
-   "age_h": 27.3,
-   "category": "Just Chatting",
-   "page": "https://kick.com/bocade09/clips/clip_01M8FZ4KH8J0QE1CEQ82Z54F1D",
-   "video": "https://clips.kick.com/clips/fd/clip_01M8FZ4KH8J0QE1CEQ82Z54F1D/master.m3u8",
-   "mature": false,
-   "id": "k:clip_01M8FZ4KH8J0QE1CEQ82Z54F1D",
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Another Life walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
-   "age_h": 6.4,
-   "id": "n:gta-6-another-life-walkthrough",
-   "sites": [
-    "VGC"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Ocean Beach walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough/",
-   "age_h": 6.4,
-   "id": "n:gta-6-ocean-beach-walkthrough",
-   "sites": [
-    "VGC"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "GTA VI Has a Hidden OG Vice City Achievement Reference",
-   "page": "https://rockstarintel.com/gta-vi-has-a-hidden-og-vice-city-achievement-reference/",
-   "age_h": 8.7,
-   "id": "n:gta-vi-has-a-hidden-og-vice-city-achievement-reference",
-   "sites": [
-    "RockstarINTEL"
-   ],
-   "new": true
+   "new": false
   },
   {
    "src": "news",
    "area": "gaming",
    "site": "PC Gamer",
-   "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-   "age_h": 8.9,
-   "id": "n:rockstar-knows-gta-6-players-might-reject-the-morality-syste",
+   "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
+   "age_h": 0.7,
+   "id": "n:grand-theft-auto-6-took-so-long-to-make-partly-because-of-al",
    "sites": [
     "PC Gamer"
    ],
@@ -189,10 +150,62 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "VGC",
+   "title": "GTA 6 Another Life walkthrough",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
+   "age_h": 12.3,
+   "id": "n:gta-6-another-life-walkthrough",
+   "sites": [
+    "VGC"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "VGC",
+   "title": "GTA 6 Ocean Beach walkthrough",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough/",
+   "age_h": 12.3,
+   "id": "n:gta-6-ocean-beach-walkthrough",
+   "sites": [
+    "VGC"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "GTA VI Has a Hidden OG Vice City Achievement Reference",
+   "page": "https://rockstarintel.com/gta-vi-has-a-hidden-og-vice-city-achievement-reference/",
+   "age_h": 14.6,
+   "id": "n:gta-vi-has-a-hidden-og-vice-city-achievement-reference",
+   "sites": [
+    "RockstarINTEL"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "PC Gamer",
+   "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
+   "age_h": 14.8,
+   "id": "n:rockstar-knows-gta-6-players-might-reject-the-morality-syste",
+   "sites": [
+    "PC Gamer"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "Insider Gaming",
    "title": "9 Days After Release, One Player Has 100% Completed GTA 6’s Mythic Achievement",
    "page": "https://insider-gaming.com/gta-6-mythic-achievement-unlocked/",
-   "age_h": 9.2,
+   "age_h": 15.1,
    "id": "n:9-days-after-release-one-player-has-100-completed-gta-6-s-my",
    "sites": [
     "Insider Gaming"
@@ -205,7 +218,7 @@
    "site": "Insider Gaming",
    "title": "How to Find the Gold Pegassi Lustrous Toros in GTA 6—Blinged Up Vehicle Locations",
    "page": "https://insider-gaming.com/where-to-find-the-gold-pegassi-lustrous-toros-in-gta-6/",
-   "age_h": 10.0,
+   "age_h": 15.9,
    "id": "n:how-to-find-the-gold-pegassi-lustrous-toros-in-gta-6-blinged",
    "sites": [
     "Insider Gaming"
@@ -218,7 +231,7 @@
    "site": "VGC",
    "title": "GTA 6 The Cartel Heist walkthrough: How to get the Perfect Heist ending and save Nicole",
    "page": "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/",
-   "age_h": 10.3,
+   "age_h": 16.2,
    "id": "n:gta-6-the-cartel-heist-walkthrough-how-to-get-the-perfect-he",
    "sites": [
     "VGC"
@@ -231,7 +244,7 @@
    "site": "PC Gamer",
    "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
    "page": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
-   "age_h": 11.1,
+   "age_h": 17.0,
    "id": "n:gta-6-money-glitch-earns-you-1m-in-5-minutes-but-it-s-so-eas",
    "sites": [
     "PC Gamer"
@@ -244,21 +257,8 @@
    "site": "Insider Gaming",
    "title": "How to Find the Pegassi Gold Rush Tempesta in GTA 6—Blinged Up Vehicle Locations",
    "page": "https://insider-gaming.com/how-to-find-the-pegassi-gold-rush-tempesta-in-gta-6/",
-   "age_h": 11.2,
+   "age_h": 17.1,
    "id": "n:how-to-find-the-pegassi-gold-rush-tempesta-in-gta-6-blinged-",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "All GTA 6 Lucia Naked Glitches, Sex Guides & Romance Options",
-   "page": "https://insider-gaming.com/gta-6-lucia-naked-glitches-sex/",
-   "age_h": 11.3,
-   "id": "n:all-gta-6-lucia-naked-glitches-sex-guides-romance-options",
    "sites": [
     "Insider Gaming"
    ],
