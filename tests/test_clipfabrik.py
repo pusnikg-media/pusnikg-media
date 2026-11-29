@@ -257,3 +257,18 @@ def test_short_caption_rule_24_11(cf):
     assert any("höchstens 8" in h for h in cf.caption_hints(long, 20))
     assert any("nur 2" in h for h in cf.caption_hints("Kai screams 😭", 20))
     assert any("2 Emojis" in h for h in cf.caption_hints("Kai vs the worker 😭😭😭", 20))
+
+
+def test_cta_line_drawn_and_optional(cf, tmp_path):
+    """v8 (29.11.): cta = kleine Zeile unter dem Bild; ohne cta bleibt das Overlay unveraendert; zu lang -> Fehler."""
+    from PIL import Image
+    a, b = str(tmp_path / "a.png"), str(tmp_path / "b.png")
+    cf.overlay("TEST TITLE", "", a, fg=(400, 1200)); cf.overlay("TEST TITLE", "", b, fg=(400, 1200), cta="Watch Streamhouse LA on CWETV")
+    ia, ib = Image.open(a), Image.open(b)
+    band = (0, 1620, 1080, 1760)
+    assert ia.crop(band).getbbox() is None, "ohne cta darf unter dem Bild nichts stehen"
+    assert ib.crop(band).getbbox() is not None, "cta fehlt unter dem Bild"
+    assert ia.crop((0, 0, 1080, 1620)).tobytes() == ib.crop((0, 0, 1080, 1620)).tobytes()
+    cf.overlay("", "", str(tmp_path / "c.png"), fg=(656, 608), caption="POV: you ate the last wing", cta="Download CWETV to watch the full episode")
+    with pytest.raises(cf.Fail):
+        cf.overlay("TEST", "", a, cta="x" * 120)

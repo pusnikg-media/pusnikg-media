@@ -51,6 +51,9 @@ v7 (19.11., viral GTA-6 reels with 700K+ views: tiny ironic caption, no box, pic
   style     clip only: "box" (default, white box as above) or "mini" = 2-5 words + emoji in plain white text (thin black outline,
             no box) right above the picture; with layout native the background is BLACK instead of the blurred fill
             (e.g. "Realistic game 🥀"). In split it is drawn on the seam like the box. Hints then check 2-6 words.
+v8 (29.11., Streamhouse LA): cta  clip only: small plain line under the picture (white, thin outline, no box), e.g. "Watch Streamhouse LA on CWETV"
+            (campaign call-to-action; rotate it per clip). Absent = output unchanged. Format "framed" + title (cast name first) + "captions": true
+            (karaoke subtitles) + cta = Streamhouse format A; "native" + caption "POV: ..." + cta = format B (meme).
 Result: clips/<name>/result.json {"ok", "sig", "attempts", "clips": [{"id", "ok", "url", "seconds", "title", "caption", "hints"}], "error"}.
 "hints" = soft style checks of the caption (too short, no emoji, two sentences ...) - the clip is rendered anyway.
 Layout 1080x1920: blurred fill, sharp centre crop 1080x1200 at y=400, title (+ pill) on top, karaoke captions (libass)."""
@@ -471,7 +474,18 @@ def caption_box(img, text, bottom, size=46, maxw=920, plain=False):
     return y0
 
 
-def overlay(title, pill, path, logo=None, logo_w=380, logo_pos="video_bottom", fg=(400, 1200), shade=False, caption=None, cap_bottom=None, plain=False):
+def draw_cta(img, cta, fg):
+    """v8 (29.11.): small plain call-to-action line (white, thin black outline, no box) right under the picture - e.g. "Watch Streamhouse LA on CWETV"."""
+    from PIL import ImageDraw
+    d = ImageDraw.Draw(img); size = 40
+    while size > 26 and d.textlength(cta, font=pfont(size)) > W - 120: size -= 2
+    f = pfont(size); tw = d.textlength(cta, font=f)
+    if tw > W - 80: raise Fail(f"cta too long ({len(cta)} chars): {cta!r}")
+    y = min(fg[0] + fg[1] + 34, H - 150)
+    d.text(((W - tw) / 2, y), cta, font=f, fill=(255, 255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0, 255))
+
+
+def overlay(title, pill, path, logo=None, logo_w=380, logo_pos="video_bottom", fg=(400, 1200), shade=False, caption=None, cap_bottom=None, plain=False, cta=None):
     from PIL import Image, ImageDraw, ImageFont
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if shade:  # full-screen layout: dark top gradient keeps the title readable on bright IRL footage
@@ -482,6 +496,7 @@ def overlay(title, pill, path, logo=None, logo_w=380, logo_pos="video_bottom", f
     if caption:  # context sentence instead of the big title (reference-lab style)
         caption_box(img, caption, cap_bottom if cap_bottom is not None else 330, plain=plain)
         if logo is not None: paste_logo(img, logo, logo_w, y_bottom=fg[0] + fg[1] - 40)
+        if cta: draw_cta(img, cta, fg)
         img.save(path); return
     fs = 118
     while fs > 56 and d.textlength(title, font=ImageFont.truetype(ANTON, fs)) > W - 110: fs -= 2
@@ -506,6 +521,7 @@ def overlay(title, pill, path, logo=None, logo_w=380, logo_pos="video_bottom", f
     if logo is not None:
         if logo_pos == "video_top": paste_logo(img, logo, logo_w, y_top=fg[0] + 34)
         else: paste_logo(img, logo, logo_w, y_bottom=fg[0] + fg[1] - 40)
+    if cta: draw_cta(img, cta, fg)
     img.save(path)
 
 
@@ -880,7 +896,8 @@ def render_clip(job, c, src, p, words, out, tmp):
     fg_x = (W - fg_w) // 2 // 2 * 2
     overlay(title, pill, ov, logo=job.get("_logo_img"), logo_w=int(c.get("logo_w", job.get("logo_w", 380))),
             logo_pos=c.get("logo_pos", job.get("logo_pos", "video_bottom")), fg=(fg_y, fg_h), shade=full and not capt,
-            caption=capt or None, cap_bottom=capb if split else (None if full else fg_y - 18), plain=mini)
+            caption=capt or None, cap_bottom=capb if split else (None if full else fg_y - 18), plain=mini,
+            cta=str(c.get("cta") or "").strip() or None)
     fps = min(60, max(24, round(p["fps"])))
     db = energy(src, a, b - a) if p["audio"] and (zoom or c.get("hook") == "auto") else []
     hook = c.get("hook")
