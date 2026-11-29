@@ -1,0 +1,10 @@
+{
+ "ok": false,
+ "name": "sh3-004",
+ "sig": "1af4010cf4b6",
+ "attempts": 1,
+ "source": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-004.mp4",
+ "scan": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-004/scan/scan.json",
+ "clips": [],
+ "error": "FAIL curl -fsSL --retry 3 --max-time 1500 -A Mozilla/5.0 -o /home/runner/work/_temp/cf_sh3-004/source.mp4 https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-004.mp4\ncurl: (22) The requested URL returned error: 404\n"
+}
