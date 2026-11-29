@@ -1,10 +1,39 @@
 {
  "ok": true,
  "name": "sh3-001",
- "sig": "7f7d600ca071",
+ "sig": "5d1c4b4a5f27",
  "attempts": 1,
  "source": "https://github.com/pusnikg-media/pusnikg-media/releases/download/streamhouse-proxy/sh-ep3-001.mp4",
  "scan": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-001/scan/scan.json",
- "clips": [],
- "phase": "scanned"
+ "clips": [
+  {
+   "id": "A_5k",
+   "ok": true,
+   "seconds": 21.46,
+   "title": "EVERYBODY THINKS THEY'RE TAKING HOME THE",
+   "file": "sh3-001_A_5k.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-001/qa/sh3-001_A_5k.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "Everybody Thinks They're Taking Home The $5K 💰",
+   "sig": "23c9b644f3f9",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-001/sh3-001_A_5k.mp4"
+  },
+  {
+   "id": "A_sign",
+   "ok": true,
+   "seconds": 22.0,
+   "title": "SIGNING THE CWE WALL LIKE A SUPERSTAR 😭",
+   "file": "sh3-001_A_sign.mp4",
+   "qa": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-001/qa/sh3-001_A_sign.jpg",
+   "layout": "native",
+   "tracked": false,
+   "punches": 0,
+   "caption": "Signing The CWE Wall Like A SUPERSTAR 😭",
+   "sig": "a62b955fd6dc",
+   "url": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/clips/sh3-001/sh3-001_A_sign.mp4"
+  }
+ ],
+ "phase": "rendered"
 }
