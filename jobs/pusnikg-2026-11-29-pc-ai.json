@@ -1,0 +1,104 @@
+{
+ "name": "pusnikg-2026-11-29-pc-ai",
+ "date": "2026-11-29",
+ "day": -10,
+ "script": [
+  "GTA 6 is out, but not on PC.",
+  "Rockstar has only released it on PlayStation five and Xbox Series X and S.",
+  "Last time, GTA 5 hit consoles in twenty thirteen and PC in April twenty fifteen, nineteen months later.",
+  "My advice: if you can play it on console, don't wait.",
+  "PC players, are you waiting or buying a console?",
+  "Follow for more GTA 6."
+ ],
+ "shots": [
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/s3d_car_low_night.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/car03a.mp4",
+    "start": 2
+   }
+  ],
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/37585.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/city06a.mp4",
+    "start": 3
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/city01a.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/heist05a.mp4",
+    "start": 3
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/car04a.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/s3d_car_rear_night.mp4",
+    "start": 1
+   }
+  ],
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/265236.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/180776.mp4",
+    "start": 3
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/heist08a.mp4",
+    "start": 3
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/heist03a.mp4",
+    "start": 3
+   }
+  ]
+ ],
+ "music": {
+  "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus02.m4a",
+  "start": 2,
+  "db": -9,
+  "title": "Drift phonk mus02 (eigene Bibliothek)"
+ },
+ "hook_big": "NO PC",
+ "hook_mid": "VERSION YET",
+ "hook_sub": "GTA 5 TOOK 19 MONTHS",
+ "badge": "GTA 6 • WEEK 2",
+ "card": {
+  "line": 2,
+  "word": "nineteen",
+  "top": "GTA 5 ON PC",
+  "big": "19",
+  "bottom": "MONTHS LATER"
+ },
+ "punch": [
+  "PC",
+  "console",
+  "nineteen",
+  "wait"
+ ],
+ "tiktok_lines": [
+  0,
+  1,
+  4,
+  5
+ ]
+}
