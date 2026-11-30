@@ -1,5 +1,5 @@
 {
- "note": "vidIQ-ENTWUERFE fuer Pusnik IRL (IG + TikTok + YouTube), Stand 29.11.2026. NICHTS veroeffentlicht/eingeplant. publishAt = nur geplante Zeit (Berlin, Winterzeit). Veroeffentlichen NUR bei 'Streamhouse: FREI' in plan/team_state.md: vidiq_social_post_draft_get(postId) -> revision -> vidiq_social_post_publish; bei spaeterem Start Zeiten per vidiq_social_post_draft_update verschieben (publishAt je Ziel). Danach postplan.json-Eintrag je Clip (kampagne 'Streamhouse LA'). | 29.11. 13:2x: Steven hat 'Streamhouse frei' gegeben. TikTok+Instagram aller 10 Entwuerfe sind in vidIQ EINGEPLANT (nicht zuruecknehmbar). YouTube: vidIQ-Gratisplan erlaubt nur 3 Uploads/Tag -> 3 Clips fertig (pimp, london, respect), 7 YouTube-Ziele noch OFFEN (Feld youtube.status=offen): ab 30.11. 09:00 Berlin (Reset 08:00 UTC) taeglich bis zu 3 per vidiq_social_post_publish mit publicationIds=[publicationId] veroeffentlichen, in Slot-Reihenfolge, spaetestens am Tag vor dem Slot.",
+ "note": "vidIQ-ENTWUERFE fuer Pusnik IRL (IG + TikTok + YouTube), Stand 29.11.2026. NICHTS veroeffentlicht/eingeplant. publishAt = nur geplante Zeit (Berlin, Winterzeit). Veroeffentlichen NUR bei 'Streamhouse: FREI' in plan/team_state.md: vidiq_social_post_draft_get(postId) -> revision -> vidiq_social_post_publish; bei spaeterem Start Zeiten per vidiq_social_post_draft_update verschieben (publishAt je Ziel). Danach postplan.json-Eintrag je Clip (kampagne 'Streamhouse LA'). | 29.11. 13:2x: Steven hat 'Streamhouse frei' gegeben. TikTok+Instagram aller 10 Entwuerfe sind in vidIQ EINGEPLANT (nicht zuruecknehmbar). YouTube: vidIQ-Gratisplan erlaubt nur 3 Uploads/Tag -> 3 Clips fertig (pimp, london, respect), 7 YouTube-Ziele noch OFFEN (Feld youtube.status=offen): ab 30.11. 09:00 Berlin (Reset 08:00 UTC) taeglich bis zu 3 per vidiq_social_post_publish mit publicationIds=[publicationId] veroeffentlichen, in Slot-Reihenfolge, spaetestens am Tag vor dem Slot. | 30.11. 09:1x: YouTube drawers + sky1 hochgeladen (privat bis Slot). Limit heute erschoepft (Tages-Short nutzt mit). Offen: chatgpt+follow (Reminder 1.12.), 5k+winner+sky2 (Reminder 2.12.); YouTube-publishAt wird nach Teil-Veroeffentlichung geleert -> vor jedem Publish neu setzen.",
  "drafts": [
   {
    "datum": "2026-12-01",
@@ -54,8 +54,9 @@
    "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
    "tiktok_instagram": "eingeplant",
    "youtube": {
-    "status": "offen",
-    "publicationId": "e0faca84-bb70-4cc1-a1f9-9f98d85cc5f9"
+    "status": "eingeplant",
+    "publicationId": "e0faca84-bb70-4cc1-a1f9-9f98d85cc5f9",
+    "am": "2026-11-30"
    }
   },
   {
@@ -69,8 +70,9 @@
    "freigabe": "Steven 29.11.2026 (Streamhouse frei; Clips ohne Namen ausdruecklich mit freigegeben)",
    "tiktok_instagram": "eingeplant",
    "youtube": {
-    "status": "offen",
-    "publicationId": "19732830-0855-4313-bb8e-d83ace80230a"
+    "status": "eingeplant",
+    "publicationId": "19732830-0855-4313-bb8e-d83ace80230a",
+    "am": "2026-11-30"
    }
   },
   {
