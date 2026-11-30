@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "log": [
+  "WARN clip dropped as blurry (line 1): c415076f8a7.mp4",
+  "WARN clip dropped as blurry (line 3): c79ba79ce1f.mp4",
+  "0: 5.08s  dʒˌiːtˌiːˈeɪ sˈɪks mˌeɪd θɹˈiː pˈɔɪnt sˈɛvən nˈaɪn bˈɪliən dˈɑːlɚz ˌɔn dˈeɪ wˌʌn.\n1: 5.72s  dʒˌiːtˌiːˈeɪ fˈaɪv mˌeɪd ˈeɪt hˈʌndɹɪd mˈɪliən ˌɔn ɪts fˈɜːst dˈeɪ, bˈæk ɪn twˈɛnti θˈɜːtiːn.\n2: 3.05s  bˈoʊθ nˈʌmbɚz kˈʌm stɹˈeɪt fɹʌm tˈeɪktˈuː ɪtsˈɛlf.\n3: 4.33s  ðæts ˈɔːlmoʊst fˈaɪv tˈaɪmz mˈoːɹ, ænd aɪ dˈoʊnt sˈiː ˈɛnɪwˌʌn kˈætʃɪŋ ðˈæt.\n4: 2.88s  wɪl ˌɛni ɡˈeɪm bˈiːt ðɪs ɪnðə nˈɛkst tˈɛn jˈɪɹz?\n5: 2.38s  fˈɑːloʊ fɔːɹ mˈoːɹ dʒˌiːtˌiːˈeɪ sˈɪks.\nTTS_OK 6 lines 23.43s",
+  "million@2.36 on@2.65 its@2.95 first@3.09 day,@3.31 back@3.96 in@4.16 twenty@4.34 thirteen.@4.55\nBoth@0.24 numbers@0.60 come@0.85 straight@1.13 from@1.44 Take-Two@1.65 itself.@2.06\nThat's@0.23 almost@0.63 five@0.73 times@1.17 more,@1.53 and@2.06 I@2.12 don't@2.19 see@2.38 anyone@2.52 catching@2.82 that.@3.11\nWill@0.22 any@0.50 game@0.63 beat@0.85 this@1.13 in@1.38 the@1.50 next@1.58 ten@1.70 years?@1.99\nFollow@0.24 for@0.68 more@0.88 GTA@1.04 6.@1.23\nWORDS_OK 6 lines\n\nTOTAL 25.125 shots 15 captions 20\nRENDER_OK /home/runner/work_pusnikg-2026-11-30-sales-ai/pusnikg-2026-11-30-sales-ai.mp4 25.13s",
+  "QA_OK 25.12s -13.8 LUFS frames: /home/runner/work_pusnikg-2026-11-30-sales-ai/pusnikg-2026-11-30-sales-ai_qa_0.png /home/runner/work_pusnikg-2026-11-30-sales-ai/pusnikg-2026-11-30-sales-ai_qa_mid.png /home/runner/work_pusnikg-2026-11-30-sales-ai/pusnikg-2026-11-30-sales-ai_qa_end.png"
+ ],
+ "renderer": "v3 HyperFrames",
+ "seconds": 25.12,
+ "music": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus08.m4a",
+ "urls": {
+  "video": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/pusnikg-2026-11-30-sales-ai.mp4",
+  "pngs": [
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-11-30-sales-ai_qa_0.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-11-30-sales-ai_qa_mid.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-11-30-sales-ai_qa_end.png"
+  ]
+ },
+ "name": "pusnikg-2026-11-30-sales-ai",
+ "attempts": 1
+}
