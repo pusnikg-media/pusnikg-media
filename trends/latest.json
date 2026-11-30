@@ -1,36 +1,36 @@
 {
- "at": "2026-11-29T20:32:19+00:00",
+ "at": "2026-11-30T05:55:01+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
-  "reddit r/GTA: HTTP 429"
+  "reddit r/GTA: HTTP 404"
  ],
  "items": [
   {
    "src": "kick",
    "area": "irl",
-   "channel": "riox89",
-   "title": "MAX WIN EZ",
-   "views": 7158,
-   "per_h": 338,
-   "dur": 81,
-   "age_h": 21.2,
+   "channel": "hadeslonerr",
+   "title": "Дедуля камбэкнул",
+   "views": 6446,
+   "per_h": 4029,
+   "dur": 29,
+   "age_h": 1.6,
    "category": "Slots & Casino",
-   "page": "https://kick.com/riox89/clips/clip_01M8J77J2YVM2049XRGE4Y2V27",
-   "video": "https://clips.kick.com/clips/fd/clip_01M8J77J2YVM2049XRGE4Y2V27/master.m3u8",
+   "page": "https://kick.com/hadeslonerr/clips/clip_01M8NANQ7623B860DYADJA9MP7",
+   "video": "https://clips.kick.com/clips/ea/clip_01M8NANQ7623B860DYADJA9MP7/playlist.m3u8",
    "mature": true,
-   "id": "k:clip_01M8J77J2YVM2049XRGE4Y2V27",
-   "new": false
+   "id": "k:clip_01M8NANQ7623B860DYADJA9MP7",
+   "new": true
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "ac7ionman",
    "title": "gunshots",
-   "views": 5918,
-   "per_h": 346,
+   "views": 6118,
+   "per_h": 231,
    "dur": 35,
-   "age_h": 17.1,
+   "age_h": 26.5,
    "category": "IRL",
    "page": "https://kick.com/ac7ionman/clips/clip_01M8JN8XR89Z6C781Q9FRGQNTQ",
    "video": "https://clips.kick.com/clips/7c/clip_01M8JN8XR89Z6C781Q9FRGQNTQ/master.m3u8",
@@ -43,10 +43,10 @@
    "area": "irl",
    "channel": "nicklee",
    "title": "Ocean's daughter-in-law injuries",
-   "views": 3658,
-   "per_h": 339,
+   "views": 4823,
+   "per_h": 239,
    "dur": 53,
-   "age_h": 10.8,
+   "age_h": 20.2,
    "category": "Just Chatting",
    "page": "https://kick.com/nicklee/clips/clip_01M8KAS4C5AR6VSKNGTGX710SF",
    "video": "https://clips.kick.com/clips/5f/clip_01M8KAS4C5AR6VSKNGTGX710SF/master.m3u8",
@@ -57,28 +57,12 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "maddyson",
-   "title": "форсил один дядя",
-   "views": 3211,
-   "per_h": 129,
-   "dur": 56,
-   "age_h": 24.9,
-   "category": "Just Chatting",
-   "page": "https://kick.com/maddyson/clips/clip_01M8HTQ43XGDJEKTYP9XQF3MZQ",
-   "video": "https://clips.kick.com/clips/a1/clip_01M8HTQ43XGDJEKTYP9XQF3MZQ/playlist.m3u8",
-   "mature": true,
-   "id": "k:clip_01M8HTQ43XGDJEKTYP9XQF3MZQ",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
    "channel": "bokoen",
    "title": "Pornkoen1",
-   "views": 2274,
-   "per_h": 120,
+   "views": 3158,
+   "per_h": 112,
    "dur": 180,
-   "age_h": 18.9,
+   "age_h": 28.3,
    "category": "Grand Theft Auto VI (GTA)",
    "page": "https://kick.com/bokoen/clips/clip_01M8JF7VHTZ2W6Y9X4D2JS05AG",
    "video": "https://clips.kick.com/clips/00/clip_01M8JF7VHTZ2W6Y9X4D2JS05AG/master.m3u8",
@@ -91,10 +75,10 @@
    "area": "irl",
    "channel": "oricardoaragao",
    "title": "Dança Inocente",
-   "views": 1674,
-   "per_h": 83,
+   "views": 1912,
+   "per_h": 65,
    "dur": 98,
-   "age_h": 20.1,
+   "age_h": 29.5,
    "category": "Youtubers Life",
    "page": "https://kick.com/oricardoaragao/clips/clip_01M8JAWTX4YR7SC73GB4E8S4Z9",
    "video": "https://clips.kick.com/clips/5d/clip_01M8JAWTX4YR7SC73GB4E8S4Z9/master.m3u8",
@@ -107,10 +91,10 @@
    "area": "irl",
    "channel": "hazchiz",
    "title": "BJ $600",
-   "views": 1659,
-   "per_h": 98,
+   "views": 1677,
+   "per_h": 64,
    "dur": 30,
-   "age_h": 16.9,
+   "age_h": 26.3,
    "category": "Slots & Casino",
    "page": "https://kick.com/hazchiz/clips/clip_01M8JP1F3Y04N905ERW6GQM45P",
    "video": "https://clips.kick.com/clips/90/clip_01M8JP1F3Y04N905ERW6GQM45P/playlist.m3u8",
@@ -121,30 +105,46 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "anaplayzz",
-   "title": "AI zara 1v3",
-   "views": 1571,
-   "per_h": 57,
-   "dur": 35,
-   "age_h": 27.8,
-   "category": "Grand Theft Auto V (GTA)",
-   "page": "https://kick.com/anaplayzz/clips/clip_01M8HGPVPWEKK5R04EWKFQF6D7",
-   "video": "https://clips.kick.com/clips/bd/clip_01M8HGPVPWEKK5R04EWKFQF6D7/playlist.m3u8",
-   "mature": false,
-   "id": "k:clip_01M8HGPVPWEKK5R04EWKFQF6D7",
-   "new": true
+   "channel": "hazchiz",
+   "title": "WIN EN BLACKJACK $1100",
+   "views": 1579,
+   "per_h": 60,
+   "dur": 30,
+   "age_h": 26.2,
+   "category": "Slots & Casino",
+   "page": "https://kick.com/hazchiz/clips/clip_01M8JP8FEDBHN4N6P6QAAEWA7N",
+   "video": "https://clips.kick.com/clips/f8/clip_01M8JP8FEDBHN4N6P6QAAEWA7N/playlist.m3u8",
+   "mature": true,
+   "id": "k:clip_01M8JP8FEDBHN4N6P6QAAEWA7N",
+   "new": false
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "yung777mck",
+   "title": "хахахахахаха",
+   "views": 1507,
+   "per_h": 52,
+   "dur": 30,
+   "age_h": 28.9,
+   "category": "Slots & Casino",
+   "page": "https://kick.com/yung777mck/clips/clip_01M8JCZG3B1F0YWQ6PF9XSG9TH",
+   "video": "https://clips.kick.com/clips/61/clip_01M8JCZG3B1F0YWQ6PF9XSG9TH/playlist.m3u8",
+   "mature": true,
+   "id": "k:clip_01M8JCZG3B1F0YWQ6PF9XSG9TH",
+   "new": false
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "Kotaku",
-   "title": "Singer Carly Rae Jepsen Says Grand Theft Auto 6 Will Make Her A ‘Late In Life Gamer’",
-   "page": "https://kotaku.com/singer-carly-rae-jepsen-says-grand-theft-auto-6-will-make-her-a-late-in-life-gamer-2001001693",
-   "age_h": 1.5,
-   "id": "n:singer-carly-rae-jepsen-says-grand-theft-auto-6-will-make-he",
+   "site": "IGN",
+   "title": "'I'm Gonna Become a Late-in-Life Gamer!' — Carly Rae Jepsen Reacts After GTA 6 Ignites 'Run Away With Me' Revival",
+   "page": "https://www.ign.com/articles/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival",
+   "age_h": 6.4,
+   "id": "n:-i-m-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reac",
    "sites": [
-    "Kotaku",
-    "Polygon"
+    "IGN",
+    "Kotaku"
    ],
    "new": true
   },
@@ -154,8 +154,22 @@
    "site": "PC Gamer",
    "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
    "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-   "age_h": 0.8,
+   "age_h": 10.1,
    "id": "n:gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam",
+   "sites": [
+    "PC Gamer",
+    "IGN"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "PC Gamer",
+   "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
+   "age_h": 6.6,
+   "id": "n:rockstar-completely-rewrote-gta-6-s-vehicle-simulation-and-i",
    "sites": [
     "PC Gamer"
    ],
@@ -167,36 +181,10 @@
    "site": "Insider Gaming",
    "title": "How to Find the Gold Benefactor Gilded Dubsta in GTA 6—Blinged Up Vehicle Locations",
    "page": "https://insider-gaming.com/how-to-find-the-gold-benefactor-gilded-dubsta-in-gta-6/",
-   "age_h": 1.1,
+   "age_h": 10.5,
    "id": "n:how-to-find-the-gold-benefactor-gilded-dubsta-in-gta-6-bling",
    "sites": [
     "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "GTA 6: The Album Is on Sale for as Low as $4.99 for Black Friday",
-   "page": "https://www.ign.com/articles/gta-6-the-album-on-sale-black-friday-2026",
-   "age_h": 3.1,
-   "id": "n:gta-6-the-album-is-on-sale-for-as-low-as-4-99-for-black-frid",
-   "sites": [
-    "IGN"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Polygon",
-   "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
-   "page": "https://www.polygon.com/patch-notes-gta-6-convert/",
-   "age_h": 5.5,
-   "id": "n:i-ve-never-liked-gta-games-gta-6-changed-my-mind",
-   "sites": [
-    "Polygon"
    ],
    "new": false
   },
@@ -206,7 +194,7 @@
    "site": "Eurogamer",
    "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
    "page": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
-   "age_h": 7.4,
+   "age_h": 16.8,
    "id": "n:grand-theft-auto-6-is-what-happens-when-fidelity-becomes-gam",
    "sites": [
     "Eurogamer"
@@ -219,49 +207,10 @@
    "site": "PC Gamer",
    "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
    "page": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-   "age_h": 9.7,
+   "age_h": 19.1,
    "id": "n:grand-theft-auto-6-took-so-long-to-make-partly-because-of-al",
    "sites": [
     "PC Gamer"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Another Life walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-another-life-walkthrough/",
-   "age_h": 21.3,
-   "id": "n:gta-6-another-life-walkthrough",
-   "sites": [
-    "VGC"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Ocean Beach walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough/",
-   "age_h": 21.3,
-   "id": "n:gta-6-ocean-beach-walkthrough",
-   "sites": [
-    "VGC"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "GTA VI Has a Hidden OG Vice City Achievement Reference",
-   "page": "https://rockstarintel.com/gta-vi-has-a-hidden-og-vice-city-achievement-reference/",
-   "age_h": 23.6,
-   "id": "n:gta-vi-has-a-hidden-og-vice-city-achievement-reference",
-   "sites": [
-    "RockstarINTEL"
    ],
    "new": false
   }
