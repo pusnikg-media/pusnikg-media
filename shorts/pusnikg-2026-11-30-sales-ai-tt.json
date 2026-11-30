@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "log": [
+  "WARN clip dropped as blurry (line 1): c415076f8a7.mp4",
+  "0: 5.08s  dʒˌiːtˌiːˈeɪ sˈɪks mˌeɪd θɹˈiː pˈɔɪnt sˈɛvən nˈaɪn bˈɪliən dˈɑːlɚz ˌɔn dˈeɪ wˌʌn.\n1: 5.72s  dʒˌiːtˌiːˈeɪ fˈaɪv mˌeɪd ˈeɪt hˈʌndɹɪd mˈɪliən ˌɔn ɪts fˈɜːst dˈeɪ, bˈæk ɪn twˈɛnti θˈɜːtiːn.\n2: 2.88s  wɪl ˌɛni ɡˈeɪm bˈiːt ðɪs ɪnðə nˈɛkst tˈɛn jˈɪɹz?\n3: 2.38s  fˈɑːloʊ fɔːɹ mˈoːɹ dʒˌiːtˌiːˈeɪ sˈɪks.\nTTS_OK 4 lines 16.05s",
+  "LIGHT_OK 4 lines, 11 shots, 17.31 s\nGTA@0.23 6@0.58 made@1.27 three@1.47 point@1.77 seven@2.14 nine@2.50 billion@2.73 dollars@3.05 on@3.54 day@3.84 one.@4.01\nGTA@0.24 5@0.62 made@1.45 eight@1.68 hundred@2.08 million@2.36 on@2.65 its@2.95 first@3.09 day,@3.31 back@3.96 in@4.16 twenty@4.34 thirteen.@4.55\nWill@0.22 any@0.50 game@0.63 beat@0.85 this@1.13 in@1.38 the@1.50 next@1.58 ten@1.70 years?@1.99\nFollow@0.24 for@0.68 more@0.88 GTA@1.04 6.@1.23\nWORDS_OK 4 lines\n\nTOTAL 17.31 shots 11 captions 12\nRENDER_OK /home/runner/work_pusnikg-2026-11-30-sales-ai-tt/pusnikg-2026-11-30-sales-ai-tt.mp4 17.31s",
+  "QA_OK 17.31s -13.6 LUFS frames: /home/runner/work_pusnikg-2026-11-30-sales-ai-tt/pusnikg-2026-11-30-sales-ai-tt_qa_0.png /home/runner/work_pusnikg-2026-11-30-sales-ai-tt/pusnikg-2026-11-30-sales-ai-tt_qa_mid.png /home/runner/work_pusnikg-2026-11-30-sales-ai-tt/pusnikg-2026-11-30-sales-ai-tt_qa_end.png"
+ ],
+ "renderer": "v3 HyperFrames",
+ "seconds": 17.31,
+ "music": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus08.m4a",
+ "urls": {
+  "video": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/pusnikg-2026-11-30-sales-ai-tt.mp4",
+  "pngs": [
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-11-30-sales-ai-tt_qa_0.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-11-30-sales-ai-tt_qa_mid.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-11-30-sales-ai-tt_qa_end.png"
+  ]
+ },
+ "name": "pusnikg-2026-11-30-sales-ai-tt",
+ "attempts": 1
+}
