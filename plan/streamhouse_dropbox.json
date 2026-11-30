@@ -1,6 +1,9 @@
 {
- "known_size": 44462105331,
- "size": 44462105331,
+ "known_size": 38575472448,
+ "size": 38575472448,
  "baseline": "2026-11-29T11:00:00Z",
- "note": "Dropbox-ZIP 'Streamhouse LA.zip' (HEAD content-length). Aendert sich die Groesse -> neue Folge: Action streamhouse-watch setzt neu:true und startet streamhouse-proxy (new_only)."
+ "note": "Dropbox-ZIP 'Streamhouse LA.zip' (HEAD content-length). Aendert sich die Groesse -> neue Folge: Action streamhouse-watch setzt neu:true und startet streamhouse-proxy (new_only).",
+ "neu": true,
+ "neu_seit": "2026-11-30T04:32:44Z",
+ "vorher": 44462105331
 }
