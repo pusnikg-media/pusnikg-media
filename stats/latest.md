@@ -1,19 +1,19 @@
-# Zahlen – Stand 29.11.2026 21:11 (Europe/Berlin)
+# Zahlen – Stand 30.11.2026 07:38 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik G
-Posts gezählt: 80 · Views gesamt: 39.213 · Zuwachs 24 h: 170
+Posts gezählt: 80 · Views gesamt: 39.353 · Zuwachs 24 h: 67
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
-| 2026-11-29 | tiktok | GTA 6 on PC isn't announced yet, and GTA 5 took  | 222 | – | – | 4 |  |
-| 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 97 | – | – | 1 |  |
-| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 229 | 56 | 228 | 3 |  |
-| 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 264 | 56 | 265 | 0 |  |
-| 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 235 | 12 | 223 | 3 |  |
-| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.252 | 29 | 1.205 | 26 |  |
-| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 220 | 9 | 192 | 2 |  |
+| 2026-11-29 | tiktok | GTA 6 on PC isn't announced yet, and GTA 5 took  | 255 | – | – | 4 |  |
+| 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 175 | – | – | 1 |  |
+| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 229 | 11 | 228 | 3 |  |
+| 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 264 | 0 | 265 | 0 |  |
+| 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 239 | 10 | 223 | 3 |  |
+| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.264 | 23 | 1.205 | 26 |  |
+| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 223 | 7 | 192 | 2 |  |
 | 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.004 | 0 | 865 | 9 |  |
 | 2026-11-25 | tiktok | GTA 6 radio debate: the radio is half of every G | 226 | 0 | 225 | 8 |  |
 | 2026-11-25 | youtube | GTA 6 Radio: On or Off? #shorts | 131 | 0 | 93 | 2 |  |
@@ -27,7 +27,7 @@ Posts gezählt: 80 · Views gesamt: 39.213 · Zuwachs 24 h: 170
 | 2026-11-21 | youtube | GTA 6 Characters: Jason or Lucia? #shorts | 497 | 0 | 486 | 12 |  |
 | 2026-11-20 | tiktok | GTA 6 story tip: don't rush it, explore Leonida  | 252 | 0 | 243 | 8 |  |
 | 2026-11-20 | youtube | Don't Rush GTA 6. Here's Why #shorts | 367 | 0 | 356 | 3 |  |
-| 2026-11-19 | youtube | Kai Cenat's GTA 6 car tracker snitches to the co | 3.459 | 0 | 3.329 | 30 | Kai Cenat GTA 6 |
+| 2026-11-19 | youtube | Kai Cenat's GTA 6 car tracker snitches to the co | 3.462 | 3 | 3.329 | 30 | Kai Cenat GTA 6 |
 | 2026-11-19 | tiktok | Kai Cenat finds out this GTA 6 car's tracker pin | 256 | 0 | 254 | 8 | Kai Cenat GTA 6 |
 | 2026-11-19 | tiktok | Kai Cenat keeps saying this is a whole new game  | 251 | 0 | 250 | 15 | Kai Cenat GTA 6 |
 | 2026-11-19 | youtube | GTA 6 Is Finally Out #shorts | 55 | 0 | 37 | 0 |  |
@@ -61,7 +61,7 @@ Posts gezählt: 20 · Views gesamt: 5.822 · Zuwachs 24 h: 0
 ## Kampagnen
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
-| Kai Cenat GTA 6 | 8 | 11.837 | 6.574 | – |
+| Kai Cenat GTA 6 | 8 | 11.846 | 6.575 | – |
 | TJR | 18 | 4.971 | 748 | 0 von 18 |
 | Warzone S1 | 6 | 1.480 | 252 | – |
 | MW4 DMZ | 3 | 779 | 277 | – |
