@@ -1,21 +1,21 @@
-# Zahlen – Stand 30.11.2026 18:24 (Europe/Berlin)
+# Zahlen – Stand 30.11.2026 21:15 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik G
-Posts gezählt: 80 · Views gesamt: 37.366 · Zuwachs 24 h: 193
+Posts gezählt: 80 · Views gesamt: 37.642 · Zuwachs 24 h: 225
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
-| 2026-11-30 | tiktok | GTA 6 sales hit $3.79 billion on day one, almost | 91 | – | – | 1 |  |
-| 2026-11-30 | youtube | GTA 6 Sales vs GTA 5: Day One Compared #shorts | 27 | – | – | 1 |  |
-| 2026-11-29 | tiktok | GTA 6 on PC isn't announced yet, and GTA 5 took  | 257 | 35 | 257 | 4 |  |
-| 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 201 | 104 | 201 | 1 |  |
-| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 233 | 4 | 228 | 3 |  |
-| 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 265 | 1 | 265 | 0 |  |
+| 2026-11-30 | tiktok | GTA 6 sales hit $3.79 billion on day one, almost | 273 | – | – | 5 |  |
+| 2026-11-30 | youtube | GTA 6 Sales vs GTA 5: Day One Compared #shorts | 89 | – | – | 2 |  |
+| 2026-11-29 | tiktok | GTA 6 on PC isn't announced yet, and GTA 5 took  | 258 | 36 | 258 | 4 |  |
+| 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 221 | 124 | 221 | 1 |  |
+| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 234 | 5 | 228 | 3 |  |
+| 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 268 | 4 | 265 | 0 |  |
 | 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 239 | 4 | 223 | 3 |  |
-| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.271 | 19 | 1.205 | 26 |  |
-| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 229 | 9 | 192 | 2 |  |
+| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.272 | 20 | 1.205 | 26 |  |
+| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 233 | 13 | 192 | 2 |  |
 | 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.004 | 0 | 865 | 9 |  |
 | 2026-11-25 | tiktok | GTA 6 radio debate: the radio is half of every G | 226 | 0 | 225 | 8 |  |
 | 2026-11-25 | youtube | GTA 6 Radio: On or Off? #shorts | 131 | 0 | 93 | 2 |  |
@@ -61,7 +61,7 @@ Posts gezählt: 20 · Views gesamt: 5.822 · Zuwachs 24 h: 0
 ## Kampagnen
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
-| Kai Cenat GTA 6 | 8 | 11.852 | 6.576 | – |
+| Kai Cenat GTA 6 | 8 | 11.854 | 6.576 | – |
 | TJR | 18 | 4.971 | 748 | 0 von 18 |
 | Warzone S1 | 6 | 1.480 | 252 | – |
 | MW4 DMZ | 3 | 779 | 277 | – |
