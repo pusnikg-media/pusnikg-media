@@ -1,0 +1,104 @@
+{
+ "name": "pusnikg-2026-11-30-sales-ai",
+ "date": "2026-11-30",
+ "day": -11,
+ "script": [
+  "GTA 6 made three point seven nine billion dollars on day one.",
+  "GTA 5 made eight hundred million on its first day, back in twenty thirteen.",
+  "Both numbers come straight from Take-Two itself.",
+  "That's almost five times more, and I don't see anyone catching that.",
+  "Will any game beat this in the next ten years?",
+  "Follow for more GTA 6."
+ ],
+ "shots": [
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/heist01a.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/256067.mp4",
+    "start": 1
+   }
+  ],
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/50622.mp4",
+    "start": 3
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/153460.mp4",
+    "start": 1
+   }
+  ],
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/88697.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/50628.mp4",
+    "start": 2
+   }
+  ],
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/166285.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/50623.mp4",
+    "start": 3
+   }
+  ],
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/256063.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/216724.mp4",
+    "start": 4
+   }
+  ],
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/256066.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/59139.mp4",
+    "start": 4
+   }
+  ]
+ ],
+ "music": {
+  "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus08.m4a",
+  "start": 2,
+  "db": -9,
+  "title": "Dark drift phonk mus08 (eigene Bibliothek)"
+ },
+ "hook_big": "3.79B",
+ "hook_mid": "ON DAY ONE",
+ "hook_sub": "GTA 5 MADE JUST 800M",
+ "badge": "GTA 6 • WEEK 2",
+ "card": {
+  "line": 3,
+  "word": "five",
+  "top": "DAY ONE",
+  "big": "5X",
+  "bottom": "VS GTA 5"
+ },
+ "punch": [
+  "billion",
+  "hundred",
+  "Take",
+  "five"
+ ],
+ "tiktok_lines": [
+  0,
+  1,
+  4,
+  5
+ ]
+}
