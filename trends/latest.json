@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T17:28:46+00:00",
+ "at": "2026-12-01T21:41:01+00:00",
  "errors": [
   "reddit r/LivestreamFail: HTTP 429",
-  "reddit r/GTA6: HTTP 429",
+  "reddit r/GTA6: HTTP 404",
   "reddit r/GTA: HTTP 404"
  ],
  "items": [
@@ -11,10 +11,10 @@
    "area": "irl",
    "channel": "butisito",
    "title": "fafsfasfasfafasfsasfs",
-   "views": 17967,
-   "per_h": 1248,
+   "views": 18011,
+   "per_h": 968,
    "dur": 30,
-   "age_h": 14.4,
+   "age_h": 18.6,
    "category": "Just Chatting",
    "page": "https://kick.com/butisito/clips/clip_01M8QS05FFY0D37C1QGEEQP9S2",
    "video": "https://clips.kick.com/clips/37/clip_01M8QS05FFY0D37C1QGEEQP9S2/master.m3u8",
@@ -25,28 +25,28 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "thatguygp",
-   "title": "When your the only one awake in NP 4.0 WL | Jamal",
-   "views": 6083,
-   "per_h": 189,
-   "dur": 150,
-   "age_h": 32.2,
-   "category": "Fortnite",
-   "page": "https://kick.com/thatguygp/clips/clip_01M8NVS88YAH8QRF48Z73BDNGD",
-   "video": "https://clips.kick.com/clips/96/clip_01M8NVS88YAH8QRF48Z73BDNGD/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M8NVS88YAH8QRF48Z73BDNGD",
-   "new": false
+   "channel": "nanez-zz",
+   "title": "Forzando caída de la silla",
+   "views": 8185,
+   "per_h": 2212,
+   "dur": 45,
+   "age_h": 3.7,
+   "category": "Rainbow Six Siege",
+   "page": "https://kick.com/nanez-zz/clips/clip_01M8SC4C7S9F44DHM0AK2N5YCR",
+   "video": "https://clips.kick.com/clips/e0/clip_01M8SC4C7S9F44DHM0AK2N5YCR/playlist.m3u8",
+   "mature": false,
+   "id": "k:clip_01M8SC4C7S9F44DHM0AK2N5YCR",
+   "new": true
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "xqc",
    "title": "dgtnsfzbhfshb",
-   "views": 5697,
-   "per_h": 335,
+   "views": 6574,
+   "per_h": 310,
    "dur": 58,
-   "age_h": 17.0,
+   "age_h": 21.2,
    "category": "Factorio",
    "page": "https://kick.com/xqc/clips/clip_01M8QFX408QCF3SDZVN5F97RYH",
    "video": "https://clips.kick.com/clips/d8/clip_01M8QFX408QCF3SDZVN5F97RYH/master.m3u8",
@@ -57,28 +57,12 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "radiantsol",
-   "title": "Incrimination?",
-   "views": 4800,
-   "per_h": 135,
-   "dur": 57,
-   "age_h": 35.6,
-   "category": "Marathon",
-   "page": "https://kick.com/radiantsol/clips/clip_01M8NG920FFWVRFST7AZ39ZHTZ",
-   "video": "https://clips.kick.com/clips/11/clip_01M8NG920FFWVRFST7AZ39ZHTZ/playlist.m3u8",
-   "mature": false,
-   "id": "k:clip_01M8NG920FFWVRFST7AZ39ZHTZ",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
    "channel": "destiny",
    "title": "fshbsfbsfb",
-   "views": 4385,
-   "per_h": 261,
+   "views": 6343,
+   "per_h": 302,
    "dur": 179,
-   "age_h": 16.8,
+   "age_h": 21.0,
    "category": "Minecraft",
    "page": "https://kick.com/destiny/clips/clip_01M8QGP2264R83X1SXYWTYDZB1",
    "video": "https://clips.kick.com/clips/c4/clip_01M8QGP2264R83X1SXYWTYDZB1/master.m3u8",
@@ -89,12 +73,60 @@
   {
    "src": "kick",
    "area": "irl",
+   "channel": "blueface",
+   "title": "grown",
+   "views": 5168,
+   "per_h": 1566,
+   "dur": 39,
+   "age_h": 3.3,
+   "category": "IRL",
+   "page": "https://kick.com/blueface/clips/clip_01M8SDD7CC64FY40CTK4Q68QYY",
+   "video": "https://clips.kick.com/clips/a3/clip_01M8SDD7CC64FY40CTK4Q68QYY/master.m3u8",
+   "mature": true,
+   "id": "k:clip_01M8SDD7CC64FY40CTK4Q68QYY",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "saab",
+   "title": "Tom Shoots Commissioner Dawson",
+   "views": 2985,
+   "per_h": 128,
+   "dur": 85,
+   "age_h": 23.3,
+   "category": "Grand Theft Auto V (GTA)",
+   "page": "https://kick.com/saab/clips/clip_01M8Q8PMA71AD9253NNR5YZ7RZ",
+   "video": "https://clips.kick.com/clips/52/clip_01M8Q8PMA71AD9253NNR5YZ7RZ/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M8Q8PMA71AD9253NNR5YZ7RZ",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "avalanche_1",
+   "title": "ctrl clone",
+   "views": 2953,
+   "per_h": 114,
+   "dur": 30,
+   "age_h": 25.9,
+   "category": "Tibia",
+   "page": "https://kick.com/avalanche_1/clips/clip_01M8PZR8YCBGYA73SCJZC85JDR",
+   "video": "https://clips.kick.com/clips/f6/clip_01M8PZR8YCBGYA73SCJZC85JDR/playlist.m3u8",
+   "mature": false,
+   "id": "k:clip_01M8PZR8YCBGYA73SCJZC85JDR",
+   "new": false
+  },
+  {
+   "src": "kick",
+   "area": "irl",
    "channel": "cg5natch",
    "title": "killing and slots",
-   "views": 2914,
-   "per_h": 96,
+   "views": 2917,
+   "per_h": 85,
    "dur": 60,
-   "age_h": 30.3,
+   "age_h": 34.5,
    "category": "Indie Games",
    "page": "https://kick.com/cg5natch/clips/clip_01M8P2AJH88GH15J2QMVW8K409",
    "video": "https://clips.kick.com/clips/5b/clip_01M8P2AJH88GH15J2QMVW8K409/playlist.m3u8",
@@ -103,63 +135,16 @@
    "new": false
   },
   {
-   "src": "kick",
-   "area": "irl",
-   "channel": "avalanche_1",
-   "title": "ctrl clone",
-   "views": 2874,
-   "per_h": 132,
-   "dur": 30,
-   "age_h": 21.7,
-   "category": "Tibia",
-   "page": "https://kick.com/avalanche_1/clips/clip_01M8PZR8YCBGYA73SCJZC85JDR",
-   "video": "https://clips.kick.com/clips/f6/clip_01M8PZR8YCBGYA73SCJZC85JDR/playlist.m3u8",
-   "mature": false,
-   "id": "k:clip_01M8PZR8YCBGYA73SCJZC85JDR",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "capped",
-   "title": "Snow informs Breakwood about Adam's warehouse",
-   "views": 2798,
-   "per_h": 119,
-   "dur": 44,
-   "age_h": 23.5,
-   "category": "Grand Theft Auto V (GTA)",
-   "page": "https://kick.com/capped/clips/clip_01M8PS64YHAFE3ZG9H5D282SS5",
-   "video": "https://clips.kick.com/clips/7a/clip_01M8PS64YHAFE3ZG9H5D282SS5/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M8PS64YHAFE3ZG9H5D282SS5",
-   "new": true
-  },
-  {
    "src": "news",
    "area": "gaming",
    "site": "GameSpot",
    "title": "GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate",
    "page": "https://www.gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate/",
-   "age_h": 2.0,
+   "age_h": 6.2,
    "id": "n:gta-6-s-first-person-glitch-has-returned-and-it-s-easier-to-",
    "sites": [
     "GameSpot",
     "Eurogamer",
-    "Kotaku",
-    "IGN"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "GameSpot",
-   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
-   "page": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
-   "age_h": 19.2,
-   "id": "n:man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree",
-   "sites": [
-    "GameSpot",
     "Kotaku"
    ],
    "new": false
@@ -167,13 +152,91 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Challenging Tank trophy guide: How to steal a Rhino tank",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-challenging-tank-trophy-guide-how-to-steal-a-rhino-tank/",
-   "age_h": 0.1,
-   "id": "n:gta-6-challenging-tank-trophy-guide-how-to-steal-a-rhino-tan",
+   "site": "Insider Gaming",
+   "title": "Does Jason Die in GTA 6?",
+   "page": "https://insider-gaming.com/does-jason-die-in-gta-6/",
+   "age_h": 0.0,
+   "id": "n:does-jason-die-in-gta-6-",
    "sites": [
-    "VGC"
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Polygon",
+   "title": "Steam's Hit 'Breaking Bad-Meets-GTA' Crime Sim Officially Coming to Xbox Game Pass",
+   "page": "https://www.polygon.com/xbox-game-pass-december-2026-schedule-1-new-leaving/",
+   "age_h": 0.1,
+   "id": "n:steam-s-hit-breaking-bad-meets-gta-crime-sim-officially-comi",
+   "sites": [
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "Does Lucia Die in GTA 6?",
+   "page": "https://insider-gaming.com/does-lucia-die-in-gta-6/",
+   "age_h": 0.2,
+   "id": "n:does-lucia-die-in-gta-6-",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Polygon",
+   "title": "GTA 6 Player Has Already Finished the World's First Nonlethal Run",
+   "page": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
+   "age_h": 0.5,
+   "id": "n:gta-6-player-has-already-finished-the-world-s-first-nonletha",
+   "sites": [
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "GTA 6′s Game-Within-A-Game Tenebrae Lux Has A Hilarious, Piss-Themed Easter Egg In Its Final Puzzle",
+   "page": "https://kotaku.com/gta-6s-tenebrae-lux-has-a-hilarious-easter-egg-in-its-final-puzzle-2001002068",
+   "age_h": 0.7,
+   "id": "n:gta-6-s-game-within-a-game-tenebrae-lux-has-a-hilarious-piss",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "How to Find the Benefactor Red Queen Dubsta in GTA 6—Blinged Up Vehicle Locations",
+   "page": "https://insider-gaming.com/how-to-find-the-benefactor-red-queen-dubsta-in-gta-6-blinged-up-vehicle-locations/",
+   "age_h": 3.0,
+   "id": "n:how-to-find-the-benefactor-red-queen-dubsta-in-gta-6-blinged",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "Rockstar Even Hid Silly Secrets In GTA 6′s Phone Numbers And QR Codes",
+   "page": "https://kotaku.com/rockstar-even-gta-6s-universe-phone-numbers-and-qr-codes-2001002067",
+   "age_h": 3.2,
+   "id": "n:rockstar-even-hid-silly-secrets-in-gta-6-s-phone-numbers-and",
+   "sites": [
+    "Kotaku"
    ],
    "new": true
   },
@@ -181,10 +244,10 @@
    "src": "news",
    "area": "gaming",
    "site": "GameSpot",
-   "title": "GTA 6’s Console Launch Took A Chunk Out Of Steam’s November Revenue, Analyst Says",
-   "page": "https://www.gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says/",
-   "age_h": 0.3,
-   "id": "n:gta-6-s-console-launch-took-a-chunk-out-of-steam-s-november-",
+   "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
+   "page": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
+   "age_h": 3.7,
+   "id": "n:gta-6-could-get-bigger-much-faster-than-you-d-expect",
    "sites": [
     "GameSpot"
    ],
@@ -193,78 +256,13 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "PC Gamer",
-   "title": "Someone completed an Ironman race in GTA 6 in just over 12 hours, but laments 'there were few supporters and the roads were not blocked'",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/someone-completed-an-ironman-race-in-gta-6-in-just-over-12-hours-but-laments-there-were-few-supporters-and-the-roads-were-not-blocked/",
-   "age_h": 0.3,
-   "id": "n:someone-completed-an-ironman-race-in-gta-6-in-just-over-12-h",
-   "sites": [
-    "PC Gamer"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "All GTA 6 Lucia Naked Glitches, Sex Guides & Romance Options",
-   "page": "https://insider-gaming.com/gta-6-lucia-naked-glitches-sex/",
-   "age_h": 0.9,
-   "id": "n:all-gta-6-lucia-naked-glitches-sex-guides-romance-options",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "How To Make A GTA 6 Character Naked",
-   "page": "https://insider-gaming.com/gta-6-character-naked/",
-   "age_h": 1.9,
-   "id": "n:how-to-make-a-gta-6-character-naked",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "PC Gamer",
-   "title": "How to steal the Grotti Itali RSX in GTA 6",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/",
-   "age_h": 2.2,
-   "id": "n:how-to-steal-the-grotti-itali-rsx-in-gta-6",
-   "sites": [
-    "PC Gamer"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
    "site": "IGN",
-   "title": "GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists That Even Rockstar Probably Never Saw Coming",
-   "page": "https://www.ign.com/articles/gta-6-players-share-best-heists-getaways",
-   "age_h": 3.4,
-   "id": "n:gta-6-players-are-already-pulling-off-ridiculously-stylish-h",
+   "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
+   "page": "https://www.ign.com/articles/gta-6-steam-deck-streaming-impressions",
+   "age_h": 3.7,
+   "id": "n:gta-6-streaming-on-steam-deck-better-than-it-has-any-right-t",
    "sites": [
     "IGN"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "GTA VI’s Latest Update Includes 2 Secret Gameplay Improvements",
-   "page": "https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/",
-   "age_h": 3.7,
-   "id": "n:gta-vi-s-latest-update-includes-2-secret-gameplay-improvemen",
-   "sites": [
-    "RockstarINTEL"
    ],
    "new": true
   }
