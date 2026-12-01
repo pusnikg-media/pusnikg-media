@@ -46,4 +46,4 @@ Zensur: Schimpfwörter in Untertiteln per `fix` (f*ck, sh*t, b*tch); Clips mit d
 
 Entwurfs-IDs: `plan/streamhouse_drafts.json` (11 vidIQ-Entwürfe mit postId).
 
-AGENT-ÜBERNAHME: JA
+AGENT-ÜBERNAHME: NEIN (Steven hat den Streamhouse-Block am 01.12.2026 aus dem Clipping-Agent entfernen lassen und die Aufgabe gestoppt)
