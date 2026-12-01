@@ -1,0 +1,104 @@
+{
+ "name": "pusnikg-2026-12-01-moral-ai",
+ "date": "2026-12-01",
+ "day": -12,
+ "script": [
+  "GTA 6 has a morality system, and Rockstar knows some players will reject it.",
+  "Rockstar North co-head Rob Nelson admitted he was nervous about the reaction.",
+  "He says it changes what GTA can be.",
+  "My take: it's a win, as long as you can play it your way.",
+  "Are you playing good or bad?",
+  "Follow for more GTA 6."
+ ],
+ "shots": [
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/338612.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/s3d_city_aerial.mp4",
+    "start": 1
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/car08a.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/343227.mp4",
+    "start": 2
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/city01b.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/9473.mp4",
+    "start": 4
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/beach02a.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/beach05a.mp4",
+    "start": 3
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/wild01a.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/199208.mp4",
+    "start": 2
+   }
+  ],
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/42410.mp4",
+    "start": 3
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/205873.mp4",
+    "start": 2
+   }
+  ]
+ ],
+ "music": {
+  "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus09.m4a",
+  "start": 2,
+  "db": -9,
+  "title": "Drift phonk mus09 (eigene Bibliothek)"
+ },
+ "hook_big": "GOOD",
+ "hook_mid": "OR EVIL?",
+ "hook_sub": "ROCKSTAR WAS NERVOUS",
+ "badge": "GTA 6 • WEEK 2",
+ "card": {
+  "line": 2,
+  "word": "changes",
+  "top": "IT CHANGES",
+  "big": "GTA",
+  "bottom": "WHAT IT CAN BE"
+ },
+ "punch": [
+  "moral",
+  "Nelson",
+  "changes",
+  "take"
+ ],
+ "tiktok_lines": [
+  0,
+  1,
+  4,
+  5
+ ]
+}
