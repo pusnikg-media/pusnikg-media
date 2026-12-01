@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "log": [
+  "hiː sˈɛz ɪt tʃˈeɪndʒᵻz wʌt dʒˌiːtˌiːˈeɪ kæn bˈiː.\n3: 3.62s  maɪ tˈeɪk: ɪts ɐ wˈɪn, æz lˈɔŋ æz juː kæn plˈeɪ ɪt jʊɹ wˈeɪ.\n4: 1.93s  ɑːɹ juː plˈeɪɪŋ ɡˈʊd ɔːɹ bˈæd?\n5: 2.38s  fˈɑːloʊ fɔːɹ mˈoːɹ dʒˌiːtˌiːˈeɪ sˈɪks.\nTTS_OK 6 lines 22.20s\n\u001b[0;93m2026-12-01 07:00:29.775425467 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+  ".@4.79\nRockstar@0.23 North@0.84 co-head@1.17 Rob@1.71 Nelson@2.03 admitted@2.30 he@2.83 was@3.20 nervous@3.34 about@3.59 the@4.06 reaction.@4.24\nHe@0.23 says@0.49 it@0.65 changes@0.79 what@1.08 GTA@1.46 can@1.68 be.@2.19\nMy@0.22 take:@0.50 it's@0.95 a@1.09 win,@1.15 as@1.64 long@1.70 as@1.88 you@2.03 can@2.13 play@2.25 it@2.45 your@2.56 way.@2.70\nAre@0.22 you@0.48 playing@0.56 good@0.74 or@1.00 bad?@1.12\nFollow@0.24 for@0.68 more@0.88 GTA@1.01 6.@1.21\nWORDS_OK 6 lines\n\nTOTAL 23.9 shots 16 captions 16\nRENDER_OK /home/runner/work_pusnikg-2026-12-01-moral-ai/pusnikg-2026-12-01-moral-ai.mp4 23.90s",
+  "QA_OK 23.90s -14.1 LUFS frames: /home/runner/work_pusnikg-2026-12-01-moral-ai/pusnikg-2026-12-01-moral-ai_qa_0.png /home/runner/work_pusnikg-2026-12-01-moral-ai/pusnikg-2026-12-01-moral-ai_qa_mid.png /home/runner/work_pusnikg-2026-12-01-moral-ai/pusnikg-2026-12-01-moral-ai_qa_end.png"
+ ],
+ "renderer": "v3 HyperFrames",
+ "seconds": 23.9,
+ "music": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus09.m4a",
+ "urls": {
+  "video": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/pusnikg-2026-12-01-moral-ai.mp4",
+  "pngs": [
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-01-moral-ai_qa_0.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-01-moral-ai_qa_mid.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-01-moral-ai_qa_end.png"
+  ]
+ },
+ "name": "pusnikg-2026-12-01-moral-ai",
+ "attempts": 1
+}
