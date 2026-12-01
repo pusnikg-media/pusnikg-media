@@ -1,9 +1,9 @@
 {
- "at": "2026-12-01T06:54:51+00:00",
+ "at": "2026-12-01T12:54:45+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 429",
-  "reddit r/GTA: HTTP 429"
+  "reddit r/GTA: HTTP 404"
  ],
  "items": [
   {
@@ -11,10 +11,10 @@
    "area": "irl",
    "channel": "oumb",
    "title": "Blade confirms below knee amputation",
-   "views": 81576,
-   "per_h": 3010,
+   "views": 85827,
+   "per_h": 2593,
    "dur": 43,
-   "age_h": 27.1,
+   "age_h": 33.1,
    "category": "Just Chatting",
    "page": "https://kick.com/oumb/clips/clip_01M8N92TQCYGF7E93PYK3FRCCR",
    "video": "https://clips.kick.com/clips/77/clip_01M8N92TQCYGF7E93PYK3FRCCR/master.m3u8",
@@ -27,26 +27,26 @@
    "area": "irl",
    "channel": "butisito",
    "title": "fafsfasfasfafasfsasfs",
-   "views": 13338,
-   "per_h": 3510,
+   "views": 13365,
+   "per_h": 1364,
    "dur": 30,
-   "age_h": 3.8,
+   "age_h": 9.8,
    "category": "Just Chatting",
    "page": "https://kick.com/butisito/clips/clip_01M8QS05FFY0D37C1QGEEQP9S2",
    "video": "https://clips.kick.com/clips/37/clip_01M8QS05FFY0D37C1QGEEQP9S2/master.m3u8",
    "mature": true,
    "id": "k:clip_01M8QS05FFY0D37C1QGEEQP9S2",
-   "new": true
+   "new": false
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "hadeslonerr",
    "title": "Дедуля камбэкнул",
-   "views": 6636,
-   "per_h": 249,
+   "views": 6658,
+   "per_h": 204,
    "dur": 29,
-   "age_h": 26.6,
+   "age_h": 32.6,
    "category": "Slots & Casino",
    "page": "https://kick.com/hadeslonerr/clips/clip_01M8NANQ7623B860DYADJA9MP7",
    "video": "https://clips.kick.com/clips/ea/clip_01M8NANQ7623B860DYADJA9MP7/playlist.m3u8",
@@ -57,44 +57,28 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "levelheadeds",
-   "title": "wtaf noooooooooooooo",
-   "views": 6116,
-   "per_h": 203,
-   "dur": 61,
-   "age_h": 30.1,
-   "category": "Rainbow Six Siege",
-   "page": "https://kick.com/levelheadeds/clips/clip_01M8MYQQ1SHY32QD1T5NVT3WT9",
-   "video": "https://clips.kick.com/clips/4f/clip_01M8MYQQ1SHY32QD1T5NVT3WT9/playlist.m3u8",
-   "mature": true,
-   "id": "k:clip_01M8MYQQ1SHY32QD1T5NVT3WT9",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
    "channel": "thatguygp",
    "title": "When your the only one awake in NP 4.0 WL | Jamal",
-   "views": 5575,
-   "per_h": 258,
+   "views": 5847,
+   "per_h": 212,
    "dur": 150,
-   "age_h": 21.6,
+   "age_h": 27.6,
    "category": "Fortnite",
    "page": "https://kick.com/thatguygp/clips/clip_01M8NVS88YAH8QRF48Z73BDNGD",
    "video": "https://clips.kick.com/clips/96/clip_01M8NVS88YAH8QRF48Z73BDNGD/master.m3u8",
    "mature": true,
    "id": "k:clip_01M8NVS88YAH8QRF48Z73BDNGD",
-   "new": true
+   "new": false
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "radiantsol",
    "title": "Incrimination?",
-   "views": 4738,
-   "per_h": 190,
+   "views": 4775,
+   "per_h": 154,
    "dur": 57,
-   "age_h": 25.0,
+   "age_h": 31.0,
    "category": "Marathon",
    "page": "https://kick.com/radiantsol/clips/clip_01M8NG920FFWVRFST7AZ39ZHTZ",
    "video": "https://clips.kick.com/clips/11/clip_01M8NG920FFWVRFST7AZ39ZHTZ/playlist.m3u8",
@@ -105,17 +89,17 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "cg5natch",
-   "title": "killing and slots",
-   "views": 2895,
-   "per_h": 146,
-   "dur": 60,
-   "age_h": 19.8,
-   "category": "Indie Games",
-   "page": "https://kick.com/cg5natch/clips/clip_01M8P2AJH88GH15J2QMVW8K409",
-   "video": "https://clips.kick.com/clips/5b/clip_01M8P2AJH88GH15J2QMVW8K409/playlist.m3u8",
+   "channel": "xqc",
+   "title": "dgtnsfzbhfshb",
+   "views": 4287,
+   "per_h": 343,
+   "dur": 58,
+   "age_h": 12.5,
+   "category": "Factorio",
+   "page": "https://kick.com/xqc/clips/clip_01M8QFX408QCF3SDZVN5F97RYH",
+   "video": "https://clips.kick.com/clips/d8/clip_01M8QFX408QCF3SDZVN5F97RYH/master.m3u8",
    "mature": true,
-   "id": "k:clip_01M8P2AJH88GH15J2QMVW8K409",
+   "id": "k:clip_01M8QFX408QCF3SDZVN5F97RYH",
    "new": true
   },
   {
@@ -123,30 +107,45 @@
    "area": "irl",
    "channel": "destiny",
    "title": "fshbsfbsfb",
-   "views": 2801,
-   "per_h": 452,
+   "views": 3381,
+   "per_h": 277,
    "dur": 179,
-   "age_h": 6.2,
+   "age_h": 12.2,
    "category": "Minecraft",
    "page": "https://kick.com/destiny/clips/clip_01M8QGP2264R83X1SXYWTYDZB1",
    "video": "https://clips.kick.com/clips/c4/clip_01M8QGP2264R83X1SXYWTYDZB1/master.m3u8",
    "mature": false,
    "id": "k:clip_01M8QGP2264R83X1SXYWTYDZB1",
-   "new": true
+   "new": false
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "cg5natch",
+   "title": "killing and slots",
+   "views": 2908,
+   "per_h": 113,
+   "dur": 60,
+   "age_h": 25.8,
+   "category": "Indie Games",
+   "page": "https://kick.com/cg5natch/clips/clip_01M8P2AJH88GH15J2QMVW8K409",
+   "video": "https://clips.kick.com/clips/5b/clip_01M8P2AJH88GH15J2QMVW8K409/playlist.m3u8",
+   "mature": true,
+   "id": "k:clip_01M8P2AJH88GH15J2QMVW8K409",
+   "new": false
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "PC Gamer",
-   "title": "Grand Theft Auto 6 becomes the first game soundtrack to hit number 1 on Billboard's Top 200 chart",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-number-1-on-billboards-top-200-chart/",
-   "age_h": 7.7,
-   "id": "n:grand-theft-auto-6-becomes-the-first-game-soundtrack-to-hit-",
+   "site": "RockstarINTEL",
+   "title": "GTA VI Just Helped Red Dead Redemption 2 Break An All-Time Steam Record",
+   "page": "https://rockstarintel.com/gta-vi-just-helped-red-dead-redemption-2-break-an-all-time-steam-record/",
+   "age_h": 2.8,
+   "id": "n:gta-vi-just-helped-red-dead-redemption-2-break-an-all-time-s",
    "sites": [
-    "PC Gamer",
-    "VGC",
-    "Kotaku",
-    "RockstarINTEL"
+    "RockstarINTEL",
+    "GameSpot",
+    "Eurogamer"
    ],
    "new": true
   },
@@ -156,38 +155,25 @@
    "site": "GameSpot",
    "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
    "page": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
-   "age_h": 8.6,
+   "age_h": 14.6,
    "id": "n:man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree",
    "sites": [
     "GameSpot",
     "Kotaku"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "GameSpot",
-   "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
-   "page": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/",
-   "age_h": 19.7,
-   "id": "n:gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption",
-   "sites": [
-    "GameSpot",
-    "Eurogamer"
    ],
    "new": false
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "PC Gamer",
-   "title": "How to get the Buckingham Jubilee in GTA 6",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-jubilee-location/",
-   "age_h": 6.2,
-   "id": "n:how-to-get-the-buckingham-jubilee-in-gta-6",
+   "site": "Eurogamer",
+   "title": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
+   "page": "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
+   "age_h": 15.9,
+   "id": "n:even-gta-6-the-album-is-breaking-records-after-becoming-the-",
    "sites": [
-    "PC Gamer"
+    "Eurogamer",
+    "RockstarINTEL"
    ],
    "new": true
   },
@@ -195,10 +181,10 @@
    "src": "news",
    "area": "gaming",
    "site": "VGC",
-   "title": "GTA 6 This Is a Free Call From… walkthrough: How to pick up Shayna",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna/",
-   "age_h": 6.2,
-   "id": "n:gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-sh",
+   "title": "GTA 6 permanent stat boosts: All missions and activities to increase Health, Stamina and Focus",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/",
+   "age_h": 0.3,
+   "id": "n:gta-6-permanent-stat-boosts-all-missions-and-activities-to-i",
    "sites": [
     "VGC"
    ],
@@ -207,39 +193,65 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "IGN",
-   "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-   "page": "https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
-   "age_h": 6.3,
-   "id": "n:rockstar-games-confirms-gta-6-was-designed-with-future-updat",
+   "site": "Insider Gaming",
+   "title": "How to Find the Gold ‘Glamour Candy’ Golf Cart in GTA 6—Blinged Up Vehicle Locations",
+   "page": "https://insider-gaming.com/how-to-find-the-gold-glamour-candy-golf-cart-in-gta-6/",
+   "age_h": 0.4,
+   "id": "n:how-to-find-the-gold-glamour-candy-golf-cart-in-gta-6-blinge",
    "sites": [
-    "IGN"
+    "Insider Gaming"
    ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "IGN",
-   "title": "GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing",
-   "page": "https://www.ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
-   "age_h": 6.4,
-   "id": "n:gta-6-s-fashion-is-so-good-that-players-made-a-dress-up-game",
+   "site": "Polygon",
+   "title": "Anime Delivery Sims Are Taking Over Gaming After GTA 6",
+   "page": "https://www.polygon.com/cozy-games-week-delivery-sims-rising-popularity/",
+   "age_h": 0.9,
+   "id": "n:anime-delivery-sims-are-taking-over-gaming-after-gta-6",
    "sites": [
-    "IGN"
+    "Polygon"
    ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "PC Gamer",
-   "title": "GTA 6 Nutria: Where to hunt the giant river rats",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-nutria-how-to-find/",
-   "age_h": 6.5,
-   "id": "n:gta-6-nutria-where-to-hunt-the-giant-river-rats",
+   "site": "Insider Gaming",
+   "title": "How to Find the Gold ‘Nugget Boomazoom’ Granny Mobile in GTA 6—Blinged Up Vehicle Locations",
+   "page": "https://insider-gaming.com/how-find-find-the-gold-nugget-boomazoom-granny-mobile-in-gta-6/",
+   "age_h": 1.0,
+   "id": "n:how-to-find-the-gold-nugget-boomazoom-granny-mobile-in-gta-6",
    "sites": [
-    "PC Gamer"
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "Where to Find All Gold Vehicles in GTA 6—All Golden Car Locations & Gold Lambo",
+   "page": "https://insider-gaming.com/gold-vehicles-gta-6-locations/",
+   "age_h": 1.2,
+   "id": "n:where-to-find-all-gold-vehicles-in-gta-6-all-golden-car-loca",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "How to Find and Complete Saber Shipping Yard Illegal Operation in GTA 6–All Key Valuables",
+   "page": "https://insider-gaming.com/gta-6-saber-shipping-yard-all-key-valuables/",
+   "age_h": 1.4,
+   "id": "n:how-to-find-and-complete-saber-shipping-yard-illegal-operati",
+   "sites": [
+    "Insider Gaming"
    ],
    "new": true
   },
@@ -247,25 +259,12 @@
    "src": "news",
    "area": "gaming",
    "site": "VGC",
-   "title": "GTA 6 Heavy Lifting walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-heavy-lifting-walkthrough/",
-   "age_h": 6.6,
-   "id": "n:gta-6-heavy-lifting-walkthrough",
+   "title": "GTA 6 The Final Flush questline walkthrough: Get a permanent stamina upgrade",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
+   "age_h": 1.9,
+   "id": "n:gta-6-the-final-flush-questline-walkthrough-get-a-permanent-",
    "sites": [
     "VGC"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "LA Noire 2 Theories Heat Up After Fans Dig Into GTA 6 Credits",
-   "page": "https://www.ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
-   "age_h": 6.7,
-   "id": "n:la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credit",
-   "sites": [
-    "IGN"
    ],
    "new": true
   }
