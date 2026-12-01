@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "log": [
+  "plˈeɪɚz wɪl ɹᵻdʒˈɛkt ɪt.\n1: 5.28s  ɹˈɑːkstɑːɹ nˈɔːɹθ kˈoʊhˈɛd ɹˈɑːb nˈɛlsən ɐdmˈɪɾᵻd hiː wʌz nˈɜːvəs ɐbˌaʊt ðə ɹɪˈækʃən.\n2: 1.93s  ɑːɹ juː plˈeɪɪŋ ɡˈʊd ɔːɹ bˈæd?\n3: 2.38s  fˈɑːloʊ fɔːɹ mˈoːɹ dʒˌiːtˌiːˈeɪ sˈɪks.\nTTS_OK 4 lines 15.55s\n\u001b[0;93m2026-12-01 07:05:08.605527475 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+  "PREFLIGHT_OK 4 lines, 12 shots, 16.81 s\nGTA@0.25 6@0.59 has@1.27 a@1.50 morality@1.59 system,@1.80 and@2.84 Rockstar@2.88 knows@3.29 some@3.56 players@3.86 will@4.18 reject@4.49 it.@4.79\nRockstar@0.23 North@0.84 co-head@1.17 Rob@1.71 Nelson@2.03 admitted@2.30 he@2.83 was@3.20 nervous@3.34 about@3.59 the@4.06 reaction.@4.24\nAre@0.22 you@0.48 playing@0.56 good@0.74 or@1.00 bad?@1.12\nFollow@0.24 for@0.68 more@0.88 GTA@1.01 6.@1.21\nWORDS_OK 4 lines\n\nTOTAL 16.81 shots 12 captions 8\nRENDER_OK /home/runner/work_pusnikg-2026-12-01-moral-ai-tt/pusnikg-2026-12-01-moral-ai-tt.mp4 16.81s",
+  "QA_OK 16.81s -14.1 LUFS frames: /home/runner/work_pusnikg-2026-12-01-moral-ai-tt/pusnikg-2026-12-01-moral-ai-tt_qa_0.png /home/runner/work_pusnikg-2026-12-01-moral-ai-tt/pusnikg-2026-12-01-moral-ai-tt_qa_mid.png /home/runner/work_pusnikg-2026-12-01-moral-ai-tt/pusnikg-2026-12-01-moral-ai-tt_qa_end.png"
+ ],
+ "renderer": "v3 HyperFrames",
+ "seconds": 16.81,
+ "music": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus09.m4a",
+ "urls": {
+  "video": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/pusnikg-2026-12-01-moral-ai-tt.mp4",
+  "pngs": [
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-01-moral-ai-tt_qa_0.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-01-moral-ai-tt_qa_mid.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-01-moral-ai-tt_qa_end.png"
+  ]
+ },
+ "name": "pusnikg-2026-12-01-moral-ai-tt",
+ "attempts": 1
+}
