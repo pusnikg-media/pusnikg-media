@@ -1,1 +1,1 @@
-{"model": "sonnet", "advisorModel": "opus"}
+{"model": "sonnet", "advisorModel": "opus", "permissions": {"defaultMode": "acceptEdits", "allow": ["Bash", "Read", "Edit", "Write", "WebFetch", "WebSearch", "mcp__Higgsfield", "mcp__claude_ai_Higgsfield", "mcp__Make", "mcp__claude_ai_Make", "mcp__vidIQ", "mcp__claude_ai_vidIQ", "mcp__Google_Drive", "mcp__claude_ai_Google_Drive"]}}
