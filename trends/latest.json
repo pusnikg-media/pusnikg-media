@@ -1,7 +1,7 @@
 {
- "at": "2026-12-02T12:48:20+00:00",
+ "at": "2026-12-02T17:36:17+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
   "reddit r/GTA: HTTP 429"
  ],
@@ -9,28 +9,12 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "butisito",
-   "title": "fafsfasfasfafasfsasfs",
-   "views": 238305,
-   "per_h": 7071,
-   "dur": 30,
-   "age_h": 33.7,
-   "category": "Just Chatting",
-   "page": "https://kick.com/butisito/clips/clip_01M8QS05FFY0D37C1QGEEQP9S2",
-   "video": "https://clips.kick.com/clips/37/clip_01M8QS05FFY0D37C1QGEEQP9S2/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M8QS05FFY0D37C1QGEEQP9S2",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
    "channel": "oumb",
    "title": "Blade leg update",
-   "views": 93004,
-   "per_h": 6200,
+   "views": 111195,
+   "per_h": 5616,
    "dur": 48,
-   "age_h": 15.0,
+   "age_h": 19.8,
    "category": "Just Chatting",
    "page": "https://kick.com/oumb/clips/clip_01M8SSBADKEF6Z27TGJW7X7CKF",
    "video": "https://clips.kick.com/clips/12/clip_01M8SSBADKEF6Z27TGJW7X7CKF/master.m3u8",
@@ -43,10 +27,10 @@
    "area": "irl",
    "channel": "nanez-zz",
    "title": "Forzando caída de la silla",
-   "views": 8268,
-   "per_h": 440,
+   "views": 8280,
+   "per_h": 351,
    "dur": 45,
-   "age_h": 18.8,
+   "age_h": 23.6,
    "category": "Rainbow Six Siege",
    "page": "https://kick.com/nanez-zz/clips/clip_01M8SC4C7S9F44DHM0AK2N5YCR",
    "video": "https://clips.kick.com/clips/e0/clip_01M8SC4C7S9F44DHM0AK2N5YCR/playlist.m3u8",
@@ -59,31 +43,15 @@
    "area": "irl",
    "channel": "brunenger",
    "title": "MATALEÓN...",
-   "views": 7841,
-   "per_h": 622,
+   "views": 8137,
+   "per_h": 468,
    "dur": 43,
-   "age_h": 12.6,
+   "age_h": 17.4,
    "category": "Just Chatting",
    "page": "https://kick.com/brunenger/clips/clip_01M8T11XQ4KRCB93BQS29N3HPP",
    "video": "https://clips.kick.com/clips/c1/clip_01M8T11XQ4KRCB93BQS29N3HPP/master.m3u8",
    "mature": false,
    "id": "k:clip_01M8T11XQ4KRCB93BQS29N3HPP",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "buddha",
-   "title": "The Last Brick Boy Standing",
-   "views": 6127,
-   "per_h": 196,
-   "dur": 52,
-   "age_h": 31.3,
-   "category": "Grand Theft Auto V (GTA)",
-   "page": "https://kick.com/buddha/clips/clip_01M8R17F75KW83F88TKT13GHR2",
-   "video": "https://clips.kick.com/clips/ae/clip_01M8R17F75KW83F88TKT13GHR2/master.m3u8",
-   "mature": false,
-   "id": "k:clip_01M8R17F75KW83F88TKT13GHR2",
    "new": false
   },
   {
@@ -91,10 +59,10 @@
    "area": "irl",
    "channel": "blueface",
    "title": "grown",
-   "views": 5923,
-   "per_h": 322,
+   "views": 6264,
+   "per_h": 270,
    "dur": 39,
-   "age_h": 18.4,
+   "age_h": 23.2,
    "category": "Just Chatting",
    "page": "https://kick.com/blueface/clips/clip_01M8SDD7CC64FY40CTK4Q68QYY",
    "video": "https://clips.kick.com/clips/a3/clip_01M8SDD7CC64FY40CTK4Q68QYY/master.m3u8",
@@ -107,10 +75,10 @@
    "area": "irl",
    "channel": "palakgamingyt",
    "title": "Hi",
-   "views": 3748,
-   "per_h": 170,
+   "views": 3841,
+   "per_h": 143,
    "dur": 180,
-   "age_h": 22.1,
+   "age_h": 26.9,
    "category": "Roblox",
    "page": "https://kick.com/palakgamingyt/clips/clip_01M8S102ATNBYG60JXZWAYTK4D",
    "video": "https://clips.kick.com/clips/a5/clip_01M8S102ATNBYG60JXZWAYTK4D/playlist.m3u8",
@@ -123,15 +91,76 @@
    "area": "irl",
    "channel": "rraenee",
    "title": "McGregor sait",
-   "views": 2556,
-   "per_h": 154,
+   "views": 2654,
+   "per_h": 124,
    "dur": 21,
-   "age_h": 16.6,
+   "age_h": 21.4,
    "category": "Grand Theft Auto V (GTA)",
    "page": "https://kick.com/rraenee/clips/clip_01M8SKN1MMSTE0ZSFFMEX4EE9E",
    "video": "https://clips.kick.com/clips/95/clip_01M8SKN1MMSTE0ZSFFMEX4EE9E/playlist.m3u8",
    "mature": false,
    "id": "k:clip_01M8SKN1MMSTE0ZSFFMEX4EE9E",
+   "new": false
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "peppo",
+   "title": "Peppo's plan moving forward",
+   "views": 2520,
+   "per_h": 142,
+   "dur": 56,
+   "age_h": 17.7,
+   "category": "Grand Theft Auto V (GTA)",
+   "page": "https://kick.com/peppo/clips/clip_01M8T05SX93BSNK0SZSVK03YVP",
+   "video": "https://clips.kick.com/clips/f8/clip_01M8T05SX93BSNK0SZSVK03YVP/master.m3u8",
+   "mature": true,
+   "id": "k:clip_01M8T05SX93BSNK0SZSVK03YVP",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "rraenee",
+   "title": "sully ezildi",
+   "views": 2437,
+   "per_h": 114,
+   "dur": 20,
+   "age_h": 21.4,
+   "category": "Grand Theft Auto V (GTA)",
+   "page": "https://kick.com/rraenee/clips/clip_01M8SKRSAW8CBWWZYFYVH27ZJA",
+   "video": "https://clips.kick.com/clips/e0/clip_01M8SKRSAW8CBWWZYFYVH27ZJA/playlist.m3u8",
+   "mature": false,
+   "id": "k:clip_01M8SKRSAW8CBWWZYFYVH27ZJA",
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Eurogamer",
+   "title": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
+   "page": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
+   "age_h": 0.1,
+   "id": "n:rockstar-co-founder-and-former-gta-lead-writer-dan-houser-an",
+   "sites": [
+    "Eurogamer",
+    "Kotaku",
+    "RockstarINTEL"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "All GTA 6 Nude Scenes—Every Sex Scene in GTA 6",
+   "page": "https://insider-gaming.com/gta-6-nude-sex-scenes/",
+   "age_h": 0.2,
+   "id": "n:all-gta-6-nude-scenes-every-sex-scene-in-gta-6",
+   "sites": [
+    "Insider Gaming",
+    "Kotaku"
+   ],
    "new": true
   },
   {
@@ -140,13 +169,13 @@
    "site": "Eurogamer",
    "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
    "page": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
-   "age_h": 2.3,
+   "age_h": 7.1,
    "id": "n:steam-has-just-recorded-its-first-ever-november-revenue-drop",
    "sites": [
     "Eurogamer",
     "GameSpot"
    ],
-   "new": true
+   "new": false
   },
   {
    "src": "news",
@@ -154,7 +183,7 @@
    "site": "GameSpot",
    "title": "GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate",
    "page": "https://www.gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate/",
-   "age_h": 21.3,
+   "age_h": 26.1,
    "id": "n:gta-6-s-first-person-glitch-has-returned-and-it-s-easier-to-",
    "sites": [
     "GameSpot",
@@ -165,11 +194,24 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "How To Escape the Chimp Enclosure in GTA 6—Bring Out The Chimp, Explained",
+   "page": "https://insider-gaming.com/how-to-escape-chimp-enclosure-gta-6/",
+   "age_h": 0.2,
+   "id": "n:how-to-escape-the-chimp-enclosure-in-gta-6-bring-out-the-chi",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "VGC",
-   "title": "GTA 6 Party Hard mission walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-party-hard-mission-walkthrough/",
-   "age_h": 0.5,
-   "id": "n:gta-6-party-hard-mission-walkthrough",
+   "title": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-and-get-all-rewards/",
+   "age_h": 0.4,
+   "id": "n:gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-an",
    "sites": [
     "VGC"
    ],
@@ -178,11 +220,24 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "Polygon",
+   "title": "GTA 6 Is For Sims and Stardew Fans Too",
+   "page": "https://www.polygon.com/gta-6-cozy-game/",
+   "age_h": 0.4,
+   "id": "n:gta-6-is-for-sims-and-stardew-fans-too",
+   "sites": [
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "VGC",
-   "title": "GTA 6 Company Cars walkthrough: How to get free cars for Jason and Lucia",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/",
+   "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/",
    "age_h": 0.9,
-   "id": "n:gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jaso",
+   "id": "n:gta-6-fresh-evidence-puzzle-solution-how-to-complete-the-puz",
    "sites": [
     "VGC"
    ],
@@ -191,78 +246,26 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Lawyer Up mission walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-lawyer-up-mission-walkthrough/",
-   "age_h": 1.0,
-   "id": "n:gta-6-lawyer-up-mission-walkthrough",
+   "site": "Insider Gaming",
+   "title": "How to Find the Ubermacht Booty FCR 1000 Gold Motorcycle in GTA 6—Blinged Up Vehicle Locations",
+   "page": "https://insider-gaming.com/how-to-find-the-ubermacht-booty-fcr-1000-gold-motorcycle-in-gta/",
+   "age_h": 1.3,
+   "id": "n:how-to-find-the-ubermacht-booty-fcr-1000-gold-motorcycle-in-",
    "sites": [
-    "VGC"
+    "Insider Gaming"
    ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "Eurogamer",
-   "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
-   "page": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
-   "age_h": 1.2,
-   "id": "n:gta-6-seems-to-be-hinting-at-holiday-themed-content-as-playe",
+   "site": "GameSpot",
+   "title": "Despite Being A Code In A Box, GTA 6 Just Outsold Years Of Physical Games",
+   "page": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
+   "age_h": 1.6,
+   "id": "n:despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-ph",
    "sites": [
-    "Eurogamer"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "GTA VI Launch Was So Massive That Even PC Players Went Back To GTA V",
-   "page": "https://rockstarintel.com/gta-vi-launch-was-so-massive-that-even-pc-players-went-back-to-gta-v/",
-   "age_h": 1.8,
-   "id": "n:gta-vi-launch-was-so-massive-that-even-pc-players-went-back-",
-   "sites": [
-    "RockstarINTEL"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Kotaku",
-   "title": "GTA 6 Downgrade Conspirators Were, Shockingly, Talking Complete Bollocks",
-   "page": "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593",
-   "age_h": 1.8,
-   "id": "n:gta-6-downgrade-conspirators-were-shockingly-talking-complet",
-   "sites": [
-    "Kotaku"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "New GTA VI Radio Discovery Could Hint At Christmas Content Coming",
-   "page": "https://rockstarintel.com/new-gta-vi-radio-discovery-could-hint-at-christmas-content-coming/",
-   "age_h": 2.7,
-   "id": "n:new-gta-vi-radio-discovery-could-hint-at-christmas-content-c",
-   "sites": [
-    "RockstarINTEL"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Satanic Ritual guide: Where to find the Capri pentagram and how to defeat the demon",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
-   "age_h": 2.8,
-   "id": "n:gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram",
-   "sites": [
-    "VGC"
+    "GameSpot"
    ],
    "new": true
   }
