@@ -1,15 +1,15 @@
-# Zahlen – Stand 01.12.2026 22:18 (Europe/Berlin)
+# Zahlen – Stand 02.12.2026 08:38 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik IRL
-Posts gezählt: 24 · Views gesamt: 6.927 · Zuwachs 24 h: 1
+Posts gezählt: 24 · Views gesamt: 6.936 · Zuwachs 24 h: 1
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
-| 2026-12-01 | tiktok | "Don't you hear my UK accent?!" 😭 Do you buy it? | 252 | – | – | 16 | Streamhouse LA |
-| 2026-12-01 | youtube | "Don't You Hear My UK Accent?" #shorts | 0 | – | – | 0 | Streamhouse LA |
-| 2026-12-01 | tiktok | She can't decide if she's catching feelings or g | 852 | – | – | 8 | Streamhouse LA |
+| 2026-12-01 | tiktok | "Don't you hear my UK accent?!" 😭 Do you buy it? | 258 | – | – | 17 | Streamhouse LA |
+| 2026-12-01 | youtube | "Don't You Hear My UK Accent?" #shorts | 2 | – | – | 0 | Streamhouse LA |
+| 2026-12-01 | tiktok | She can't decide if she's catching feelings or g | 853 | – | – | 8 | Streamhouse LA |
 | 2026-12-01 | youtube | JoJo's Pimp Skit Has Her Questioning Her CRUSH # | 0 | – | – | 0 | Streamhouse LA |
 | 2026-11-19 | youtube | TJR After 24 Hours Of Living Broke #shorts | 0 | 0 | 0 | 0 | TJR |
 | 2026-11-19 | tiktok | TJR's verdict after 24 hours of living broke: le | 693 | 1 | 692 | 9 | TJR |
@@ -33,23 +33,23 @@ Posts gezählt: 24 · Views gesamt: 6.927 · Zuwachs 24 h: 1
 | 2026-11-14 | tiktok | Lacy breaks his expensive watch on JasonTheWeen' | 849 | 0 | 849 | 5 | JasonTheWeen |
 
 ## Pusnik G
-Posts gezählt: 80 · Views gesamt: 37.001 · Zuwachs 24 h: 289
+Posts gezählt: 80 · Views gesamt: 37.120 · Zuwachs 24 h: 216
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
-| 2026-12-01 | tiktok | GTA 6's morality system is new, and Rockstar adm | 216 | – | – | 2 |  |
-| 2026-12-01 | youtube | GTA 6 Morality System: Rockstar Was Nervous #sho | 159 | – | – | 2 |  |
-| 2026-11-30 | tiktok | GTA 6 sales hit $3.79 billion on day one, almost | 307 | 34 | 307 | 5 |  |
-| 2026-11-30 | youtube | GTA 6 Sales vs GTA 5: Day One Compared #shorts | 175 | 86 | 172 | 2 |  |
+| 2026-12-01 | tiktok | GTA 6's morality system is new, and Rockstar adm | 220 | – | – | 2 |  |
+| 2026-12-01 | youtube | GTA 6 Morality System: Rockstar Was Nervous #sho | 194 | – | – | 2 |  |
+| 2026-11-30 | tiktok | GTA 6 sales hit $3.79 billion on day one, almost | 309 | 14 | 307 | 5 |  |
+| 2026-11-30 | youtube | GTA 6 Sales vs GTA 5: Day One Compared #shorts | 237 | 67 | 172 | 2 |  |
 | 2026-11-29 | tiktok | GTA 6 on PC isn't announced yet, and GTA 5 took  | 258 | 0 | 258 | 4 |  |
-| 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 362 | 141 | 221 | 3 |  |
-| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 241 | 7 | 228 | 4 |  |
+| 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 365 | 108 | 221 | 3 |  |
+| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 249 | 13 | 228 | 4 |  |
 | 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 268 | 0 | 265 | 0 |  |
-| 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 241 | 2 | 223 | 3 |  |
-| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.281 | 9 | 1.205 | 26 |  |
-| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 238 | 5 | 192 | 2 |  |
-| 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.003 | -1 | 865 | 9 |  |
-| 2026-11-25 | tiktok | GTA 6 radio debate: the radio is half of every G | 227 | 1 | 225 | 8 |  |
+| 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 242 | 1 | 223 | 3 |  |
+| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.281 | 3 | 1.205 | 26 |  |
+| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 238 | 2 | 192 | 2 |  |
+| 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.003 | 0 | 865 | 9 |  |
+| 2026-11-25 | tiktok | GTA 6 radio debate: the radio is half of every G | 227 | 0 | 225 | 8 |  |
 | 2026-11-25 | youtube | GTA 6 Radio: On or Off? #shorts | 131 | 0 | 93 | 2 |  |
 | 2026-11-24 | tiktok | GTA 6 tips nobody asked for: close the guides an | 266 | 0 | 265 | 6 |  |
 | 2026-11-24 | youtube | GTA 6 Tip: Stop Using Guides #shorts | 324 | 0 | 318 | 3 |  |
@@ -65,8 +65,8 @@ Posts gezählt: 80 · Views gesamt: 37.001 · Zuwachs 24 h: 289
 ## Kampagnen
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
-| Streamhouse LA | 4 | 1.104 | 852 | – |
-| Kai Cenat GTA 6 | 8 | 11.858 | 6.576 | – |
+| Streamhouse LA | 4 | 1.113 | 853 | – |
+| Kai Cenat GTA 6 | 8 | 11.862 | 6.576 | – |
 | TJR | 18 | 4.972 | 748 | 0 von 18 |
 | Warzone S1 | 6 | 1.480 | 252 | – |
 | MW4 DMZ | 3 | 779 | 277 | – |
