@@ -1,6 +1,6 @@
-# Alarme – Stand 01.12.2026 22:43 (Europe/Berlin)
+# Alarme – Stand 02.12.2026 08:38 (Europe/Berlin)
 
-stand_utc: 2026-12-01T21:43:10Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2026-12-02T07:38:25Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
@@ -8,13 +8,17 @@ Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene P
 - trends/latest.json: reddit r/LivestreamFail: HTTP 429; reddit r/GTA6: HTTP 404; reddit r/GTA: HTTP 404
 
 ## Repo wächst zu stark
-- Repo ist 6183 MB groß (Alarm ab 3500 MB; GitHub empfiehlt unter 5 GB). Livewatch-Rohdateien (clips/live-*/raw_*.mp4) wachsen mit.
+- Repo ist 6184 MB groß (Alarm ab 3500 MB; GitHub empfiehlt unter 5 GB). Livewatch-Rohdateien (clips/live-*/raw_*.mp4) wachsen mit.
 
 ## Post nach 19:30
 - Pusnik G youtube um 19.11. 23:17 Uhr: „Kai Cenat's GTA 6 car tracker snitches to the cops“ – https://www.youtube.com/shorts/H8lGLGHgJSY
 - Pusnik G tiktok um 19.11. 23:17 Uhr: „Kai Cenat finds out this GTA 6 car's tracker pings“ – https://www.tiktok.com/@pusnikg/video/7710010279068814625
 
 ## Kampagnen-Clip nicht bei Content Rewards eingereicht
+- Streamhouse LA (Pusnik IRL, tiktok, 01.12. 19:01): „"Don't you hear my UK accent?!" 😭 Do you buy “ – https://www.tiktok.com/@pusnikirl/video/7714397377439780129
+- Streamhouse LA (Pusnik IRL, youtube, 01.12. 19:00): „"Don't You Hear My UK Accent?" #shorts“ – https://www.youtube.com/shorts/FjHZS-AzoK8
+- Streamhouse LA (Pusnik IRL, tiktok, 01.12. 15:00): „She can't decide if she's catching feelings o“ – https://www.tiktok.com/@pusnikirl/video/7714335300977315111
+- Streamhouse LA (Pusnik IRL, youtube, 01.12. 15:00): „JoJo's Pimp Skit Has Her Questioning Her CRUS“ – https://www.youtube.com/shorts/fVhGjYQwIeY
 - Kai Cenat GTA 6 (Pusnik G, youtube, 19.11. 23:17): „Kai Cenat's GTA 6 car tracker snitches to the“ – https://www.youtube.com/shorts/H8lGLGHgJSY
 - Kai Cenat GTA 6 (Pusnik G, tiktok, 19.11. 23:17): „Kai Cenat finds out this GTA 6 car's tracker “ – https://www.tiktok.com/@pusnikg/video/7710010279068814625
 - Kai Cenat GTA 6 (Pusnik G, tiktok, 19.11. 19:01): „Kai Cenat keeps saying this is a whole new ga“ – https://www.tiktok.com/@pusnikg/video/7709944177982819617
