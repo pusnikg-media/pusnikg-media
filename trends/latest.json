@@ -1,9 +1,9 @@
 {
- "at": "2026-12-02T06:49:50+00:00",
+ "at": "2026-12-02T12:48:20+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 429",
+  "reddit r/LivestreamFail: HTTP 404",
   "reddit r/GTA6: HTTP 404",
-  "reddit r/GTA: HTTP 404"
+  "reddit r/GTA: HTTP 429"
  ],
  "items": [
   {
@@ -11,10 +11,10 @@
    "area": "irl",
    "channel": "butisito",
    "title": "fafsfasfasfafasfsasfs",
-   "views": 238207,
-   "per_h": 8600,
+   "views": 238305,
+   "per_h": 7071,
    "dur": 30,
-   "age_h": 27.7,
+   "age_h": 33.7,
    "category": "Just Chatting",
    "page": "https://kick.com/butisito/clips/clip_01M8QS05FFY0D37C1QGEEQP9S2",
    "video": "https://clips.kick.com/clips/37/clip_01M8QS05FFY0D37C1QGEEQP9S2/master.m3u8",
@@ -27,31 +27,15 @@
    "area": "irl",
    "channel": "oumb",
    "title": "Blade leg update",
-   "views": 70327,
-   "per_h": 7814,
+   "views": 93004,
+   "per_h": 6200,
    "dur": 48,
-   "age_h": 9.0,
+   "age_h": 15.0,
    "category": "Just Chatting",
    "page": "https://kick.com/oumb/clips/clip_01M8SSBADKEF6Z27TGJW7X7CKF",
    "video": "https://clips.kick.com/clips/12/clip_01M8SSBADKEF6Z27TGJW7X7CKF/master.m3u8",
    "mature": true,
    "id": "k:clip_01M8SSBADKEF6Z27TGJW7X7CKF",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "destiny",
-   "title": "fshbsfbsfb",
-   "views": 8290,
-   "per_h": 275,
-   "dur": 179,
-   "age_h": 30.2,
-   "category": "Minecraft",
-   "page": "https://kick.com/destiny/clips/clip_01M8QGP2264R83X1SXYWTYDZB1",
-   "video": "https://clips.kick.com/clips/c4/clip_01M8QGP2264R83X1SXYWTYDZB1/master.m3u8",
-   "mature": false,
-   "id": "k:clip_01M8QGP2264R83X1SXYWTYDZB1",
    "new": false
   },
   {
@@ -59,10 +43,10 @@
    "area": "irl",
    "channel": "nanez-zz",
    "title": "Forzando caída de la silla",
-   "views": 8242,
-   "per_h": 644,
+   "views": 8268,
+   "per_h": 440,
    "dur": 45,
-   "age_h": 12.8,
+   "age_h": 18.8,
    "category": "Rainbow Six Siege",
    "page": "https://kick.com/nanez-zz/clips/clip_01M8SC4C7S9F44DHM0AK2N5YCR",
    "video": "https://clips.kick.com/clips/e0/clip_01M8SC4C7S9F44DHM0AK2N5YCR/playlist.m3u8",
@@ -73,17 +57,33 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "xqc",
-   "title": "dgtnsfzbhfshb",
-   "views": 7668,
-   "per_h": 252,
-   "dur": 58,
-   "age_h": 30.4,
-   "category": "Factorio",
-   "page": "https://kick.com/xqc/clips/clip_01M8QFX408QCF3SDZVN5F97RYH",
-   "video": "https://clips.kick.com/clips/d8/clip_01M8QFX408QCF3SDZVN5F97RYH/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M8QFX408QCF3SDZVN5F97RYH",
+   "channel": "brunenger",
+   "title": "MATALEÓN...",
+   "views": 7841,
+   "per_h": 622,
+   "dur": 43,
+   "age_h": 12.6,
+   "category": "Just Chatting",
+   "page": "https://kick.com/brunenger/clips/clip_01M8T11XQ4KRCB93BQS29N3HPP",
+   "video": "https://clips.kick.com/clips/c1/clip_01M8T11XQ4KRCB93BQS29N3HPP/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M8T11XQ4KRCB93BQS29N3HPP",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "buddha",
+   "title": "The Last Brick Boy Standing",
+   "views": 6127,
+   "per_h": 196,
+   "dur": 52,
+   "age_h": 31.3,
+   "category": "Grand Theft Auto V (GTA)",
+   "page": "https://kick.com/buddha/clips/clip_01M8R17F75KW83F88TKT13GHR2",
+   "video": "https://clips.kick.com/clips/ae/clip_01M8R17F75KW83F88TKT13GHR2/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M8R17F75KW83F88TKT13GHR2",
    "new": false
   },
   {
@@ -91,10 +91,10 @@
    "area": "irl",
    "channel": "blueface",
    "title": "grown",
-   "views": 5542,
-   "per_h": 443,
+   "views": 5923,
+   "per_h": 322,
    "dur": 39,
-   "age_h": 12.5,
+   "age_h": 18.4,
    "category": "Just Chatting",
    "page": "https://kick.com/blueface/clips/clip_01M8SDD7CC64FY40CTK4Q68QYY",
    "video": "https://clips.kick.com/clips/a3/clip_01M8SDD7CC64FY40CTK4Q68QYY/master.m3u8",
@@ -105,46 +105,46 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "buddha",
-   "title": "The Last Brick Boy Standing",
-   "views": 4949,
-   "per_h": 196,
-   "dur": 52,
-   "age_h": 25.3,
-   "category": "Grand Theft Auto V (GTA)",
-   "page": "https://kick.com/buddha/clips/clip_01M8R17F75KW83F88TKT13GHR2",
-   "video": "https://clips.kick.com/clips/ae/clip_01M8R17F75KW83F88TKT13GHR2/master.m3u8",
-   "mature": false,
-   "id": "k:clip_01M8R17F75KW83F88TKT13GHR2",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
    "channel": "palakgamingyt",
    "title": "Hi",
-   "views": 3697,
-   "per_h": 230,
+   "views": 3748,
+   "per_h": 170,
    "dur": 180,
-   "age_h": 16.1,
+   "age_h": 22.1,
    "category": "Roblox",
    "page": "https://kick.com/palakgamingyt/clips/clip_01M8S102ATNBYG60JXZWAYTK4D",
    "video": "https://clips.kick.com/clips/a5/clip_01M8S102ATNBYG60JXZWAYTK4D/playlist.m3u8",
    "mature": false,
    "id": "k:clip_01M8S102ATNBYG60JXZWAYTK4D",
+   "new": false
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "rraenee",
+   "title": "McGregor sait",
+   "views": 2556,
+   "per_h": 154,
+   "dur": 21,
+   "age_h": 16.6,
+   "category": "Grand Theft Auto V (GTA)",
+   "page": "https://kick.com/rraenee/clips/clip_01M8SKN1MMSTE0ZSFFMEX4EE9E",
+   "video": "https://clips.kick.com/clips/95/clip_01M8SKN1MMSTE0ZSFFMEX4EE9E/playlist.m3u8",
+   "mature": false,
+   "id": "k:clip_01M8SKN1MMSTE0ZSFFMEX4EE9E",
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "GTA 6 Nonlethal Run Confirmed to Be Possible",
-   "page": "https://insider-gaming.com/gta-6-nonlethal-run-confirmed/",
-   "age_h": 8.6,
-   "id": "n:gta-6-nonlethal-run-confirmed-to-be-possible",
+   "site": "Eurogamer",
+   "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
+   "page": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+   "age_h": 2.3,
+   "id": "n:steam-has-just-recorded-its-first-ever-november-revenue-drop",
    "sites": [
-    "Insider Gaming",
-    "Polygon"
+    "Eurogamer",
+    "GameSpot"
    ],
    "new": true
   },
@@ -154,7 +154,7 @@
    "site": "GameSpot",
    "title": "GTA 6’s First-Person Glitch Has Returned, And It’s Easier To Activate",
    "page": "https://www.gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate/",
-   "age_h": 15.3,
+   "age_h": 21.3,
    "id": "n:gta-6-s-first-person-glitch-has-returned-and-it-s-easier-to-",
    "sites": [
     "GameSpot",
@@ -165,78 +165,52 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "What’s The ‘Secret’ GTA 6 Setting That Makes The Game Much Easier?",
-   "page": "https://insider-gaming.com/secret-gta-6-setting-make-game-much-easier/",
-   "age_h": 6.0,
-   "id": "n:what-s-the-secret-gta-6-setting-that-makes-the-game-much-eas",
+   "site": "VGC",
+   "title": "GTA 6 Party Hard mission walkthrough",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-party-hard-mission-walkthrough/",
+   "age_h": 0.5,
+   "id": "n:gta-6-party-hard-mission-walkthrough",
    "sites": [
-    "Insider Gaming"
+    "VGC"
    ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "PC Gamer",
-   "title": "GTA 6 Legendary Animals: How to find the unique buck",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
-   "age_h": 6.5,
-   "id": "n:gta-6-legendary-animals-how-to-find-the-unique-buck",
+   "site": "VGC",
+   "title": "GTA 6 Company Cars walkthrough: How to get free cars for Jason and Lucia",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/",
+   "age_h": 0.9,
+   "id": "n:gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jaso",
    "sites": [
-    "PC Gamer"
+    "VGC"
    ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "PC Gamer",
-   "title": "GTA 6 Legendary Animals: How to find the unique black bear",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
-   "age_h": 6.6,
-   "id": "n:gta-6-legendary-animals-how-to-find-the-unique-black-bear",
+   "site": "VGC",
+   "title": "GTA 6 Lawyer Up mission walkthrough",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-lawyer-up-mission-walkthrough/",
+   "age_h": 1.0,
+   "id": "n:gta-6-lawyer-up-mission-walkthrough",
    "sites": [
-    "PC Gamer"
+    "VGC"
    ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "How to Find the Christmas House in GTA 6",
-   "page": "https://insider-gaming.com/christmas-house-gta-6/",
-   "age_h": 7.0,
-   "id": "n:how-to-find-the-christmas-house-in-gta-6",
+   "site": "Eurogamer",
+   "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
+   "page": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
+   "age_h": 1.2,
+   "id": "n:gta-6-seems-to-be-hinting-at-holiday-themed-content-as-playe",
    "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Kotaku",
-   "title": "How To See GTA 6′s Hottest Sex Scenes",
-   "page": "https://kotaku.com/how-to-see-gta-6s-hottest-sex-scenes-2001002237",
-   "age_h": 7.6,
-   "id": "n:how-to-see-gta-6-s-hottest-sex-scenes",
-   "sites": [
-    "Kotaku"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "GTA 6 Radio Ads May Point To Timed In-Game Content",
-   "page": "https://insider-gaming.com/gta-6-radio-ads-timed-content/",
-   "age_h": 7.6,
-   "id": "n:gta-6-radio-ads-may-point-to-timed-in-game-content",
-   "sites": [
-    "Insider Gaming"
+    "Eurogamer"
    ],
    "new": true
   },
@@ -244,10 +218,10 @@
    "src": "news",
    "area": "gaming",
    "site": "RockstarINTEL",
-   "title": "GTA VI Brings Back a Classic GTA III Banshee Easter Egg",
-   "page": "https://rockstarintel.com/gta-vi-brings-back-a-classic-gta-iii-banshee-easter-egg/",
-   "age_h": 8.5,
-   "id": "n:gta-vi-brings-back-a-classic-gta-iii-banshee-easter-egg",
+   "title": "GTA VI Launch Was So Massive That Even PC Players Went Back To GTA V",
+   "page": "https://rockstarintel.com/gta-vi-launch-was-so-massive-that-even-pc-players-went-back-to-gta-v/",
+   "age_h": 1.8,
+   "id": "n:gta-vi-launch-was-so-massive-that-even-pc-players-went-back-",
    "sites": [
     "RockstarINTEL"
    ],
@@ -256,13 +230,39 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Should You Trust Halifax or Not in GTA 6?—Dubious Provenance Mission",
-   "page": "https://insider-gaming.com/should-you-trust-halifax-in-gta-6/",
-   "age_h": 8.5,
-   "id": "n:should-you-trust-halifax-or-not-in-gta-6-dubious-provenance-",
+   "site": "Kotaku",
+   "title": "GTA 6 Downgrade Conspirators Were, Shockingly, Talking Complete Bollocks",
+   "page": "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593",
+   "age_h": 1.8,
+   "id": "n:gta-6-downgrade-conspirators-were-shockingly-talking-complet",
    "sites": [
-    "Insider Gaming"
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "New GTA VI Radio Discovery Could Hint At Christmas Content Coming",
+   "page": "https://rockstarintel.com/new-gta-vi-radio-discovery-could-hint-at-christmas-content-coming/",
+   "age_h": 2.7,
+   "id": "n:new-gta-vi-radio-discovery-could-hint-at-christmas-content-c",
+   "sites": [
+    "RockstarINTEL"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "VGC",
+   "title": "GTA 6 Satanic Ritual guide: Where to find the Capri pentagram and how to defeat the demon",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
+   "age_h": 2.8,
+   "id": "n:gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram",
+   "sites": [
+    "VGC"
    ],
    "new": true
   }
