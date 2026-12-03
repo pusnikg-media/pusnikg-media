@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "log": [
+  "kˈɔːld ɪɾ ɐ mˈæsɪv pˈeɪn.\n3: 4.83s  maɪ tˈeɪk: diːtˈeɪlz lˈaɪk ðɪs ɑːɹ ɛɡzˈæktli wˌaɪ wiː wˈeɪɾᵻd θˈɜːtiːn jˈɪɹz.\n4: 2.27s  wʊd juː hæv wˈeɪɾᵻd lˈɔŋɡɚ fɔːɹ ðˈɪs?\n5: 2.38s  fˈɑːloʊ fɔːɹ mˈoːɹ dʒˌiːtˌiːˈeɪ sˈɪks.\nTTS_OK 6 lines 23.77s\n\u001b[0;93m2026-12-03 07:12:33.574616518 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m",
+  "rsions@0.86 of@1.21 every@1.58 item@1.82 interaction,@2.15 depending@3.04 on@3.23 your@3.53 hands.@3.65\nAnimation@0.23 director@0.65 Mike@1.08 Jones@1.46 called@1.82 it@2.28 a@2.48 massive@2.55 pain.@2.81\nMy@0.22 take:@0.53 details@1.05 like@1.30 this@1.62 are@1.82 exactly@2.07 why@2.37 we@2.84 waited@3.02 thirteen@3.33 years.@3.67\nWould@0.22 you@0.49 have@0.58 waited@0.70 longer@0.82 for@1.33 this?@1.58\nFollow@0.24 for@0.68 more@0.88 GTA@1.01 6.@1.21\nWORDS_OK 6 lines\n\nTOTAL 25.475 shots 18 captions 17\nRENDER_OK /home/runner/work_pusnikg-2026-12-03-anim-ai/pusnikg-2026-12-03-anim-ai.mp4 25.48s",
+  "QA_OK 25.48s -14.2 LUFS frames: /home/runner/work_pusnikg-2026-12-03-anim-ai/pusnikg-2026-12-03-anim-ai_qa_0.png /home/runner/work_pusnikg-2026-12-03-anim-ai/pusnikg-2026-12-03-anim-ai_qa_mid.png /home/runner/work_pusnikg-2026-12-03-anim-ai/pusnikg-2026-12-03-anim-ai_qa_end.png"
+ ],
+ "renderer": "v3 HyperFrames",
+ "seconds": 25.48,
+ "music": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus11.m4a",
+ "urls": {
+  "video": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/pusnikg-2026-12-03-anim-ai.mp4",
+  "pngs": [
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-03-anim-ai_qa_0.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-03-anim-ai_qa_mid.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-03-anim-ai_qa_end.png"
+  ]
+ },
+ "name": "pusnikg-2026-12-03-anim-ai",
+ "attempts": 1
+}
