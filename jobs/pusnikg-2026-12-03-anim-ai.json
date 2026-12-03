@@ -1,0 +1,104 @@
+{
+ "name": "pusnikg-2026-12-03-anim-ai",
+ "date": "2026-12-03",
+ "day": -14,
+ "script": [
+  "Every time you grab something in GTA 6, Rockstar animated it three times.",
+  "That's three versions of every item interaction, depending on your hands.",
+  "Animation director Mike Jones called it a massive pain.",
+  "My take: details like this are exactly why we waited thirteen years.",
+  "Would you have waited longer for this?",
+  "Follow for more GTA 6."
+ ],
+ "shots": [
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/s3d_tunnel_pink.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/89894.mp4",
+    "start": 6
+   }
+  ],
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/37585.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/city03a.mp4",
+    "start": 3
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/fx02a.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/s3d_city_night.mp4",
+    "start": 1
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/car02a.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/s3d_car_chase_pink.mp4",
+    "start": 1
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/city05a.mp4",
+    "start": 4
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/82515.mp4",
+    "start": 3
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/s3d_coast_sunset.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/car06a.mp4",
+    "start": 2
+   }
+  ]
+ ],
+ "music": {
+  "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus11.m4a",
+  "start": 2,
+  "db": -9,
+  "title": "Dark synth mus11 (eigene Bibliothek)"
+ },
+ "hook_big": "3X",
+ "hook_mid": "PER GRAB",
+ "hook_sub": "WHY GTA 6 TOOK SO LONG",
+ "badge": "GTA 6 • WEEK 3",
+ "card": {
+  "line": 1,
+  "word": "three",
+  "top": "EVERY ITEM",
+  "big": "3",
+  "bottom": "VERSIONS"
+ },
+ "punch": [
+  "three",
+  "Jones",
+  "pain",
+  "waited"
+ ],
+ "tiktok_lines": [
+  0,
+  1,
+  4,
+  5
+ ]
+}
