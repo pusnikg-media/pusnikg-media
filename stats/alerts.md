@@ -1,14 +1,20 @@
-# Alarme – Stand 02.12.2026 22:44 (Europe/Berlin)
+# Alarme – Stand 03.12.2026 08:54 (Europe/Berlin)
 
-stand_utc: 2026-12-02T21:44:19Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2026-12-03T07:54:04Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
 ## Daten veraltet oder nicht lesbar
+- stats/latest.json ist 18 h alt (erlaubt 16 h) – die Action liefert nichts Neues, auch wenn sie grün aussieht.
+- trends/latest.json ist 14 h alt (erlaubt 14 h) – die Action liefert nichts Neues, auch wenn sie grün aussieht.
 - trends/latest.json: reddit r/LivestreamFail: HTTP 429; reddit r/GTA6: HTTP 404; reddit r/GTA: HTTP 429
+- campaigns/latest.json ist 18 h alt (erlaubt 14 h) – die Action liefert nichts Neues, auch wenn sie grün aussieht.
 
 ## Action fehlgeschlagen oder lange nicht gelaufen
-- Action 'render': letzter erfolgreicher Lauf vor 6 h (erlaubt 3 h).
+- Action 'stats': letzter erfolgreicher Lauf vor 18 h (erlaubt 16 h).
+- Action 'trendscout': letzter erfolgreicher Lauf vor 14 h (erlaubt 12 h).
+- Action 'kampagnen': letzter erfolgreicher Lauf vor 18 h (erlaubt 15 h).
+- Action 'clipfabrik': letzter erfolgreicher Lauf vor 16 h (erlaubt 6 h).
 
 ## Repo wächst zu stark
 - Repo ist 6184 MB groß (Alarm ab 3500 MB; GitHub empfiehlt unter 5 GB). Livewatch-Rohdateien (clips/live-*/raw_*.mp4) wachsen mit.
@@ -51,3 +57,6 @@ Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene P
 - TJR (Pusnik IRL, youtube, 16.11. 15:00): „TJR Swaps His Life For A Broke Car #shorts“ – https://www.youtube.com/shorts/niVrd_6pjdQ
 - Warzone S1 (Pusnik G, tiktok, 16.11. 15:00): „Dropping into Hajin straight from the sky. Wh“ – https://www.tiktok.com/@pusnikg/video/7708768803391393056
 - TJR (Pusnik IRL, tiktok, 16.11. 15:00): „TJR swaps his life for a day and gets handed “ – https://www.tiktok.com/@pusnikirl/video/7708768804897066273
+
+## Nicht beurteilbar (Lauf unsicher – es können Probleme fehlen)
+- stats alt
