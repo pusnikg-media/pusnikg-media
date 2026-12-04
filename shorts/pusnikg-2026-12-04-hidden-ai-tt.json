@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "log": [
+  "0: 4.72s  dʒˌiːtˌiːˈeɪ sˈɪks hˈaɪdz ɐn ɐtʃˈiːvmənt ˈoʊnli vˈaɪs sˈɪɾi fˈænz wɪl ɡˈɛt.\n1: 5.60s  ɪts kˈɔːld ɪnðə bɪɡˈɪnɪŋ, ɐ sˈeɪv fˈaɪl nˈeɪm fɹʌmðɪ ɚɹˈɪdʒɪnəl tˈuː θˈaʊzənd tˈuː ɡˈeɪm.\n2: 1.90s  dˈɪd juː plˈeɪ ðɪ ɚɹˈɪdʒɪnəl?\n3: 2.38s  fˈɑːloʊ fɔːɹ mˈoːɹ dʒˌiːtˌiːˈeɪ sˈɪks.\nTTS_OK 4 lines 14.60s",
+  "PREFLIGHT_OK 4 lines, 12 shots, 15.86 s\nGTA@0.23 6@0.56 hides@1.22 an@1.45 achievement@1.64 only@1.95 Vice@2.55 City@2.80 fans@3.09 will@3.44 get.@3.67\nIt's@0.23 called@0.59 In@0.83 The@1.07 Beginning,@1.17 a@1.89 save@1.93 file@2.15 name@2.54 from@2.84 the@3.10 original@3.26 two@3.64 thousand@3.96 two@4.32 game.@4.60\nDid@0.22 you@0.53 play@0.65 the@0.84 original?@1.05\nFollow@0.24 for@0.68 more@0.88 GTA@1.04 6.@1.23\nWORDS_OK 4 lines\n\nTOTAL 15.86 shots 12 captions 10\nRENDER_OK /home/runner/work_pusnikg-2026-12-04-hidden-ai-tt/pusnikg-2026-12-04-hidden-ai-tt.mp4 15.86s",
+  "QA_OK 15.86s -14.2 LUFS frames: /home/runner/work_pusnikg-2026-12-04-hidden-ai-tt/pusnikg-2026-12-04-hidden-ai-tt_qa_0.png /home/runner/work_pusnikg-2026-12-04-hidden-ai-tt/pusnikg-2026-12-04-hidden-ai-tt_qa_mid.png /home/runner/work_pusnikg-2026-12-04-hidden-ai-tt/pusnikg-2026-12-04-hidden-ai-tt_qa_end.png"
+ ],
+ "renderer": "v3 HyperFrames",
+ "seconds": 15.86,
+ "music": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus13.m4a",
+ "urls": {
+  "video": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/pusnikg-2026-12-04-hidden-ai-tt.mp4",
+  "pngs": [
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-04-hidden-ai-tt_qa_0.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-04-hidden-ai-tt_qa_mid.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-04-hidden-ai-tt_qa_end.png"
+  ]
+ },
+ "name": "pusnikg-2026-12-04-hidden-ai-tt",
+ "attempts": 1
+}
