@@ -1,0 +1,21 @@
+{
+ "ok": true,
+ "log": [
+  "0: 4.72s  dʒˌiːtˌiːˈeɪ sˈɪks hˈaɪdz ɐn ɐtʃˈiːvmənt ˈoʊnli vˈaɪs sˈɪɾi fˈænz wɪl ɡˈɛt.\n1: 5.60s  ɪts kˈɔːld ɪnðə bɪɡˈɪnɪŋ, ɐ sˈeɪv fˈaɪl nˈeɪm fɹʌmðɪ ɚɹˈɪdʒɪnəl tˈuː θˈaʊzənd tˈuː ɡˈeɪm.\n2: 6.72s  ɹᵻpˈoːɹɾᵻdli, juː ʌnlˈɑːk ɪt wɪð ɐ kˈɑːkteɪl ɔnðɪ ˈoʊʃən vjˈuː hoʊtˈɛl ɹˈuːftɑːp, tˈɑːmiz fˈɜːst sˈeɪfhaʊs.\n3: 2.73s  maɪ tˈeɪk: bˈɛst ˈiːstɚɹ ˈɛɡ sˈoʊ fˌɑːɹ.\n4: 1.90s  dˈɪd juː plˈeɪ ðɪ ɚɹˈɪdʒɪnəl?\n5: 2.38s  fˈɑːloʊ fɔːɹ mˈoːɹ dʒˌiːtˌiːˈeɪ sˈɪks.\nTTS_OK 6 lines 24.05s",
+  "ave@1.93 file@2.15 name@2.54 from@2.84 the@3.10 original@3.26 two@3.64 thousand@3.96 two@4.32 game.@4.60\nReportedly,@0.23 you@1.13 unlock@1.17 it@1.49 with@1.79 a@1.91 cocktail@1.99 on@2.33 the@2.79 Ocean@2.92 View@3.15 Hotel@3.46 rooftop,@3.82 Tommy's@4.76 first@5.16 safehouse.@5.32\nMy@0.22 take:@0.52 best@0.74 easter@1.04 egg@1.41 so@1.57 far.@1.77\nDid@0.22 you@0.53 play@0.65 the@0.84 original?@1.05\nFollow@0.24 for@0.68 more@0.88 GTA@1.04 6.@1.23\nWORDS_OK 6 lines\n\nTOTAL 25.75 shots 18 captions 19\nRENDER_OK /home/runner/work_pusnikg-2026-12-04-hidden-ai/pusnikg-2026-12-04-hidden-ai.mp4 25.75s",
+  "QA_OK 25.75s -14.1 LUFS frames: /home/runner/work_pusnikg-2026-12-04-hidden-ai/pusnikg-2026-12-04-hidden-ai_qa_0.png /home/runner/work_pusnikg-2026-12-04-hidden-ai/pusnikg-2026-12-04-hidden-ai_qa_mid.png /home/runner/work_pusnikg-2026-12-04-hidden-ai/pusnikg-2026-12-04-hidden-ai_qa_end.png"
+ ],
+ "renderer": "v3 HyperFrames",
+ "seconds": 25.75,
+ "music": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus13.m4a",
+ "urls": {
+  "video": "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/pusnikg-2026-12-04-hidden-ai.mp4",
+  "pngs": [
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-04-hidden-ai_qa_0.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-04-hidden-ai_qa_mid.png",
+   "https://raw.githubusercontent.com/pusnikg-media/pusnikg-media/main/shorts/qa/pusnikg-2026-12-04-hidden-ai_qa_end.png"
+  ]
+ },
+ "name": "pusnikg-2026-12-04-hidden-ai",
+ "attempts": 1
+}
