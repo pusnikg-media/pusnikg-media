@@ -1,18 +1,14 @@
-# Alarme – Stand 03.12.2026 19:18 (Europe/Berlin)
+# Alarme – Stand 04.12.2026 08:23 (Europe/Berlin)
 
-stand_utc: 2026-12-03T18:18:20Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2026-12-04T07:23:07Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
 ## Daten veraltet oder nicht lesbar
-- trends/latest.json ist 25 h alt (erlaubt 14 h) – die Action liefert nichts Neues, auch wenn sie grün aussieht.
-- trends/latest.json: reddit r/LivestreamFail: HTTP 429; reddit r/GTA6: HTTP 404; reddit r/GTA: HTTP 429
-- campaigns/latest.json ist 29 h alt (erlaubt 14 h) – die Action liefert nichts Neues, auch wenn sie grün aussieht.
+- trends/latest.json: reddit r/LivestreamFail: HTTP 404; reddit r/GTA6: HTTP 404; reddit r/GTA: HTTP 429
 
 ## Action fehlgeschlagen oder lange nicht gelaufen
-- Action 'trendscout': letzter erfolgreicher Lauf vor 25 h (erlaubt 12 h).
-- Action 'kampagnen': letzter erfolgreicher Lauf vor 29 h (erlaubt 15 h).
-- Action 'einreichen': letzter erfolgreicher Lauf vor 21 h (erlaubt 14 h).
+- Action 'clipfabrik': letzter erfolgreicher Lauf vor 13 h (erlaubt 6 h).
 
 ## Repo wächst zu stark
 - Repo ist 6249 MB groß (Alarm ab 3500 MB; GitHub empfiehlt unter 5 GB). Livewatch-Rohdateien (clips/live-*/raw_*.mp4) wachsen mit.
@@ -26,6 +22,10 @@ Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene P
 - Pusnik G tiktok um 19.11. 23:17 Uhr: „Kai Cenat finds out this GTA 6 car's tracker pings“ – https://www.tiktok.com/@pusnikg/video/7710010279068814625
 
 ## Kampagnen-Clip nicht bei Content Rewards eingereicht
+- Streamhouse LA (Pusnik IRL, youtube, 03.12. 19:00): „Noel: 5 Minutes To Write A Verse And ChatGPT “ – https://www.youtube.com/shorts/v3qz_GvCB6g
+- Streamhouse LA (Pusnik IRL, tiktok, 03.12. 19:00): „Noel has five minutes to write a verse and Ch“ – https://www.tiktok.com/@pusnikirl/video/7715139146372631841
+- Streamhouse LA (Pusnik IRL, tiktok, 03.12. 15:00): „Noel spills what went down in the studio when“ – https://www.tiktok.com/@pusnikirl/video/7715077484391222567
+- Streamhouse LA (Pusnik IRL, youtube, 03.12. 15:00): „Noel Says DJ SkyHigh Baby Got PISSED Over One“ – https://www.youtube.com/shorts/mienJQtNosA
 - Streamhouse LA (Pusnik IRL, tiktok, 02.12. 19:01): „The best verse challenge had zero rules about“ – https://www.tiktok.com/@pusnikirl/video/7714768460512824615
 - Streamhouse LA (Pusnik IRL, youtube, 02.12. 19:00): „When Your "Best Verse" Is A List Of Underwear“ – https://www.youtube.com/shorts/pGz5EfKL9_0
 - Streamhouse LA (Pusnik IRL, tiktok, 02.12. 15:00): „"I'm not going to fight for a man, I'm going “ – https://www.tiktok.com/@pusnikirl/video/7714706181918330145
