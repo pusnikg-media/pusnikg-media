@@ -1,7 +1,7 @@
 {
- "at": "2026-12-04T14:00:53+00:00",
+ "at": "2026-12-04T22:46:01+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 429",
+  "reddit r/LivestreamFail: HTTP 404",
   "reddit r/GTA6: HTTP 404",
   "reddit r/GTA: HTTP 404"
  ],
@@ -11,31 +11,15 @@
    "area": "irl",
    "channel": "nallie",
    "title": "67",
-   "views": 22253,
-   "per_h": 1987,
+   "views": 22564,
+   "per_h": 1134,
    "dur": 180,
-   "age_h": 11.2,
+   "age_h": 19.9,
    "category": "Fortnite",
    "page": "https://kick.com/nallie/clips/clip_01M8ZFCZ0QFX02RHC1PFX9YW5N",
    "video": "https://clips.kick.com/clips/df/clip_01M8ZFCZ0QFX02RHC1PFX9YW5N/master.m3u8",
    "mature": true,
    "id": "k:clip_01M8ZFCZ0QFX02RHC1PFX9YW5N",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "paymoneywubby",
-   "title": "Ham Veto",
-   "views": 6061,
-   "per_h": 207,
-   "dur": 33,
-   "age_h": 29.3,
-   "category": "Just Chatting",
-   "page": "https://kick.com/paymoneywubby/clips/clip_01M8XGX7B5V6D58NACNH3AC58H",
-   "video": "https://clips.kick.com/clips/e6/clip_01M8XGX7B5V6D58NACNH3AC58H/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M8XGX7B5V6D58NACNH3AC58H",
    "new": false
   },
   {
@@ -43,31 +27,47 @@
    "area": "irl",
    "channel": "brunenger",
    "title": "eeee",
-   "views": 4889,
-   "per_h": 187,
+   "views": 5173,
+   "per_h": 148,
    "dur": 18,
-   "age_h": 26.2,
+   "age_h": 35.0,
    "category": "Just Chatting",
    "page": "https://kick.com/brunenger/clips/clip_01M8XVKQZND4EW0AAGFP1JJ0D2",
    "video": "https://clips.kick.com/clips/19/clip_01M8XVKQZND4EW0AAGFP1JJ0D2/master.m3u8",
    "mature": false,
    "id": "k:clip_01M8XVKQZND4EW0AAGFP1JJ0D2",
-   "new": true
+   "new": false
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "asmongold",
    "title": "dsjcnk",
-   "views": 3823,
-   "per_h": 341,
+   "views": 5014,
+   "per_h": 251,
    "dur": 142,
-   "age_h": 11.2,
+   "age_h": 20.0,
    "category": "Grand Theft Auto VI (GTA)",
    "page": "https://kick.com/asmongold/clips/clip_01M8ZF78K687M0Q4S60T449VPY",
    "video": "https://clips.kick.com/clips/b5/clip_01M8ZF78K687M0Q4S60T449VPY/master.m3u8",
    "mature": true,
    "id": "k:clip_01M8ZF78K687M0Q4S60T449VPY",
+   "new": false
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "businator_streams",
+   "title": "she's live",
+   "views": 4607,
+   "per_h": 401,
+   "dur": 180,
+   "age_h": 11.5,
+   "category": "Just Chatting",
+   "page": "https://kick.com/businator_streams/clips/clip_01M90C5QS64YNEGWQJGBBTP2A7",
+   "video": "https://clips.kick.com/clips/72/clip_01M90C5QS64YNEGWQJGBBTP2A7/playlist.m3u8",
+   "mature": false,
+   "id": "k:clip_01M90C5QS64YNEGWQJGBBTP2A7",
    "new": true
   },
   {
@@ -75,63 +75,91 @@
    "area": "irl",
    "channel": "ffsokol",
    "title": "2000$🎰",
-   "views": 2867,
-   "per_h": 144,
+   "views": 2892,
+   "per_h": 101,
    "dur": 108,
-   "age_h": 19.9,
+   "age_h": 28.6,
    "category": "Slots & Casino",
    "page": "https://kick.com/ffsokol/clips/clip_01M8YHB1X8WEF221CS607EP538",
    "video": "https://clips.kick.com/clips/da/clip_01M8YHB1X8WEF221CS607EP538/master.m3u8",
    "mature": true,
    "id": "k:clip_01M8YHB1X8WEF221CS607EP538",
-   "new": true
+   "new": false
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "gabepeixe",
    "title": "Zd",
-   "views": 2633,
-   "per_h": 227,
+   "views": 2796,
+   "per_h": 137,
    "dur": 178,
-   "age_h": 11.6,
+   "age_h": 20.4,
    "category": "IRL",
    "page": "https://kick.com/gabepeixe/clips/clip_01M8ZDSJCZW10VD9HF6BYYRZA5",
    "video": "https://clips.kick.com/clips/e9/clip_01M8ZDSJCZW10VD9HF6BYYRZA5/master.m3u8",
    "mature": false,
    "id": "k:clip_01M8ZDSJCZW10VD9HF6BYYRZA5",
-   "new": true
+   "new": false
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "raymondthoughtsandmind",
    "title": "Hh",
-   "views": 2559,
-   "per_h": 221,
+   "views": 2621,
+   "per_h": 129,
    "dur": 180,
-   "age_h": 11.6,
+   "age_h": 20.3,
    "category": "Just Chatting",
    "page": "https://kick.com/raymondthoughtsandmind/clips/clip_01M8ZDYC1Y8C97N0SJHB29MDPS",
    "video": "https://clips.kick.com/clips/26/clip_01M8ZDYC1Y8C97N0SJHB29MDPS/master.m3u8",
    "mature": false,
    "id": "k:clip_01M8ZDYC1Y8C97N0SJHB29MDPS",
-   "new": true
+   "new": false
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "capped",
    "title": "Classic DM driving",
-   "views": 1804,
-   "per_h": 126,
+   "views": 2247,
+   "per_h": 97,
    "dur": 30,
-   "age_h": 14.3,
+   "age_h": 23.1,
    "category": "Grand Theft Auto V (GTA)",
    "page": "https://kick.com/capped/clips/clip_01M8Z4G02ZZYT84W077K3MJ7YY",
    "video": "https://clips.kick.com/clips/0a/clip_01M8Z4G02ZZYT84W077K3MJ7YY/master.m3u8",
    "mature": true,
    "id": "k:clip_01M8Z4G02ZZYT84W077K3MJ7YY",
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "IGN",
+   "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
+   "page": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
+   "age_h": 1.5,
+   "id": "n:carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-t",
+   "sites": [
+    "IGN",
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "IGN",
+   "title": "GTA 6 PC Release Date: Everything We Know So Far",
+   "page": "https://www.ign.com/articles/gta-6-pc-release-date",
+   "age_h": 5.6,
+   "id": "n:gta-6-pc-release-date-everything-we-know-so-far",
+   "sites": [
+    "IGN",
+    "RockstarINTEL"
+   ],
    "new": true
   },
   {
@@ -140,11 +168,37 @@
    "site": "RockstarINTEL",
    "title": "GTA VI PC Port Mentioned by Take-Two In Legal Filing",
    "page": "https://rockstarintel.com/gta-vi-pc-port-mentioned-by-take-two-in-legal-filing/",
-   "age_h": 2.9,
+   "age_h": 11.7,
    "id": "n:gta-vi-pc-port-mentioned-by-take-two-in-legal-filing",
    "sites": [
     "RockstarINTEL",
     "PC Gamer"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "GameSpot",
+   "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
+   "page": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
+   "age_h": 1.6,
+   "id": "n:in-gta-6-the-most-dangerous-crime-is-texting-and-driving",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Polygon",
+   "title": "Audacity stock mission location and best time to sell in GTA 6",
+   "page": "https://www.polygon.com/gta-6-audacity-papa-stock-location-how-to-start/",
+   "age_h": 1.8,
+   "id": "n:audacity-stock-mission-location-and-best-time-to-sell-in-gta",
+   "sites": [
+    "Polygon"
    ],
    "new": true
   },
@@ -152,10 +206,10 @@
    "src": "news",
    "area": "gaming",
    "site": "Insider Gaming",
-   "title": "How to Find and Complete Chatfield Storage & Logistics Illegal Operation in GTA 6—All Key Valuables",
-   "page": "https://insider-gaming.com/gta-6-chatfield-storage-logistics-all-key-valuables/",
-   "age_h": 0.7,
-   "id": "n:how-to-find-and-complete-chatfield-storage-logistics-illegal",
+   "title": "Should You Kill or Spare Felipe in GTA 6? Bad Driver Side Mission, Explained",
+   "page": "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/",
+   "age_h": 3.3,
+   "id": "n:should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mis",
    "sites": [
     "Insider Gaming"
    ],
@@ -164,11 +218,37 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "Eurogamer",
+   "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+   "page": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+   "age_h": 3.6,
+   "id": "n:gta-6-players-manage-to-boundary-break-into-the-zombie-minig",
+   "sites": [
+    "Eurogamer"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "Fans Are Playing GTA 6 Like A Dress-Up Game Thanks To A New Website",
+   "page": "https://kotaku.com/fans-are-playing-gta-6-like-a-dress-up-game-thanks-to-a-new-website-2001002738",
+   "age_h": 4.8,
+   "id": "n:fans-are-playing-gta-6-like-a-dress-up-game-thanks-to-a-new-",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "VGC",
-   "title": "GTA 6: Full Giant Crab mission walkthrough, secret Unique Animal",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
-   "age_h": 1.1,
-   "id": "n:gta-6-full-giant-crab-mission-walkthrough-secret-unique-anim",
+   "title": "GTA 6 Full Sahara Driver secret mission walkthrough",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
+   "age_h": 5.3,
+   "id": "n:gta-6-full-sahara-driver-secret-mission-walkthrough",
    "sites": [
     "VGC"
    ],
@@ -177,93 +257,15 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Can You Get Jason’s Car Back in GTA 6? Hidden Garage Location, Explained",
-   "page": "https://insider-gaming.com/can-you-get-jasons-car-back-in-gta-6-hidden-garage-location-explained/",
-   "age_h": 1.1,
-   "id": "n:can-you-get-jason-s-car-back-in-gta-6-hidden-garage-location",
+   "site": "VGC",
+   "title": "Grand Theft Auto 6 complete walkthrough hub",
+   "page": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+   "age_h": 5.8,
+   "id": "n:grand-theft-auto-6-complete-walkthrough-hub",
    "sites": [
-    "Insider Gaming"
+    "VGC"
    ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "How to Find and Complete the Leonida Carrier Warehouse Illegal Operation in GTA 6—All Key Valuables",
-   "page": "https://insider-gaming.com/gta-6-leonida-carrier-warehouse-all-key-valuables/",
-   "age_h": 1.6,
-   "id": "n:how-to-find-and-complete-the-leonida-carrier-warehouse-illeg",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
-   "page": "https://www.ign.com/articles/some-gta-6-players-are-confused-about-how-to-get-the-various-chapter-3-final-mission-endings-heres-how-it-actually-works",
-   "age_h": 1.7,
-   "id": "n:some-gta-6-players-are-confused-about-how-to-get-the-various",
-   "sites": [
-    "IGN"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "GTA VI Panini Trading Cards Now Available to Pre-Order, Price & Release Date Revealed",
-   "page": "https://rockstarintel.com/gta-vi-panini-trading-cards-now-available-to-pre-order-price-release-date-revealed/",
-   "age_h": 2.5,
-   "id": "n:gta-vi-panini-trading-cards-now-available-to-pre-order-price",
-   "sites": [
-    "RockstarINTEL"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Where is the ‘Alien Building’ in GTA 6? Alien Bunker Code & Puzzle, Explained",
-   "page": "https://insider-gaming.com/where-is-the-alien-building-in-gta-6-alien-bunker-code-puzzle-explained/",
-   "age_h": 2.5,
-   "id": "n:where-is-the-alien-building-in-gta-6-alien-bunker-code-puzzl",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Where To Find Lucia’s Original ‘Leak’ Outfit in GTA 6",
-   "page": "https://insider-gaming.com/where-to-find-lucias-original-leak-outfit-in-gta-6/",
-   "age_h": 3.0,
-   "id": "n:where-to-find-lucia-s-original-leak-outfit-in-gta-6",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
-   "page": "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
-   "age_h": 4.9,
-   "id": "n:from-picking-up-lucia-to-becoming-irredeemable-here-are-all-",
-   "sites": [
-    "IGN"
-   ],
-   "new": true
+   "new": false
   }
  ]
 }
