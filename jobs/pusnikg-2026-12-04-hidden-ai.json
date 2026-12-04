@@ -1,0 +1,104 @@
+{
+ "name": "pusnikg-2026-12-04-hidden-ai",
+ "date": "2026-12-04",
+ "day": -15,
+ "script": [
+  "GTA 6 hides an achievement only Vice City fans will get.",
+  "It's called In The Beginning, a save file name from the original two thousand two game.",
+  "Reportedly, you unlock it with a cocktail on the Ocean View Hotel rooftop, Tommy's first safehouse.",
+  "My take: best easter egg so far.",
+  "Did you play the original?",
+  "Follow for more GTA 6."
+ ],
+ "shots": [
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/s3d_tunnel_teal.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/200259.mp4",
+    "start": 3
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/game05a.mp4",
+    "start": 3
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/game01a.mp4",
+    "start": 2
+   }
+  ],
+  [
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/151055.mp4",
+    "start": 2
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/122508.mp4",
+    "start": 4
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/s3d_city_sunset.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://storage.orshot.com/stock/pixabay/video/9473.mp4",
+    "start": 3
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/game02a.mp4",
+    "start": 3
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/city07a.mp4",
+    "start": 3
+   }
+  ],
+  [
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/s3d_car_coast_white.mp4",
+    "start": 1
+   },
+   {
+    "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/car01a.mp4",
+    "start": 1
+   }
+  ]
+ ],
+ "music": {
+  "url": "https://github.com/pusnikg-media/pusnikg-media/releases/download/ai-library/mus13.m4a",
+  "start": 2,
+  "db": -9,
+  "title": "Aggressive mus13 (eigene Bibliothek)"
+ },
+ "hook_big": "2002",
+ "hook_mid": "HIDDEN IN GTA 6",
+ "hook_sub": "ONLY OG FANS GET IT",
+ "badge": "GTA 6 \u2022 WEEK 3",
+ "card": {
+  "line": 2,
+  "word": "cocktail",
+  "top": "OCEAN VIEW",
+  "big": "2002",
+  "bottom": "TOMMY'S HOTEL"
+ },
+ "punch": [
+  "achievement",
+  "Beginning",
+  "cocktail",
+  "easter"
+ ],
+ "tiktok_lines": [
+  0,
+  1,
+  4,
+  5
+ ]
+}
