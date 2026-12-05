@@ -1,20 +1,21 @@
-# Zahlen – Stand 05.12.2026 15:29 (Europe/Berlin)
+# Zahlen – Stand 05.12.2026 23:43 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik IRL
-Posts gezählt: 36 · Views gesamt: 11.074 · Zuwachs 24 h: 11
+Posts gezählt: 37 · Views gesamt: 12.154 · Zuwachs 24 h: 372
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
-| 2026-12-05 | tiktok | K Shiday takes the Best Verse challenge 🏆 Did sh | 233 | – | – | 2 | Streamhouse LA |
-| 2026-12-04 | tiktok | Everyone in the house is convinced the $5K is th | 643 | – | – | 3 | Streamhouse LA |
-| 2026-12-04 | youtube | Who Followed Who FIRST On Instagram?! #shorts | 0 | – | 0 | 0 | Streamhouse LA |
-| 2026-12-04 | tiktok | Who followed who first?! The villa receipts just | 636 | – | 636 | 3 | Streamhouse LA |
-| 2026-12-03 | youtube | Noel: 5 Minutes To Write A Verse And ChatGPT Is  | 7 | 6 | 2 | 0 | Streamhouse LA |
-| 2026-12-03 | tiktok | Noel has five minutes to write a verse and ChatG | 696 | 2 | 696 | 7 | Streamhouse LA |
+| 2026-12-05 | tiktok | She is DONE with the studio rules 😤 Was she righ | 622 | – | – | 0 | Streamhouse LA |
+| 2026-12-05 | tiktok | K Shiday takes the Best Verse challenge 🏆 Did sh | 689 | – | – | 3 | Streamhouse LA |
+| 2026-12-04 | tiktok | Everyone in the house is convinced the $5K is th | 643 | 344 | 643 | 3 | Streamhouse LA |
+| 2026-12-04 | youtube | Who Followed Who FIRST On Instagram?! #shorts | 0 | 0 | 0 | 0 | Streamhouse LA |
+| 2026-12-04 | tiktok | Who followed who first?! The villa receipts just | 637 | 19 | 636 | 3 | Streamhouse LA |
+| 2026-12-03 | youtube | Noel: 5 Minutes To Write A Verse And ChatGPT Is  | 7 | 5 | 2 | 0 | Streamhouse LA |
+| 2026-12-03 | tiktok | Noel has five minutes to write a verse and ChatG | 696 | 0 | 696 | 7 | Streamhouse LA |
 | 2026-12-03 | tiktok | Noel spills what went down in the studio when DJ | 605 | 1 | 604 | 2 | Streamhouse LA |
-| 2026-12-03 | youtube | Noel Says DJ SkyHigh Baby Got PISSED Over One Ex | 1 | 1 | 0 | 0 | Streamhouse LA |
+| 2026-12-03 | youtube | Noel Says DJ SkyHigh Baby Got PISSED Over One Ex | 2 | 2 | 0 | 0 | Streamhouse LA |
 | 2026-12-02 | tiktok | The best verse challenge had zero rules about ta | 622 | 0 | 622 | 4 | Streamhouse LA |
 | 2026-12-02 | youtube | When Your "Best Verse" Is A List Of Underwear Ne | 0 | 0 | 0 | 0 | Streamhouse LA |
 | 2026-12-02 | tiktok | "I'm not going to fight for a man, I'm going to  | 684 | 0 | 684 | 29 | Streamhouse LA |
@@ -30,24 +31,23 @@ Posts gezählt: 36 · Views gesamt: 11.074 · Zuwachs 24 h: 11
 | 2026-11-18 | youtube | TJR: "Worst Day Of My Life" #shorts | 0 | 0 | 0 | 0 | TJR |
 | 2026-11-18 | tiktok | TJR after a few hours without his usual routine: | 748 | 0 | 748 | 4 | TJR |
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
-| 2026-11-18 | tiktok | TJR on growing up as the younger brother and who | 734 | 0 | 734 | 7 | TJR |
 
 ## Pusnik G
-Posts gezählt: 80 · Views gesamt: 37.410 · Zuwachs 24 h: 61
+Posts gezählt: 80 · Views gesamt: 37.420 · Zuwachs 24 h: 49
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
 | 2026-12-01 | tiktok | GTA 6's morality system is new, and Rockstar adm | 234 | 2 | – | 2 |  |
-| 2026-12-01 | youtube | GTA 6 Morality System: Rockstar Was Nervous #sho | 216 | -1 | – | 2 |  |
-| 2026-11-30 | tiktok | GTA 6 sales hit $3.79 billion on day one, almost | 318 | 1 | 307 | 6 |  |
+| 2026-12-01 | youtube | GTA 6 Morality System: Rockstar Was Nervous #sho | 216 | 0 | – | 2 |  |
+| 2026-11-30 | tiktok | GTA 6 sales hit $3.79 billion on day one, almost | 320 | 2 | 307 | 6 |  |
 | 2026-11-30 | youtube | GTA 6 Sales vs GTA 5: Day One Compared #shorts | 349 | 0 | 172 | 2 |  |
 | 2026-11-29 | tiktok | GTA 6 on PC isn't announced yet, and GTA 5 took  | 258 | 0 | 258 | 4 |  |
 | 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 365 | 0 | 221 | 3 |  |
-| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 329 | 45 | 228 | 6 |  |
+| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 330 | 28 | 228 | 7 |  |
 | 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 268 | 0 | 265 | 0 |  |
 | 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 242 | 0 | 223 | 3 |  |
-| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.282 | 1 | 1.205 | 25 |  |
-| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 254 | 2 | 192 | 2 |  |
+| 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.282 | 0 | 1.205 | 25 |  |
+| 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 254 | 1 | 192 | 2 |  |
 | 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.003 | 0 | 865 | 9 |  |
 | 2026-11-25 | tiktok | GTA 6 radio debate: the radio is half of every G | 227 | 0 | 225 | 8 |  |
 | 2026-11-25 | youtube | GTA 6 Radio: On or Off? #shorts | 131 | 0 | 93 | 2 |  |
@@ -65,11 +65,11 @@ Posts gezählt: 80 · Views gesamt: 37.410 · Zuwachs 24 h: 61
 ## Kampagnen
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
-| Streamhouse LA | 16 | 5.251 | 854 | – |
-| Kai Cenat GTA 6 | 8 | 11.883 | 6.576 | – |
+| Streamhouse LA | 17 | 6.331 | 854 | – |
+| Kai Cenat GTA 6 | 8 | 11.888 | 6.576 | – |
 | TJR | 18 | 4.972 | 748 | 0 von 18 |
 | Warzone S1 | 6 | 1.481 | 252 | – |
-| MW4 DMZ | 3 | 779 | 277 | – |
+| MW4 DMZ | 3 | 780 | 278 | – |
 | JasonTheWeen | 2 | 851 | 849 | – |
 | SEGA Virtua Fighter | 7 | 2.929 | 1.200 | – |
 
