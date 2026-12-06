@@ -1,11 +1,15 @@
-# Alarme – Stand 06.12.2026 02:17 (Europe/Berlin)
+# Alarme – Stand 06.12.2026 15:30 (Europe/Berlin)
 
-stand_utc: 2026-12-06T01:17:07Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2026-12-06T14:30:35Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
 ## Daten veraltet oder nicht lesbar
-- trends/latest.json: reddit r/LivestreamFail: HTTP 404; reddit r/GTA6: HTTP 404; reddit r/GTA: HTTP 404
+- trends/latest.json: reddit r/LivestreamFail: HTTP 429; reddit r/GTA6: HTTP 404; reddit r/GTA: HTTP 429
+- campaigns/latest.json ist 15 h alt (erlaubt 14 h) – die Action liefert nichts Neues, auch wenn sie grün aussieht.
+
+## Action fehlgeschlagen oder lange nicht gelaufen
+- Action 'kampagnen': letzter erfolgreicher Lauf vor 15 h (erlaubt 15 h).
 
 ## Repo wächst zu stark
 - Repo ist 6302 MB groß (Alarm ab 3500 MB; GitHub empfiehlt unter 5 GB). Livewatch-Rohdateien (clips/live-*/raw_*.mp4) wachsen mit.
@@ -25,6 +29,7 @@ Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene P
 - Pusnik G tiktok um 19.11. 23:17 Uhr: „Kai Cenat finds out this GTA 6 car's tracker pings“ – https://www.tiktok.com/@pusnikg/video/7710010279068814625
 
 ## Kampagnen-Clip nicht bei Content Rewards eingereicht
+- Streamhouse LA (Pusnik IRL, tiktok, 05.12. 19:00): „She is DONE with the studio rules 😤 Was she r“ – https://www.tiktok.com/@pusnikirl/video/7715881331330190625
 - Streamhouse LA (Pusnik IRL, tiktok, 05.12. 15:00): „K Shiday takes the Best Verse challenge 🏆 Did“ – https://www.tiktok.com/@pusnikirl/video/7715819447289777441
 - Streamhouse LA (Pusnik IRL, tiktok, 04.12. 19:01): „Everyone in the house is convinced the $5K is“ – https://www.tiktok.com/@pusnikirl/video/7715510483108810023
 - Streamhouse LA (Pusnik IRL, youtube, 04.12. 15:00): „Who Followed Who FIRST On Instagram?! #shorts“ – https://www.youtube.com/shorts/74Ki3eM3M_Y
