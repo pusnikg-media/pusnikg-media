@@ -1,9 +1,9 @@
 {
- "at": "2026-12-05T22:30:59+00:00",
+ "at": "2026-12-06T13:58:21+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
-  "reddit r/GTA: HTTP 404"
+  "reddit r/GTA: HTTP 429"
  ],
  "items": [
   {
@@ -11,63 +11,111 @@
    "area": "irl",
    "channel": "migr3n",
    "title": "desiro",
-   "views": 3083521,
-   "per_h": 434299,
+   "views": 3083904,
+   "per_h": 136456,
    "dur": 50,
-   "age_h": 7.1,
+   "age_h": 22.6,
    "category": "Rainbow Six Siege",
    "page": "https://kick.com/migr3n/clips/clip_01M93CRT20DY0GTK5TPAFTMC7W",
    "video": "https://clips.kick.com/clips/11/clip_01M93CRT20DY0GTK5TPAFTMC7W/playlist.m3u8",
    "mature": false,
    "id": "k:clip_01M93CRT20DY0GTK5TPAFTMC7W",
+   "new": false
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "odablock",
+   "title": "HC DIVORCE death",
+   "views": 19154,
+   "per_h": 1532,
+   "dur": 36,
+   "age_h": 12.5,
+   "category": "Old School RuneScape",
+   "page": "https://kick.com/odablock/clips/clip_01M94F9RZNMQQHERRW8H1JN2S8",
+   "video": "https://clips.kick.com/clips/a0/clip_01M94F9RZNMQQHERRW8H1JN2S8/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M94F9RZNMQQHERRW8H1JN2S8",
    "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "eli_unique",
-   "title": "first clip",
-   "views": 17908,
-   "per_h": 799,
-   "dur": 30,
-   "age_h": 22.4,
-   "category": "Just Chatting",
-   "page": "https://kick.com/eli_unique/clips/clip_01M91RHNK3J4VCEPD0PYD54AX8",
-   "video": "https://clips.kick.com/clips/d7/clip_01M91RHNK3J4VCEPD0PYD54AX8/master.m3u8",
-   "mature": false,
-   "id": "k:clip_01M91RHNK3J4VCEPD0PYD54AX8",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "cordiseps",
-   "title": "sully tezcanı eziyor",
-   "views": 7951,
-   "per_h": 355,
-   "dur": 10,
-   "age_h": 22.4,
-   "category": "Games + Demos",
-   "page": "https://kick.com/cordiseps/clips/clip_01M91RFKMXFV5HSYN9KTBTEDF1",
-   "video": "https://clips.kick.com/clips/73/clip_01M91RFKMXFV5HSYN9KTBTEDF1/playlist.m3u8",
-   "mature": false,
-   "id": "k:clip_01M91RFKMXFV5HSYN9KTBTEDF1",
-   "new": false
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "kaosstv",
    "title": "Toshi.bet + iii Buddy",
-   "views": 7675,
-   "per_h": 2952,
+   "views": 8135,
+   "per_h": 449,
    "dur": 30,
-   "age_h": 2.6,
+   "age_h": 18.1,
    "category": "Slots & Casino",
    "page": "https://kick.com/kaosstv/clips/clip_01M93W5KETXVTDG2JF53XX6V76",
    "video": "https://clips.kick.com/clips/7e/clip_01M93W5KETXVTDG2JF53XX6V76/playlist.m3u8",
    "mature": true,
    "id": "k:clip_01M93W5KETXVTDG2JF53XX6V76",
+   "new": false
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "misshenley",
+   "title": "Odin Daddy",
+   "views": 6956,
+   "per_h": 892,
+   "dur": 146,
+   "age_h": 7.8,
+   "category": "Slots & Casino",
+   "page": "https://kick.com/misshenley/clips/clip_01M94Z6YWPZRGMRYC00KZ8ZAH1",
+   "video": "https://clips.kick.com/clips/47/clip_01M94Z6YWPZRGMRYC00KZ8ZAH1/master.m3u8",
+   "mature": true,
+   "id": "k:clip_01M94Z6YWPZRGMRYC00KZ8ZAH1",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "odablock",
+   "title": "HCW DEATH",
+   "views": 5196,
+   "per_h": 409,
+   "dur": 19,
+   "age_h": 12.7,
+   "category": "Old School RuneScape",
+   "page": "https://kick.com/odablock/clips/clip_01M94EPK04AY5JS86EQAQ34S2Y",
+   "video": "https://clips.kick.com/clips/31/clip_01M94EPK04AY5JS86EQAQ34S2Y/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M94EPK04AY5JS86EQAQ34S2Y",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "odablock",
+   "title": "DEAD",
+   "views": 4993,
+   "per_h": 393,
+   "dur": 15,
+   "age_h": 12.7,
+   "category": "Old School RuneScape",
+   "page": "https://kick.com/odablock/clips/clip_01M94EQXVAYQ9Y927X4NMV3H2T",
+   "video": "https://clips.kick.com/clips/28/clip_01M94EQXVAYQ9Y927X4NMV3H2T/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M94EQXVAYQ9Y927X4NMV3H2T",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "oldschool8k",
+   "title": "Gaaaaaaaaal Chile Campeon de America",
+   "views": 4736,
+   "per_h": 398,
+   "dur": 30,
+   "age_h": 11.9,
+   "category": "Rocket League",
+   "page": "https://kick.com/oldschool8k/clips/clip_01M94HCSN34E59JESXASFJRWKX",
+   "video": "https://clips.kick.com/clips/46/clip_01M94HCSN34E59JESXASFJRWKX/playlist.m3u8",
+   "mature": false,
+   "id": "k:clip_01M94HCSN34E59JESXASFJRWKX",
    "new": true
   },
   {
@@ -75,102 +123,27 @@
    "area": "irl",
    "channel": "sornerking",
    "title": "la emoción de Sornerking al resuscribo ah su canal",
-   "views": 3228,
-   "per_h": 179,
+   "views": 3347,
+   "per_h": 100,
    "dur": 61,
-   "age_h": 18.0,
+   "age_h": 33.5,
    "category": "Just Chatting",
    "page": "https://kick.com/sornerking/clips/clip_01M926RGF9AH7XQK3C4T6SFDPB",
    "video": "https://clips.kick.com/clips/1b/clip_01M926RGF9AH7XQK3C4T6SFDPB/playlist.m3u8",
    "mature": true,
    "id": "k:clip_01M926RGF9AH7XQK3C4T6SFDPB",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "cenk",
-   "title": "4",
-   "views": 2920,
-   "per_h": 712,
-   "dur": 30,
-   "age_h": 4.1,
-   "category": "IRL",
-   "page": "https://kick.com/cenk/clips/clip_01M93QC2NJM8MW0G042JW12WA9",
-   "video": "https://clips.kick.com/clips/8e/clip_01M93QC2NJM8MW0G042JW12WA9/playlist.m3u8",
-   "mature": false,
-   "id": "k:clip_01M93QC2NJM8MW0G042JW12WA9",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "yung777mck",
-   "title": "2 подряд",
-   "views": 2433,
-   "per_h": 110,
-   "dur": 38,
-   "age_h": 22.1,
-   "category": "Slots & Casino",
-   "page": "https://kick.com/yung777mck/clips/clip_01M91SCBAPRJA2RDXWS7DPZ63R",
-   "video": "https://clips.kick.com/clips/1d/clip_01M91SCBAPRJA2RDXWS7DPZ63R/playlist.m3u8",
-   "mature": true,
-   "id": "k:clip_01M91SCBAPRJA2RDXWS7DPZ63R",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "paymoneywubby",
-   "title": "nailed the role",
-   "views": 2351,
-   "per_h": 104,
-   "dur": 74,
-   "age_h": 22.5,
-   "category": "Just Chatting",
-   "page": "https://kick.com/paymoneywubby/clips/clip_01M91QV6RA2CD18MF2310PHZNP",
-   "video": "https://clips.kick.com/clips/0b/clip_01M91QV6RA2CD18MF2310PHZNP/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M91QV6RA2CD18MF2310PHZNP",
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "GTA 6’s Brian Voice Actor Recorded 15,000 Lines of ADR",
-   "page": "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr/",
-   "age_h": 2.5,
-   "id": "n:gta-6-s-brian-voice-actor-recorded-15-000-lines-of-adr",
-   "sites": [
-    "Insider Gaming",
-    "IGN"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
-   "page": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
-   "age_h": 25.3,
-   "id": "n:carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-t",
-   "sites": [
-    "IGN",
-    "Kotaku"
-   ],
    "new": false
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "GTA 6 Developers: Quiet Missions Were Hardest to Make",
-   "page": "https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/",
-   "age_h": 0.2,
-   "id": "n:gta-6-developers-quiet-missions-were-hardest-to-make",
+   "site": "PC Gamer",
+   "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+   "age_h": 2.3,
+   "id": "n:widow-s-bay-actor-stephen-root-says-he-recorded-15-000-lines",
    "sites": [
+    "PC Gamer",
     "Insider Gaming"
    ],
    "new": true
@@ -179,10 +152,10 @@
    "src": "news",
    "area": "gaming",
    "site": "RockstarINTEL",
-   "title": "How to Create Iconic Scarface Outfits in GTA VI",
-   "page": "https://rockstarintel.com/how-to-create-iconic-scarface-outfits-in-gta-vi/",
-   "age_h": 2.2,
-   "id": "n:how-to-create-iconic-scarface-outfits-in-gta-vi",
+   "title": "First Potential GTA 7 Liberty City Hint Found In GTA VI",
+   "page": "https://rockstarintel.com/first-potential-gta-7-liberty-city-hint-found-in-gta-vi/",
+   "age_h": 0.4,
+   "id": "n:first-potential-gta-7-liberty-city-hint-found-in-gta-vi",
    "sites": [
     "RockstarINTEL"
    ],
@@ -191,26 +164,13 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "GameSpot",
-   "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
-   "page": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
-   "age_h": 3.5,
-   "id": "n:meet-leonida-man-the-worst-thing-to-happen-to-gta-6",
+   "site": "Eurogamer",
+   "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+   "page": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+   "age_h": 1.7,
+   "id": "n:rockstar-s-past-is-key-to-understanding-gta-6-s-present-its-",
    "sites": [
-    "GameSpot"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "PC Gamer",
-   "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
-   "age_h": 5.5,
-   "id": "n:how-would-dan-houser-have-tackled-gta-6-american-caper-offer",
-   "sites": [
-    "PC Gamer"
+    "Eurogamer"
    ],
    "new": true
   },
@@ -218,10 +178,23 @@
    "src": "news",
    "area": "gaming",
    "site": "Insider Gaming",
-   "title": "Where to Find All of Randy’s Wishlist Supercars in GTA 6—Car Locations & Tips",
-   "page": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/",
-   "age_h": 7.0,
-   "id": "n:where-to-find-all-of-randy-s-wishlist-supercars-in-gta-6-car",
+   "title": "GTA 6 Snow Weather Showcased in Clips Online",
+   "page": "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
+   "age_h": 13.5,
+   "id": "n:gta-6-snow-weather-showcased-in-clips-online",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "GTA 6 Developers: Quiet Missions Were Hardest to Make",
+   "page": "https://insider-gaming.com/gta-6-quiet-missions-hardest-to-make/",
+   "age_h": 15.6,
+   "id": "n:gta-6-developers-quiet-missions-were-hardest-to-make",
    "sites": [
     "Insider Gaming"
    ],
@@ -230,15 +203,41 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "The Walking Dead Star Reveals GTA 6 Role",
-   "page": "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal/",
-   "age_h": 7.2,
-   "id": "n:the-walking-dead-star-reveals-gta-6-role",
+   "site": "RockstarINTEL",
+   "title": "How to Create Iconic Scarface Outfits in GTA VI",
+   "page": "https://rockstarintel.com/how-to-create-iconic-scarface-outfits-in-gta-vi/",
+   "age_h": 17.6,
+   "id": "n:how-to-create-iconic-scarface-outfits-in-gta-vi",
    "sites": [
-    "Insider Gaming"
+    "RockstarINTEL"
    ],
-   "new": true
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "GameSpot",
+   "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+   "page": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
+   "age_h": 19.0,
+   "id": "n:meet-leonida-man-the-worst-thing-to-happen-to-gta-6",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "PC Gamer",
+   "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
+   "age_h": 21.0,
+   "id": "n:how-would-dan-houser-have-tackled-gta-6-american-caper-offer",
+   "sites": [
+    "PC Gamer"
+   ],
+   "new": false
   },
   {
    "src": "news",
@@ -246,23 +245,10 @@
    "site": "IGN",
    "title": "Another 99 Incredible Details in GTA 6",
    "page": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
-   "age_h": 7.5,
+   "age_h": 23.0,
    "id": "n:another-99-incredible-details-in-gta-6",
    "sites": [
     "IGN"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "GameSpot",
-   "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
-   "page": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
-   "age_h": 25.4,
-   "id": "n:in-gta-6-the-most-dangerous-crime-is-texting-and-driving",
-   "sites": [
-    "GameSpot"
    ],
    "new": false
   }
