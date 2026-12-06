@@ -1,14 +1,11 @@
-# Alarme – Stand 05.12.2026 23:44 (Europe/Berlin)
+# Alarme – Stand 06.12.2026 02:17 (Europe/Berlin)
 
-stand_utc: 2026-12-05T22:44:13Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2026-12-06T01:17:07Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
 ## Daten veraltet oder nicht lesbar
 - trends/latest.json: reddit r/LivestreamFail: HTTP 404; reddit r/GTA6: HTTP 404; reddit r/GTA: HTTP 404
-
-## Action fehlgeschlagen oder lange nicht gelaufen
-- Action 'render': letzter erfolgreicher Lauf vor 5 h (erlaubt 3 h).
 
 ## Repo wächst zu stark
 - Repo ist 6302 MB groß (Alarm ab 3500 MB; GitHub empfiehlt unter 5 GB). Livewatch-Rohdateien (clips/live-*/raw_*.mp4) wachsen mit.
@@ -28,6 +25,7 @@ Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene P
 - Pusnik G tiktok um 19.11. 23:17 Uhr: „Kai Cenat finds out this GTA 6 car's tracker pings“ – https://www.tiktok.com/@pusnikg/video/7710010279068814625
 
 ## Kampagnen-Clip nicht bei Content Rewards eingereicht
+- Streamhouse LA (Pusnik IRL, tiktok, 05.12. 15:00): „K Shiday takes the Best Verse challenge 🏆 Did“ – https://www.tiktok.com/@pusnikirl/video/7715819447289777441
 - Streamhouse LA (Pusnik IRL, tiktok, 04.12. 19:01): „Everyone in the house is convinced the $5K is“ – https://www.tiktok.com/@pusnikirl/video/7715510483108810023
 - Streamhouse LA (Pusnik IRL, youtube, 04.12. 15:00): „Who Followed Who FIRST On Instagram?! #shorts“ – https://www.youtube.com/shorts/74Ki3eM3M_Y
 - Streamhouse LA (Pusnik IRL, tiktok, 04.12. 15:00): „Who followed who first?! The villa receipts j“ – https://www.tiktok.com/@pusnikirl/video/7715448357547674913
