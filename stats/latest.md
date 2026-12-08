@@ -1,14 +1,14 @@
-# Zahlen – Stand 07.12.2026 18:12 (Europe/Berlin)
+# Zahlen – Stand 08.12.2026 07:29 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik IRL
-Posts gezählt: 37 · Views gesamt: 12.258 · Zuwachs 24 h: 5
+Posts gezählt: 37 · Views gesamt: 12.259 · Zuwachs 24 h: 5
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
 | 2026-12-05 | tiktok | She is DONE with the studio rules 😤 Was she righ | 717 | 0 | 717 | 1 | Streamhouse LA |
-| 2026-12-05 | tiktok | K Shiday takes the Best Verse challenge 🏆 Did sh | 689 | 0 | 689 | 3 | Streamhouse LA |
+| 2026-12-05 | tiktok | K Shiday takes the Best Verse challenge 🏆 Did sh | 690 | 1 | 689 | 3 | Streamhouse LA |
 | 2026-12-04 | tiktok | Everyone in the house is convinced the $5K is th | 643 | 0 | 643 | 3 | Streamhouse LA |
 | 2026-12-04 | youtube | Who Followed Who FIRST On Instagram?! #shorts | 0 | 0 | 0 | 0 | Streamhouse LA |
 | 2026-12-04 | tiktok | Who followed who first?! The villa receipts just | 638 | 1 | 636 | 3 | Streamhouse LA |
@@ -20,7 +20,7 @@ Posts gezählt: 37 · Views gesamt: 12.258 · Zuwachs 24 h: 5
 | 2026-12-02 | youtube | When Your "Best Verse" Is A List Of Underwear Ne | 0 | 0 | 0 | 0 | Streamhouse LA |
 | 2026-12-02 | tiktok | "I'm not going to fight for a man, I'm going to  | 684 | 0 | 684 | 29 | Streamhouse LA |
 | 2026-12-02 | youtube | She'd Rather Fight For RESPECT Than Over A Man # | 0 | 0 | 0 | 0 | Streamhouse LA |
-| 2026-12-01 | tiktok | "Don't you hear my UK accent?!" 😭 Do you buy it? | 269 | 1 | – | 18 | Streamhouse LA |
+| 2026-12-01 | tiktok | "Don't you hear my UK accent?!" 😭 Do you buy it? | 269 | 0 | – | 18 | Streamhouse LA |
 | 2026-12-01 | youtube | "Don't You Hear My UK Accent?" #shorts | 2 | 0 | – | 0 | Streamhouse LA |
 | 2026-12-01 | tiktok | She can't decide if she's catching feelings or g | 855 | 1 | – | 8 | Streamhouse LA |
 | 2026-12-01 | youtube | JoJo's Pimp Skit Has Her Questioning Her CRUSH # | 0 | 0 | – | 0 | Streamhouse LA |
@@ -33,17 +33,17 @@ Posts gezählt: 37 · Views gesamt: 12.258 · Zuwachs 24 h: 5
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 
 ## Pusnik G
-Posts gezählt: 80 · Views gesamt: 37.526 · Zuwachs 24 h: 81
+Posts gezählt: 55 · Views gesamt: 26.135 · Zuwachs 24 h: 87
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
-| 2026-12-01 | tiktok | GTA 6's morality system is new, and Rockstar adm | 237 | 3 | – | 2 |  |
+| 2026-12-01 | tiktok | GTA 6's morality system is new, and Rockstar adm | 237 | 2 | – | 2 |  |
 | 2026-12-01 | youtube | GTA 6 Morality System: Rockstar Was Nervous #sho | 216 | 0 | – | 2 |  |
-| 2026-11-30 | tiktok | GTA 6 sales hit $3.79 billion on day one, almost | 321 | 0 | 307 | 6 |  |
+| 2026-11-30 | tiktok | GTA 6 sales hit $3.79 billion on day one, almost | 322 | 1 | 307 | 6 |  |
 | 2026-11-30 | youtube | GTA 6 Sales vs GTA 5: Day One Compared #shorts | 349 | 0 | 172 | 2 |  |
 | 2026-11-29 | tiktok | GTA 6 on PC isn't announced yet, and GTA 5 took  | 258 | 0 | 258 | 4 |  |
 | 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 365 | 0 | 221 | 3 |  |
-| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 418 | 70 | 228 | 11 |  |
+| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 435 | 73 | 228 | 12 |  |
 | 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 268 | 0 | 265 | 0 |  |
 | 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 242 | 0 | 223 | 3 |  |
 | 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.282 | 0 | 1.205 | 25 |  |
@@ -65,13 +65,13 @@ Posts gezählt: 80 · Views gesamt: 37.526 · Zuwachs 24 h: 81
 ## Kampagnen
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
-| Streamhouse LA | 17 | 6.435 | 855 | – |
-| Kai Cenat GTA 6 | 8 | 11.900 | 6.576 | – |
+| Streamhouse LA | 17 | 6.436 | 855 | – |
+| Kai Cenat GTA 6 | 8 | 11.905 | 6.576 | – |
 | TJR | 18 | 4.972 | 748 | 0 von 18 |
 | Warzone S1 | 6 | 1.483 | 253 | – |
 | MW4 DMZ | 3 | 780 | 278 | – |
 | JasonTheWeen | 2 | 851 | 849 | – |
-| SEGA Virtua Fighter | 7 | 2.929 | 1.200 | – |
+| SEGA Virtua Fighter | 3 | 757 | 257 | – |
 
 ## Nicht lesbar
 - Instagram: not collected (no public numbers without a login)
