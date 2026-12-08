@@ -1,9 +1,9 @@
 {
- "at": "2026-12-07T16:14:20+00:00",
+ "at": "2026-12-08T06:36:47+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
-  "reddit r/GTA: HTTP 429"
+  "reddit r/GTA: HTTP 404"
  ],
  "items": [
   {
@@ -11,31 +11,15 @@
    "area": "irl",
    "channel": "mosab7x",
    "title": "NIGHT CORE ON THE TOP!",
-   "views": 300726,
-   "per_h": 97008,
+   "views": 509153,
+   "per_h": 29094,
    "dur": 10,
-   "age_h": 3.1,
+   "age_h": 17.5,
    "category": "Just Chatting",
    "page": "https://kick.com/mosab7x/clips/clip_01M989VCP63A4TF6K2EB8JYP76",
    "video": "https://clips.kick.com/clips/a8/clip_01M989VCP63A4TF6K2EB8JYP76/playlist.m3u8",
    "mature": false,
    "id": "k:clip_01M989VCP63A4TF6K2EB8JYP76",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "misshenley",
-   "title": "Odin Daddy",
-   "views": 19878,
-   "per_h": 583,
-   "dur": 146,
-   "age_h": 34.1,
-   "category": "Slots & Casino",
-   "page": "https://kick.com/misshenley/clips/clip_01M94Z6YWPZRGMRYC00KZ8ZAH1",
-   "video": "https://clips.kick.com/clips/47/clip_01M94Z6YWPZRGMRYC00KZ8ZAH1/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M94Z6YWPZRGMRYC00KZ8ZAH1",
    "new": false
   },
   {
@@ -43,131 +27,121 @@
    "area": "irl",
    "channel": "dona",
    "title": "vulto",
-   "views": 6329,
-   "per_h": 581,
+   "views": 6883,
+   "per_h": 273,
    "dur": 34,
-   "age_h": 10.9,
+   "age_h": 25.2,
    "category": "IRL",
    "page": "https://kick.com/dona/clips/clip_01M97F86X9DNWFBDHWGYS3C2ZZ",
    "video": "https://clips.kick.com/clips/92/clip_01M97F86X9DNWFBDHWGYS3C2ZZ/master.m3u8",
    "mature": false,
    "id": "k:clip_01M97F86X9DNWFBDHWGYS3C2ZZ",
+   "new": false
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "cirilotv",
+   "title": "GORDO NO CREO QUE LLAMES A ESTE SUJETO NO?",
+   "views": 3232,
+   "per_h": 874,
+   "dur": 13,
+   "age_h": 3.7,
+   "category": "Dota 2",
+   "page": "https://kick.com/cirilotv/clips/clip_01M99S3AG9BCPFRYERKEGBYHYG",
+   "video": "https://clips.kick.com/clips/a5/clip_01M99S3AG9BCPFRYERKEGBYHYG/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M99S3AG9BCPFRYERKEGBYHYG",
    "new": true
   },
   {
    "src": "kick",
    "area": "irl",
-   "channel": "skyrairl",
-   "title": "Depresyon IRL 😂​",
-   "views": 5541,
-   "per_h": 251,
-   "dur": 30,
-   "age_h": 22.1,
+   "channel": "nopas2002",
+   "title": "co bedzie dla najlepszego shotera 🤤",
+   "views": 3125,
+   "per_h": 386,
+   "dur": 10,
+   "age_h": 8.1,
+   "category": "Chat Roulette",
+   "page": "https://kick.com/nopas2002/clips/clip_01M999SBZKYYC2B6Q6FA8J4513",
+   "video": "https://clips.kick.com/clips/fb/clip_01M999SBZKYYC2B6Q6FA8J4513/playlist.m3u8",
+   "mature": true,
+   "id": "k:clip_01M999SBZKYYC2B6Q6FA8J4513",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "dona",
+   "title": "to vendo coisa já kkkkkk (passou oq ali??)",
+   "views": 3100,
+   "per_h": 123,
+   "dur": 24,
+   "age_h": 25.2,
    "category": "IRL",
-   "page": "https://kick.com/skyrairl/clips/clip_01M968B2RMCXGRPA417VDGSAAJ",
-   "video": "https://clips.kick.com/clips/a8/clip_01M968B2RMCXGRPA417VDGSAAJ/playlist.m3u8",
+   "page": "https://kick.com/dona/clips/clip_01M97F7WP9YWB5MMH30MQNW2K2",
+   "video": "https://clips.kick.com/clips/31/clip_01M97F7WP9YWB5MMH30MQNW2K2/master.m3u8",
    "mature": false,
-   "id": "k:clip_01M968B2RMCXGRPA417VDGSAAJ",
+   "id": "k:clip_01M97F7WP9YWB5MMH30MQNW2K2",
    "new": true
   },
   {
    "src": "kick",
    "area": "irl",
-   "channel": "kaosstv",
-   "title": "Toshi.bet  / BlackJack Big wins",
-   "views": 4644,
-   "per_h": 262,
-   "dur": 27,
-   "age_h": 17.7,
-   "category": "Slots & Casino",
-   "page": "https://kick.com/kaosstv/clips/clip_01M96QR4833VCKQNCHVS8FM2MK",
-   "video": "https://clips.kick.com/clips/23/clip_01M96QR4833VCKQNCHVS8FM2MK/playlist.m3u8",
-   "mature": true,
-   "id": "k:clip_01M96QR4833VCKQNCHVS8FM2MK",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "studytwt",
-   "title": "we",
-   "views": 3318,
-   "per_h": 116,
-   "dur": 36,
-   "age_h": 28.7,
-   "category": "Just Chatting",
-   "page": "https://kick.com/studytwt/clips/clip_01M95J4BXE3CP1K3Q55EVPEG2G",
-   "video": "https://clips.kick.com/clips/22/clip_01M95J4BXE3CP1K3Q55EVPEG2G/playlist.m3u8",
-   "mature": false,
-   "id": "k:clip_01M95J4BXE3CP1K3Q55EVPEG2G",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "roshtein",
-   "title": "HOT TUB KUCK 32723X",
-   "views": 3104,
-   "per_h": 150,
-   "dur": 180,
-   "age_h": 20.7,
-   "category": "Slots & Casino",
-   "page": "https://kick.com/roshtein/clips/clip_01M96DKWPJHVY4GBVEYS3B478Z",
-   "video": "https://clips.kick.com/clips/f9/clip_01M96DKWPJHVY4GBVEYS3B478Z/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M96DKWPJHVY4GBVEYS3B478Z",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "elmiillor",
-   "title": "EQUIPO LEGAL",
-   "views": 3051,
+   "channel": "nateruu",
+   "title": "LA SONRISA CUANDO APARECE RYM",
+   "views": 1468,
    "per_h": 169,
-   "dur": 23,
-   "age_h": 18.1,
-   "category": "Slots & Casino",
-   "page": "https://kick.com/elmiillor/clips/clip_01M96PFVGDC65SYF8QZKKTQ2FX",
-   "video": "https://clips.kick.com/clips/b5/clip_01M96PFVGDC65SYF8QZKKTQ2FX/master.m3u8",
+   "dur": 19,
+   "age_h": 8.7,
+   "category": "League of Legends",
+   "page": "https://kick.com/nateruu/clips/clip_01M997WY8VRD976F2CYEG2JW7G",
+   "video": "https://clips.kick.com/clips/70/clip_01M997WY8VRD976F2CYEG2JW7G/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M997WY8VRD976F2CYEG2JW7G",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "core_playz",
+   "title": "badmashi",
+   "views": 1416,
+   "per_h": 81,
+   "dur": 40,
+   "age_h": 17.5,
+   "category": "Grand Theft Auto V (GTA)",
+   "page": "https://kick.com/core_playz/clips/clip_01M989TAYHB2S0RCDEM59HAKST",
+   "video": "https://clips.kick.com/clips/13/clip_01M989TAYHB2S0RCDEM59HAKST/playlist.m3u8",
+   "mature": false,
+   "id": "k:clip_01M989TAYHB2S0RCDEM59HAKST",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "xqc",
+   "title": "buddha",
+   "views": 1413,
+   "per_h": 121,
+   "dur": 30,
+   "age_h": 11.7,
+   "category": "Just Chatting",
+   "page": "https://kick.com/xqc/clips/clip_01M98XWCWZC3VNAC9RJ3M5SA0B",
+   "video": "https://clips.kick.com/clips/c2/clip_01M98XWCWZC3VNAC9RJ3M5SA0B/master.m3u8",
    "mature": true,
-   "id": "k:clip_01M96PFVGDC65SYF8QZKKTQ2FX",
+   "id": "k:clip_01M98XWCWZC3VNAC9RJ3M5SA0B",
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
    "site": "VGC",
-   "title": "GTA 6 VCIA Takedown walkthrough: All rewards and missable weapons",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-vcia-takedown-walkthrough-all-rewards-and-missable-weapons/",
-   "age_h": 0.1,
-   "id": "n:gta-6-vcia-takedown-walkthrough-all-rewards-and-missable-wea",
-   "sites": [
-    "VGC"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Eurogamer",
-   "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
-   "page": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
-   "age_h": 6.9,
-   "id": "n:gta-6-already-has-snow-modders-discover-sparking-even-more-s",
-   "sites": [
-    "Eurogamer"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Team Building walkthrough: How to beat the cage fight",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-team-building-walkthrough-how-to-beat-the-cage-fight/",
-   "age_h": 12.8,
-   "id": "n:gta-6-team-building-walkthrough-how-to-beat-the-cage-fight",
+   "title": "GTA 6 Operation Savage Glory walkthrough",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-operation-savage-glory-walkthrough/",
+   "age_h": 5.8,
+   "id": "n:gta-6-operation-savage-glory-walkthrough",
    "sites": [
     "VGC"
    ],
@@ -177,10 +151,10 @@
    "src": "news",
    "area": "gaming",
    "site": "VGC",
-   "title": "GTA 6 Delivery Method walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-delivery-method-walkthrough/",
-   "age_h": 12.8,
-   "id": "n:gta-6-delivery-method-walkthrough",
+   "title": "GTA 6 Doggie Bag walkthrough",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-doggie-bag-walkthrough/",
+   "age_h": 5.9,
+   "id": "n:gta-6-doggie-bag-walkthrough",
    "sites": [
     "VGC"
    ],
@@ -189,78 +163,104 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Fully Catered walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-fully-catered-walkthrough/",
-   "age_h": 12.8,
-   "id": "n:gta-6-fully-catered-walkthrough",
+   "site": "Polygon",
+   "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
+   "page": "https://www.polygon.com/gta-6-capri-rich-boomers/",
+   "age_h": 6.1,
+   "id": "n:gta-6-s-capri-is-a-perfect-parody-of-snooty-boomer-enclaves",
    "sites": [
-    "VGC"
+    "Polygon"
    ],
    "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Close Surveillance walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-close-surveillance-walkthrough/",
-   "age_h": 14.8,
-   "id": "n:gta-6-close-surveillance-walkthrough",
-   "sites": [
-    "VGC"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Dirty Work walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-dirty-work-walkthrough/",
-   "age_h": 16.0,
-   "id": "n:gta-6-dirty-work-walkthrough",
-   "sites": [
-    "VGC"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "PC Gamer",
-   "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
-   "age_h": 20.6,
-   "id": "n:gta-6-gave-steam-a-weaker-november-than-the-previous-year-fo",
-   "sites": [
-    "PC Gamer"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "PC Gamer",
-   "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
-   "age_h": 21.8,
-   "id": "n:modder-breaks-into-gta-6-s-zombie-minigame-as-jason-lucia-to",
-   "sites": [
-    "PC Gamer"
-   ],
-   "new": false
   },
   {
    "src": "news",
    "area": "gaming",
    "site": "Kotaku",
-   "title": "Branding Podcasters Can’t Believe GTA 6 Doesn’t Have More Ads: ‘They’re Not Following Fortnite’",
-   "page": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
-   "age_h": 23.7,
-   "id": "n:branding-podcasters-can-t-believe-gta-6-doesn-t-have-more-ad",
+   "title": "You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs",
+   "page": "https://kotaku.com/youre-losing-money-in-gta-6-if-you-dont-do-yasmani-and-tyrones-jobs-2001005637",
+   "age_h": 6.6,
+   "id": "n:you-re-losing-money-in-gta-6-if-you-don-t-do-yasmani-and-tyr",
    "sites": [
     "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "‘Spite Coding’ Girlfriend Makes Mission App To Get GTA 6-Obsessed Boyfriends To Do Chores IRL",
+   "page": "https://kotaku.com/spite-coding-girlfriend-makes-mission-app-to-get-gta-6-obsessed-boyfriends-to-do-chores-irl-2001005661",
+   "age_h": 6.9,
+   "id": "n:-spite-coding-girlfriend-makes-mission-app-to-get-gta-6-obse",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "PC Gamer",
+   "title": "How to get the Buckingham Windsor Drop in GTA 6",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
+   "age_h": 7.0,
+   "id": "n:how-to-get-the-buckingham-windsor-drop-in-gta-6",
+   "sites": [
+    "PC Gamer"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "IGN",
+   "title": "GTA 6 Is a Big Success, But Some Fans Have a Wishlist of Quality of Life Improvements",
+   "page": "https://www.ign.com/articles/gta-6-is-a-big-success-but-some-fans-have-a-wishlist-of-quality-of-life-improvements",
+   "age_h": 7.3,
+   "id": "n:gta-6-is-a-big-success-but-some-fans-have-a-wishlist-of-qual",
+   "sites": [
+    "IGN"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "PC Gamer",
+   "title": "How to get the Pfister Growler in GTA 6",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pfister-growler-location/",
+   "age_h": 7.8,
+   "id": "n:how-to-get-the-pfister-growler-in-gta-6",
+   "sites": [
+    "PC Gamer"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "VGC",
+   "title": "GTA 6 Taking Liberties walkthrough",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-taking-liberties-walkthrough/",
+   "age_h": 8.4,
+   "id": "n:gta-6-taking-liberties-walkthrough",
+   "sites": [
+    "VGC"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "VGC",
+   "title": "GTA 6 Bird in the Hand walkthrough",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-bird-in-the-hand-walkthrough/",
+   "age_h": 8.4,
+   "id": "n:gta-6-bird-in-the-hand-walkthrough",
+   "sites": [
+    "VGC"
    ],
    "new": true
   }
