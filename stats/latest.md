@@ -1,9 +1,9 @@
-# Zahlen – Stand 09.12.2026 20:05 (Europe/Berlin)
+# Zahlen – Stand 10.12.2026 09:21 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik IRL
-Posts gezählt: 37 · Views gesamt: 12.259 · Zuwachs 24 h: 0
+Posts gezählt: 35 · Views gesamt: 12.257 · Zuwachs 24 h: 1
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Posts gezählt: 37 · Views gesamt: 12.259 · Zuwachs 24 h: 0
 | 2026-12-03 | youtube | Noel: 5 Minutes To Write A Verse And ChatGPT Is  | 9 | 0 | 2 | 0 | Streamhouse LA |
 | 2026-12-03 | tiktok | Noel has five minutes to write a verse and ChatG | 696 | 0 | 696 | 7 | Streamhouse LA |
 | 2026-12-03 | tiktok | Noel spills what went down in the studio when DJ | 607 | 0 | 604 | 2 | Streamhouse LA |
-| 2026-12-03 | youtube | Noel Says DJ SkyHigh Baby Got PISSED Over One Ex | 3 | 0 | 0 | 0 | Streamhouse LA |
+| 2026-12-03 | youtube | Noel Says DJ SkyHigh Baby Got PISSED Over One Ex | 4 | 1 | 0 | 0 | Streamhouse LA |
 | 2026-12-02 | tiktok | The best verse challenge had zero rules about ta | 623 | 0 | 622 | 4 | Streamhouse LA |
 | 2026-12-02 | youtube | When Your "Best Verse" Is A List Of Underwear Ne | 0 | 0 | 0 | 0 | Streamhouse LA |
 | 2026-12-02 | tiktok | "I'm not going to fight for a man, I'm going to  | 684 | 0 | 684 | 29 | Streamhouse LA |
@@ -33,7 +33,7 @@ Posts gezählt: 37 · Views gesamt: 12.259 · Zuwachs 24 h: 0
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 
 ## Pusnik G
-Posts gezählt: 80 · Views gesamt: 37.568 · Zuwachs 24 h: 7
+Posts gezählt: 55 · Views gesamt: 26.159 · Zuwachs 24 h: 12
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -65,13 +65,13 @@ Posts gezählt: 80 · Views gesamt: 37.568 · Zuwachs 24 h: 7
 ## Kampagnen
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
-| Streamhouse LA | 17 | 6.436 | 855 | – |
-| Kai Cenat GTA 6 | 8 | 11.918 | 6.576 | – |
-| TJR | 18 | 4.972 | 748 | 0 von 18 |
-| Warzone S1 | 6 | 1.483 | 253 | – |
+| Streamhouse LA | 17 | 6.437 | 855 | – |
+| Kai Cenat GTA 6 | 8 | 11.922 | 6.576 | – |
+| TJR | 17 | 4.971 | 748 | 0 von 17 |
+| Warzone S1 | 6 | 1.484 | 253 | – |
 | MW4 DMZ | 3 | 780 | 278 | – |
-| JasonTheWeen | 2 | 851 | 849 | – |
-| SEGA Virtua Fighter | 7 | 2.929 | 1.200 | – |
+| JasonTheWeen | 1 | 849 | 849 | – |
+| SEGA Virtua Fighter | 3 | 757 | 257 | – |
 
 ## Nicht lesbar
 - Instagram: not collected (no public numbers without a login)
