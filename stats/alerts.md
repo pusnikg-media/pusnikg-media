@@ -1,16 +1,24 @@
-# Alarme – Stand 10.12.2026 02:43 (Europe/Berlin)
+# Alarme – Stand 10.12.2026 09:22 (Europe/Berlin)
 
-stand_utc: 2026-12-10T01:43:07Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2026-12-10T08:22:00Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
 ## Daten veraltet oder nicht lesbar
 - trends/latest.json: reddit r/LivestreamFail: HTTP 404; reddit r/GTA6: HTTP 404; reddit r/GTA: HTTP 429
 
+## Action fehlgeschlagen oder lange nicht gelaufen
+- Action 'trendscout': letzter erfolgreicher Lauf vor 14 h (erlaubt 12 h).
+- Action 'render': letzter erfolgreicher Lauf vor 9 h (erlaubt 3 h).
+- Action 'clipfabrik': letzter erfolgreicher Lauf vor 12 h (erlaubt 6 h).
+
 ## Repo wächst zu stark
 - Repo ist 6303 MB groß (Alarm ab 3500 MB; GitHub empfiehlt unter 5 GB). Livewatch-Rohdateien (clips/live-*/raw_*.mp4) wachsen mit.
 
 ## Tages-Short nicht live
+- Tages-Short vom 2026-11-16 fehlt auf youtube (Pusnik G, erwartet 17:30–18:45 Uhr).
+- Tages-Short vom 2026-11-17 fehlt auf youtube (Pusnik G, erwartet 17:30–18:45 Uhr).
+- Tages-Short vom 2026-11-18 fehlt auf youtube (Pusnik G, erwartet 17:30–18:45 Uhr).
 - Tages-Short vom 2026-12-02 fehlt auf youtube (Pusnik G, erwartet 17:30–18:45 Uhr).
 - Tages-Short vom 2026-12-02 fehlt auf tiktok (Pusnik G, erwartet 17:30–18:45 Uhr).
 - Tages-Short vom 2026-12-03 fehlt auf youtube (Pusnik G, erwartet 17:30–18:45 Uhr).
@@ -81,6 +89,7 @@ Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene P
 - TJR (Pusnik IRL, tiktok, 16.11. 15:00): „TJR swaps his life for a day and gets handed “ – https://www.tiktok.com/@pusnikirl/video/7708768804897066273
 
 ## Kampagne unvollständig
+- TJR: Zeitraum vorbei (bis 2026-11-19), aber nur 8 von 9 Clips live auf youtube.
 - Streamhouse LA „Everybody wants the $5K“ (Pusnik IRL) war für 04.12. 19:00 auf youtube geplant, ist in den Zahlen aber nicht live.
 - Streamhouse LA „K Shiday wins best verse“ (Pusnik IRL) war für 05.12. 15:00 auf youtube geplant, ist in den Zahlen aber nicht live.
 - Streamhouse LA „She won't let the rules slide“ (Pusnik IRL) war für 05.12. 19:00 auf youtube geplant, ist in den Zahlen aber nicht live.
