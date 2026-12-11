@@ -1,15 +1,15 @@
-# Alarme – Stand 11.12.2026 10:53 (Europe/Berlin)
+# Alarme – Stand 11.12.2026 23:06 (Europe/Berlin)
 
-stand_utc: 2026-12-11T09:53:18Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2026-12-11T22:06:15Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
 ## Daten veraltet oder nicht lesbar
-- trends/latest.json: reddit r/LivestreamFail: HTTP 429; reddit r/GTA6: HTTP 429; reddit r/GTA: HTTP 404
+- trends/latest.json: reddit r/LivestreamFail: HTTP 404; reddit r/GTA6: HTTP 429; reddit r/GTA: HTTP 429
+- campaigns/latest.json ist 25 h alt (erlaubt 14 h) – die Action liefert nichts Neues, auch wenn sie grün aussieht.
 
 ## Action fehlgeschlagen oder lange nicht gelaufen
-- Action 'render': letzter erfolgreicher Lauf vor 5 h (erlaubt 3 h).
-- Action 'clipfabrik': letzter erfolgreicher Lauf vor 7 h (erlaubt 6 h).
+- Action 'kampagnen': letzter erfolgreicher Lauf vor 25 h (erlaubt 15 h).
 
 ## Repo wächst zu stark
 - Repo ist 6303 MB groß (Alarm ab 3500 MB; GitHub empfiehlt unter 5 GB). Livewatch-Rohdateien (clips/live-*/raw_*.mp4) wachsen mit.
@@ -36,6 +36,8 @@ Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene P
 - Tages-Short vom 2026-12-09 fehlt auf tiktok (Pusnik G, erwartet 17:30–18:45 Uhr).
 - Tages-Short vom 2026-12-10 fehlt auf youtube (Pusnik G, erwartet 17:30–18:45 Uhr).
 - Tages-Short vom 2026-12-10 fehlt auf tiktok (Pusnik G, erwartet 17:30–18:45 Uhr).
+- Tages-Short vom 2026-12-11 fehlt auf youtube (Pusnik G, erwartet 17:30–18:45 Uhr).
+- Tages-Short vom 2026-12-11 fehlt auf tiktok (Pusnik G, erwartet 17:30–18:45 Uhr).
 
 ## Post nach 19:30
 - Pusnik G youtube um 19.11. 23:17 Uhr: „Kai Cenat's GTA 6 car tracker snitches to the cops“ – https://www.youtube.com/shorts/H8lGLGHgJSY
