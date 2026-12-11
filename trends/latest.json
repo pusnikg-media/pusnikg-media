@@ -1,9 +1,9 @@
 {
- "at": "2026-12-10T08:37:50+00:00",
+ "at": "2026-12-11T03:52:45+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 429",
-  "reddit r/GTA: HTTP 429"
+  "reddit r/GTA: HTTP 404"
  ],
  "items": [
   {
@@ -11,194 +11,139 @@
    "area": "irl",
    "channel": "osutakuu",
    "title": "KILL Y PARTIDA",
-   "views": 19951,
-   "per_h": 2850,
+   "views": 20682,
+   "per_h": 789,
    "dur": 180,
-   "age_h": 7.0,
+   "age_h": 26.2,
    "category": "Rainbow Six Siege",
    "page": "https://kick.com/osutakuu/clips/clip_01M9ESMJHTNMAAC44AEBBYFBGK",
    "video": "https://clips.kick.com/clips/59/clip_01M9ESMJHTNMAAC44AEBBYFBGK/playlist.m3u8",
    "mature": false,
    "id": "k:clip_01M9ESMJHTNMAAC44AEBBYFBGK",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "vjlinktopgamer",
-   "title": "???",
-   "views": 8685,
-   "per_h": 270,
-   "dur": 30,
-   "age_h": 32.2,
-   "category": "Warcraft III: Reign of Chaos",
-   "page": "https://kick.com/vjlinktopgamer/clips/clip_01M9C368VVE49Y5ZERD3FQ4SBD",
-   "video": "https://clips.kick.com/clips/70/clip_01M9C368VVE49Y5ZERD3FQ4SBD/playlist.m3u8",
-   "mature": true,
-   "id": "k:clip_01M9C368VVE49Y5ZERD3FQ4SBD",
    "new": false
   },
   {
    "src": "kick",
    "area": "irl",
-   "channel": "aariyan138",
-   "title": "Dark Horse | Kuronami 2.O",
-   "views": 6021,
-   "per_h": 272,
-   "dur": 180,
-   "age_h": 22.1,
-   "category": "VALORANT",
-   "page": "https://kick.com/aariyan138/clips/clip_01M9D5J2A548Z4EADNG6E2YSK0",
-   "video": "https://clips.kick.com/clips/d4/clip_01M9D5J2A548Z4EADNG6E2YSK0/playlist.m3u8",
+   "channel": "trainwreckstv",
+   "title": "Drake reacts to Stable Ronaldo buying his skin",
+   "views": 11073,
+   "per_h": 1538,
+   "dur": 73,
+   "age_h": 7.2,
+   "category": "Slots & Casino",
+   "page": "https://kick.com/trainwreckstv/clips/clip_01M9GTZGCRK5XRV4XN0DGXVEQP",
+   "video": "https://clips.kick.com/clips/2c/clip_01M9GTZGCRK5XRV4XN0DGXVEQP/master.m3u8",
+   "mature": true,
+   "id": "k:clip_01M9GTZGCRK5XRV4XN0DGXVEQP",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "elzeein",
+   "title": "xd",
+   "views": 10250,
+   "per_h": 391,
+   "dur": 60,
+   "age_h": 26.2,
+   "category": "Special Events",
+   "page": "https://kick.com/elzeein/clips/clip_01M9ESQVRY6QVD7F76GR0PP499",
+   "video": "https://clips.kick.com/clips/43/clip_01M9ESQVRY6QVD7F76GR0PP499/master.m3u8",
    "mature": false,
-   "id": "k:clip_01M9D5J2A548Z4EADNG6E2YSK0",
+   "id": "k:clip_01M9ESQVRY6QVD7F76GR0PP499",
    "new": true
   },
   {
    "src": "kick",
    "area": "irl",
-   "channel": "kaosstv",
-   "title": "Toshi.bet Casino / Big Win Wanted $450",
-   "views": 5976,
-   "per_h": 293,
-   "dur": 29,
-   "age_h": 20.4,
-   "category": "Slots & Casino",
-   "page": "https://kick.com/kaosstv/clips/clip_01M9DBHWTZSM5EJ9KTG2GKQ1H0",
-   "video": "https://clips.kick.com/clips/08/clip_01M9DBHWTZSM5EJ9KTG2GKQ1H0/playlist.m3u8",
-   "mature": true,
-   "id": "k:clip_01M9DBHWTZSM5EJ9KTG2GKQ1H0",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "djinix444",
-   "title": "toshi.bet very good casino",
-   "views": 4897,
-   "per_h": 395,
-   "dur": 16,
-   "age_h": 12.4,
-   "category": "Slots & Casino",
-   "page": "https://kick.com/djinix444/clips/clip_01M9E72E19NNEH48A2803126ED",
-   "video": "https://clips.kick.com/clips/50/clip_01M9E72E19NNEH48A2803126ED/playlist.m3u8",
-   "mature": true,
-   "id": "k:clip_01M9E72E19NNEH48A2803126ED",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "sian-phan-mhanslot",
-   "title": "PG ลิงสูบซา เกือบหลับแต่กลับมาได้ By เซียนผลาญ",
-   "views": 4834,
-   "per_h": 226,
-   "dur": 180,
-   "age_h": 21.4,
-   "category": "Slots & Casino",
-   "page": "https://kick.com/sian-phan-mhanslot/clips/clip_01M9D7XV2FHQ4R6DVYFFVTD8C3",
-   "video": "https://clips.kick.com/clips/c9/clip_01M9D7XV2FHQ4R6DVYFFVTD8C3/playlist.m3u8",
-   "mature": true,
-   "id": "k:clip_01M9D7XV2FHQ4R6DVYFFVTD8C3",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "sian-phan-mhanslot",
-   "title": "กิจกรรมฝากให้ล่นให้ กำไร 500 ภายใน ไม่ถึง 1 นาที",
-   "views": 4804,
-   "per_h": 223,
+   "channel": "xqc",
+   "title": "Claude tries to escape XQC",
+   "views": 3976,
+   "per_h": 184,
    "dur": 46,
-   "age_h": 21.5,
-   "category": "Slots & Casino",
-   "page": "https://kick.com/sian-phan-mhanslot/clips/clip_01M9D7SZG9P30DKM7FQ2PCT5GP",
-   "video": "https://clips.kick.com/clips/7e/clip_01M9D7SZG9P30DKM7FQ2PCT5GP/playlist.m3u8",
+   "age_h": 21.6,
+   "category": "Just Chatting",
+   "page": "https://kick.com/xqc/clips/clip_01M9F9DG74DPXNY2APSNVQTN9R",
+   "video": "https://clips.kick.com/clips/d2/clip_01M9F9DG74DPXNY2APSNVQTN9R/master.m3u8",
    "mature": true,
-   "id": "k:clip_01M9D7SZG9P30DKM7FQ2PCT5GP",
-   "new": false
+   "id": "k:clip_01M9F9DG74DPXNY2APSNVQTN9R",
+   "new": true
   },
   {
    "src": "kick",
    "area": "irl",
-   "channel": "kaosstv",
-   "title": "TOSHI BET 🔥 ANOTHER LIVE SESSION! 🎰",
-   "views": 3807,
-   "per_h": 190,
-   "dur": 35,
-   "age_h": 20.0,
-   "category": "Slots & Casino",
-   "page": "https://kick.com/kaosstv/clips/clip_01M9DCZSA1YVBXFV0ETB7ZXR32",
-   "video": "https://clips.kick.com/clips/2e/clip_01M9DCZSA1YVBXFV0ETB7ZXR32/playlist.m3u8",
+   "channel": "capped",
+   "title": "Andi gets blooded in",
+   "views": 3692,
+   "per_h": 147,
+   "dur": 41,
+   "age_h": 25.1,
+   "category": "Grand Theft Auto V (GTA)",
+   "page": "https://kick.com/capped/clips/clip_01M9EXA7TWYZD5RDBVHM30BW4B",
+   "video": "https://clips.kick.com/clips/cf/clip_01M9EXA7TWYZD5RDBVHM30BW4B/master.m3u8",
    "mature": true,
-   "id": "k:clip_01M9DCZSA1YVBXFV0ETB7ZXR32",
+   "id": "k:clip_01M9EXA7TWYZD5RDBVHM30BW4B",
    "new": true
   },
   {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "GTA 6 Online Reportedly Won't Be Released Until Summer 2027 at the Earliest",
-   "page": "https://www.ign.com/articles/gta-6-online-release-date-summer-2027-rumor",
-   "age_h": 12.1,
-   "id": "n:gta-6-online-reportedly-won-t-be-released-until-summer-2027-",
-   "sites": [
-    "IGN",
-    "Eurogamer",
-    "Insider Gaming",
-    "Kotaku"
-   ],
+   "src": "kick",
+   "area": "irl",
+   "channel": "asmongold",
+   "title": "Asmon reacts to Destiny calling Hasan an idiot",
+   "views": 3288,
+   "per_h": 126,
+   "dur": 94,
+   "age_h": 26.1,
+   "category": "World of Warcraft: Forever",
+   "page": "https://kick.com/asmongold/clips/clip_01M9ET2JF7PXZGMJ7G7BJ78B1G",
+   "video": "https://clips.kick.com/clips/3b/clip_01M9ET2JF7PXZGMJ7G7BJ78B1G/master.m3u8",
+   "mature": true,
+   "id": "k:clip_01M9ET2JF7PXZGMJ7G7BJ78B1G",
    "new": true
   },
   {
-   "src": "news",
-   "area": "gaming",
-   "site": "Eurogamer",
-   "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
-   "page": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
-   "age_h": 21.1,
-   "id": "n:it-s-now-possible-to-play-gta-6-on-samsung-tvs-without-ownin",
-   "sites": [
-    "Eurogamer",
-    "RockstarINTEL"
-   ],
-   "new": false
+   "src": "kick",
+   "area": "irl",
+   "channel": "ahapulco",
+   "title": "Beka Roku 2027 🤣 Hit Polskiego Internetu",
+   "views": 3058,
+   "per_h": 173,
+   "dur": 24,
+   "age_h": 17.7,
+   "category": "Just Chatting",
+   "page": "https://kick.com/ahapulco/clips/clip_01M9FPXPZYVC69TXDYPBMS3KBY",
+   "video": "https://clips.kick.com/clips/84/clip_01M9FPXPZYVC69TXDYPBMS3KBY/master.m3u8",
+   "mature": true,
+   "id": "k:clip_01M9FPXPZYVC69TXDYPBMS3KBY",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "kangjoel",
+   "title": "Volcano erupts during Hiking Trip",
+   "views": 3009,
+   "per_h": 112,
+   "dur": 41,
+   "age_h": 26.8,
+   "category": "IRL",
+   "page": "https://kick.com/kangjoel/clips/clip_01M9EQJ78QS7XRH7KDSKWKCQSA",
+   "video": "https://clips.kick.com/clips/a1/clip_01M9EQJ78QS7XRH7KDSKWKCQSA/master.m3u8",
+   "mature": true,
+   "id": "k:clip_01M9EQJ78QS7XRH7KDSKWKCQSA",
+   "new": true
   },
   {
    "src": "news",
    "area": "gaming",
    "site": "PC Gamer",
-   "title": "How to pull off the perfect Cartel Heist in GTA 6",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
-   "age_h": 7.9,
-   "id": "n:how-to-pull-off-the-perfect-cartel-heist-in-gta-6",
+   "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real creatives'",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
+   "age_h": 2.4,
+   "id": "n:lucia-actor-manni-l-perez-wins-best-performance-at-the-game-",
    "sites": [
-    "PC Gamer"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Polygon",
-   "title": "The moment Mandy went viral... - GTA 6",
-   "page": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
-   "age_h": 8.2,
-   "id": "n:the-moment-mandy-went-viral-gta-6",
-   "sites": [
-    "Polygon"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "Travis Scott Spotted Filming Music Video With GTA 6 Lucia Actress Manni L. Perez in Miami",
-   "page": "https://www.ign.com/articles/travis-scott-spotted-filming-music-video-with-gta-6-lucia-actress-manni-l-perez-in-miami",
-   "age_h": 9.3,
-   "id": "n:travis-scott-spotted-filming-music-video-with-gta-6-lucia-ac",
-   "sites": [
+    "PC Gamer",
     "IGN"
    ],
    "new": true
@@ -207,10 +152,10 @@
    "src": "news",
    "area": "gaming",
    "site": "Kotaku",
-   "title": "GTA 6 Has Taken Over This Retirement Home",
-   "page": "https://kotaku.com/gta-6-has-taken-over-this-french-retirement-home-2001006754",
-   "age_h": 10.1,
-   "id": "n:gta-6-has-taken-over-this-retirement-home",
+   "title": "Crossfire‘s Director Is Happy GTA 6 Shows That People Like Building A Relationship With An NPC",
+   "page": "https://kotaku.com/crossfires-director-is-happy-gta-6-shows-that-people-like-building-a-relationship-with-an-npc-2001007126",
+   "age_h": 0.2,
+   "id": "n:crossfire-s-director-is-happy-gta-6-shows-that-people-like-b",
    "sites": [
     "Kotaku"
    ],
@@ -219,11 +164,50 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "GameSpot",
+   "title": "GTA 6 Star Takes Shot At AI During The Game Awards Acceptance Speech",
+   "page": "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/",
+   "age_h": 2.2,
+   "id": "n:gta-6-star-takes-shot-at-ai-during-the-game-awards-acceptanc",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "GameSpot",
+   "title": "The Game Awards 2026 Kicked Off With A GTA 6 Spoiler, Which Should Be Illegal",
+   "page": "https://www.gamespot.com/articles/the-game-awards-2026-kicked-off-with-a-gta-6-spoiler-and-i-demand-an-explanation/",
+   "age_h": 2.6,
+   "id": "n:the-game-awards-2026-kicked-off-with-a-gta-6-spoiler-which-s",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "IGN",
+   "title": "The Weeknd Opens The Game Awards 2026 With Spoilery GTA 6 Performance",
+   "page": "https://www.ign.com/articles/the-weeknd-opens-the-game-awards-2026-with-spoilery-gta-6-performance",
+   "age_h": 2.6,
+   "id": "n:the-weeknd-opens-the-game-awards-2026-with-spoilery-gta-6-pe",
+   "sites": [
+    "IGN"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "RockstarINTEL",
-   "title": "We Discovered an Infinite Plane Glitch In GTA VI",
-   "page": "https://rockstarintel.com/we-discovered-an-infinite-plane-glitch-in-gta-vi/",
-   "age_h": 11.1,
-   "id": "n:we-discovered-an-infinite-plane-glitch-in-gta-vi",
+   "title": "GTA VI Has Sold 60 Million Copies And Is Driving PS5 Sales",
+   "page": "https://rockstarintel.com/gta-vi-has-sold-60-million-copies-and-is-driving-ps5-sales/",
+   "age_h": 7.5,
+   "id": "n:gta-vi-has-sold-60-million-copies-and-is-driving-ps5-sales",
    "sites": [
     "RockstarINTEL"
    ],
@@ -232,13 +216,26 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Kotaku",
-   "title": "Grand Theft Auto 6 Is Actually A Game About Dealing With Terrible Landlords",
-   "page": "https://kotaku.com/grand-theft-auto-6-is-game-about-dealing-with-terrible-landlords-2001006722",
-   "age_h": 11.1,
-   "id": "n:grand-theft-auto-6-is-actually-a-game-about-dealing-with-ter",
+   "site": "PC Gamer",
+   "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
+   "age_h": 10.5,
+   "id": "n:rockstar-chose-gta-6-s-location-because-florida-is-a-good-pl",
    "sites": [
-    "Kotaku"
+    "PC Gamer"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "GameSpot",
+   "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+   "page": "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
+   "age_h": 10.6,
+   "id": "n:gta-6-online-might-not-be-here-for-a-while-report-says",
+   "sites": [
+    "GameSpot"
    ],
    "new": true
   },
@@ -246,10 +243,10 @@
    "src": "news",
    "area": "gaming",
    "site": "RockstarINTEL",
-   "title": "GTA Online Event Week: Post GTA VI Launch Bonuses (December 10th-16th)",
-   "page": "https://rockstarintel.com/gta-online-event-week-post-gta-vi-launch-bonuses-december-10th-16th/",
-   "age_h": 11.4,
-   "id": "n:gta-online-event-week-post-gta-vi-launch-bonuses-december-10",
+   "title": "GTA+ Month 57: Rewards Expand To GTA VI – December 2026",
+   "page": "https://rockstarintel.com/gta-month-57-rewards-gta-vi-december-2026/",
+   "age_h": 12.2,
+   "id": "n:gta-month-57-rewards-expand-to-gta-vi-december-2026",
    "sites": [
     "RockstarINTEL"
    ],
@@ -258,13 +255,13 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year",
-   "page": "https://insider-gaming.com/gta-6-lucia-nude-report-pornhub-searches-gta/",
-   "age_h": 12.1,
-   "id": "n:-gta-6-lucia-nude-searches-drove-gta-up-8-600-on-pornhub-thi",
+   "site": "RockstarINTEL",
+   "title": "GTA VI’s Lucia Actress Spotted Filming Travis Scott Music Video In Miami",
+   "page": "https://rockstarintel.com/gta-vis-lucia-actress-spotted-filming-travis-scott-music-video-in-miami/",
+   "age_h": 14.4,
+   "id": "n:gta-vi-s-lucia-actress-spotted-filming-travis-scott-music-vi",
    "sites": [
-    "Insider Gaming"
+    "RockstarINTEL"
    ],
    "new": true
   }
