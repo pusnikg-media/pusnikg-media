@@ -1,9 +1,9 @@
-# Zahlen – Stand 12.12.2026 21:51 (Europe/Berlin)
+# Zahlen – Stand 13.12.2026 21:02 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik IRL
-Posts gezählt: 35 · Views gesamt: 12.262 · Zuwachs 24 h: 3
+Posts gezählt: 35 · Views gesamt: 12.262 · Zuwachs 24 h: 0
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -13,9 +13,9 @@ Posts gezählt: 35 · Views gesamt: 12.262 · Zuwachs 24 h: 3
 | 2026-12-04 | youtube | Who Followed Who FIRST On Instagram?! #shorts | 0 | 0 | 0 | 0 | Streamhouse LA |
 | 2026-12-04 | tiktok | Who followed who first?! The villa receipts just | 638 | 0 | 636 | 3 | Streamhouse LA |
 | 2026-12-03 | youtube | Noel: 5 Minutes To Write A Verse And ChatGPT Is  | 9 | 0 | 2 | 0 | Streamhouse LA |
-| 2026-12-03 | tiktok | Noel has five minutes to write a verse and ChatG | 698 | 2 | 696 | 7 | Streamhouse LA |
+| 2026-12-03 | tiktok | Noel has five minutes to write a verse and ChatG | 698 | 0 | 696 | 7 | Streamhouse LA |
 | 2026-12-03 | tiktok | Noel spills what went down in the studio when DJ | 607 | 0 | 604 | 2 | Streamhouse LA |
-| 2026-12-03 | youtube | Noel Says DJ SkyHigh Baby Got PISSED Over One Ex | 5 | 1 | 0 | 0 | Streamhouse LA |
+| 2026-12-03 | youtube | Noel Says DJ SkyHigh Baby Got PISSED Over One Ex | 5 | 0 | 0 | 0 | Streamhouse LA |
 | 2026-12-02 | tiktok | The best verse challenge had zero rules about ta | 623 | 0 | 622 | 4 | Streamhouse LA |
 | 2026-12-02 | youtube | When Your "Best Verse" Is A List Of Underwear Ne | 0 | 0 | 0 | 0 | Streamhouse LA |
 | 2026-12-02 | tiktok | "I'm not going to fight for a man, I'm going to  | 684 | 0 | 684 | 29 | Streamhouse LA |
@@ -33,7 +33,7 @@ Posts gezählt: 35 · Views gesamt: 12.262 · Zuwachs 24 h: 3
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 
 ## Pusnik G
-Posts gezählt: 55 · Views gesamt: 26.184 · Zuwachs 24 h: 8
+Posts gezählt: 55 · Views gesamt: 26.185 · Zuwachs 24 h: 1
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -43,13 +43,13 @@ Posts gezählt: 55 · Views gesamt: 26.184 · Zuwachs 24 h: 8
 | 2026-11-30 | youtube | GTA 6 Sales vs GTA 5: Day One Compared #shorts | 349 | 0 | 172 | 2 |  |
 | 2026-11-29 | tiktok | GTA 6 on PC isn't announced yet, and GTA 5 took  | 258 | 0 | 258 | 4 |  |
 | 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 365 | 0 | 221 | 3 |  |
-| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 453 | 3 | 228 | 13 |  |
+| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 453 | 0 | 228 | 13 |  |
 | 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 268 | 0 | 265 | 0 |  |
 | 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 243 | 0 | 223 | 3 |  |
 | 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.282 | 0 | 1.205 | 25 |  |
 | 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 254 | 0 | 192 | 2 |  |
 | 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.003 | 0 | 865 | 9 |  |
-| 2026-11-25 | tiktok | GTA 6 radio debate: the radio is half of every G | 228 | 1 | 225 | 8 |  |
+| 2026-11-25 | tiktok | GTA 6 radio debate: the radio is half of every G | 228 | 0 | 225 | 8 |  |
 | 2026-11-25 | youtube | GTA 6 Radio: On or Off? #shorts | 131 | 0 | 93 | 2 |  |
 | 2026-11-24 | tiktok | GTA 6 tips nobody asked for: close the guides an | 270 | 0 | 265 | 6 |  |
 | 2026-11-24 | youtube | GTA 6 Tip: Stop Using Guides #shorts | 324 | 0 | 318 | 3 |  |
@@ -66,7 +66,7 @@ Posts gezählt: 55 · Views gesamt: 26.184 · Zuwachs 24 h: 8
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
 | Streamhouse LA | 17 | 6.442 | 856 | – |
-| Kai Cenat GTA 6 | 8 | 11.930 | 6.577 | – |
+| Kai Cenat GTA 6 | 8 | 11.931 | 6.577 | – |
 | TJR | 17 | 4.971 | 748 | 0 von 17 |
 | Warzone S1 | 6 | 1.484 | 253 | – |
 | MW4 DMZ | 3 | 783 | 278 | – |
