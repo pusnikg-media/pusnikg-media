@@ -1,32 +1,32 @@
-# Trendscout – 12.12.2026 20:05 UTC
+# Trendscout – 13.12.2026 19:32 UTC
 
 Automatisch gesammelt (Reddit, Kick, YouTube-Feeds, Gaming-News), ohne Login/Credits. NEW = beim letzten Lauf noch nicht dabei.
 
 ## GTA-6-News (letzte 30 h, Gaming-Newsseiten)
 Mehrere Quellen = große Geschichte. Für Shorts nur Fakten verwenden, die im verlinkten Artikel stehen; Leaks/Gerüchte als solche benennen.
 
-- [2 Quellen] With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest wi… – Eurogamer, GameSpot, vor 29 h → https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners
-- NEW Grand Theft Auto: Vice City review (2003) – PC Gamer, vor 2 h → https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/
-- NEW Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’ – Polygon, vor 4 h → https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/
-- NEW How to Catch the Candy Fish in GTA 6—Candy Cane Lure & Fishing Spot Locations – Insider Gaming, vor 4 h → https://insider-gaming.com/candy-fish-candy-cane-lure-gta-6/
-- NEW High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6' – Polygon, vor 5 h → https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/
-- NEW GTA 6 Is Nothing Like GTA 5 – and I Love It for That – IGN, vor 6 h → https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that
-- NEW How to Find and Complete Lake Tallaloko House in GTA 6—All Key Valuables – Insider Gaming, vor 9 h → https://insider-gaming.com/gta-6-lake-tallaloko-house-all-key-valuables/
-- NEW How To Get a Camera in GTA 6—Easiest Method, Explained – Insider Gaming, vor 11 h → https://insider-gaming.com/gta-6-camera-location-where-to-find-camera-how/
-- NEW GTA VI Players Discover a Hidden Message in a Radio Song, But What Does It Mean? – RockstarINTEL, vor 12 h → https://rockstarintel.com/gta-vi-players-discover-a-hidden-message-in-a-radio-song-but-what-does-it-mean/
-- NEW How to Find and Complete M7 Weed Grow in GTA 6—Location & All Key Valuables – Insider Gaming, vor 19 h → https://insider-gaming.com/how-to-find-and-complete-m7-weed-grow-in-gta-6-location-all-key-valuables/
+- NEW GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained – VGC, vor 0 h → https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/
+- NEW GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise – PC Gamer, vor 2 h → https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/
+- NEW List of Movie References Found in GTA VI Achievements – RockstarINTEL, vor 2 h → https://rockstarintel.com/list-of-movie-references-found-in-gta-vi-achievements/
+- NEW GTA VI Players Think Rockstar Referenced a Real-Life Airport Shooting – RockstarINTEL, vor 2 h → https://rockstarintel.com/gta-vi-players-think-rockstar-referenced-a-real-life-airport-shooting/
+- NEW GTA VI Has Found an Unexpected Audience at a French Retirement Home – RockstarINTEL, vor 3 h → https://rockstarintel.com/gta-vi-has-found-an-unexpected-audience-at-a-french-retirement-home/
+- NEW GTA VI Is No Longer The Highest-Rated Game But Is That Fair? – RockstarINTEL, vor 3 h → https://rockstarintel.com/gta-vi-is-no-longer-metacritics-highest-rated-game-but-is-that-fair/
+- NEW Should You Help Mattia in GTA 6? VC Baby Mission, Explained – Insider Gaming, vor 6 h → https://insider-gaming.com/should-you-help-mattia-in-gta-6-vc-baby/
+- NEW Should You Shoot Mendez in GTA 6? ‘Protective Custody’ Mission, Explained – Insider Gaming, vor 6 h → https://insider-gaming.com/should-you-shoot-mendez-in-gta-6-protective-custody/
+- NEW One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat – IGN, vor 7 h → https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat
+- Grand Theft Auto: Vice City review (2003) – PC Gamer, vor 26 h → https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/
 
 ## Kick – meistgesehene Clips (24–36 h)
 W = beobachteter Kampagnen-Streamer. `video` in latest.json ist direkt als Clipfabrik-`source` nutzbar.
 
-- NEW malakaq: „oyna.demomc.com“ – 13320 Views, 25 s, Minecraft → https://kick.com/malakaq/clips/clip_01M9KX6BG11PE735SZKTB26B9Q
-- NEW pausenpaii: „pau?“ – 3028 Views, 18 s, League of Legends → https://kick.com/pausenpaii/clips/clip_01M9KQB8QC98VCP9XD8DTA86FS
-- NEW paymoneywubby: „RIP Vibrating Table“ – 2360 Views, 47 s, Just Chatting, 18+ → https://kick.com/paymoneywubby/clips/clip_01M9N7R949P45MRG47WG951F30
-- NEW destiny: „destiny recognizes somebody“ – 2342 Views, 10 s, Just Chatting → https://kick.com/destiny/clips/clip_01M9KKJ1ZJ09KVHEXDY2PVFMJM
-- NEW pgl: „FalleN revela que passou call na Ancient / Dust2BR“ – 2094 Views, 71 s, Counter-Strike 2 → https://kick.com/pgl/clips/clip_01M9K1D2NP7DH83CB5J93C2SEA
-- NEW elmiillor: „Se enojo elmiyor“ – 2017 Views, 30 s, League of Legends, 18+ → https://kick.com/elmiillor/clips/clip_01M9KVHG0G3HW444WZ57EWNY3R
-- NEW bokoen: „Bo kills a dog because he knows im offline.“ – 1794 Views, 83 s, Grand Theft Auto VI (GTA), 18+ → https://kick.com/bokoen/clips/clip_01M9M39XBR770QM3DVTBNXAZJJ
-- NEW elmiillor: „EL MILLOR LLORA POR EL GAP DE BALDU“ – 1614 Views, 30 s, League of Legends, 18+ → https://kick.com/elmiillor/clips/clip_01M9KS8HBFJA4R3NTHFJ9K98NV
+- NEW itsjjx: „Rob 3v1“ – 4694 Views, 36 s, Fortnite, 18+ → https://kick.com/itsjjx/clips/clip_01M9MYZSWTMKX3TB3N9N93CB4J
+- paymoneywubby: „RIP Vibrating Table“ – 3776 Views, 47 s, Just Chatting, 18+ → https://kick.com/paymoneywubby/clips/clip_01M9N7R949P45MRG47WG951F30
+- NEW itsjjx: „JJ on drugs“ – 2756 Views, 31 s, Fortnite, 18+ → https://kick.com/itsjjx/clips/clip_01M9MZ93VDZ70A7T0DZZBMS7FM
+- NEW zeuseps: „clip2“ – 2019 Views, 34 s, Grand Theft Auto V (GTA), 18+ → https://kick.com/zeuseps/clips/clip_01M9NZPWZFYNYWGYZRHD9CPPHZ
+- NEW samsaberi: „clip ayadat“ – 1894 Views, 71 s, Just Chatting → https://kick.com/samsaberi/clips/clip_01M9MWXD61FS3RQXSBG0RC95ZK
+- NEW paymoneywubby: „josh be hittin that shit“ – 1756 Views, 29 s, Just Chatting, 18+ → https://kick.com/paymoneywubby/clips/clip_01M9MX271512FRH951CMNF6QT3
+- NEW zeuseps: „clip1“ – 1593 Views, 30 s, Grand Theft Auto V (GTA), 18+ → https://kick.com/zeuseps/clips/clip_01M9NY16W08KGC0RVEH0C1NA91
+- NEW hazchiz: „MANITO DE BJ CONTRA 21 $50 DE ARRIBA!“ – 1565 Views, 14 s, Slots & Casino, 18+ → https://kick.com/hazchiz/clips/clip_01M9PJ5XQ21WVZN55KMYD37JT9
 
 ## Nicht erreichbar
 
