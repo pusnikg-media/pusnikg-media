@@ -1,187 +1,164 @@
 {
- "at": "2026-12-14T08:49:03+00:00",
+ "at": "2026-12-15T08:00:09+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 429",
-  "reddit r/GTA6: HTTP 404",
-  "reddit r/GTA: HTTP 404"
+  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/GTA6: HTTP 429",
+  "reddit r/GTA: HTTP 429",
+  "youtube Rockstar Games: HTTP 503"
  ],
  "items": [
   {
    "src": "kick",
    "area": "irl",
-   "channel": "dreamistrue",
-   "title": "abone olmazsan, oyun yok kanki kunki.",
-   "views": 32344,
-   "per_h": 1123,
-   "dur": 50,
-   "age_h": 28.8,
-   "category": "Just Chatting",
-   "page": "https://kick.com/dreamistrue/clips/clip_01M9PRYRSNHKANDH7YGCWFECT8",
-   "video": "https://clips.kick.com/clips/19/clip_01M9PRYRSNHKANDH7YGCWFECT8/playlist.m3u8",
-   "mature": true,
-   "id": "k:clip_01M9PRYRSNHKANDH7YGCWFECT8",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "malakaq",
-   "title": "oyna.demomc.com 1.21.8 +",
-   "views": 12608,
-   "per_h": 1224,
-   "dur": 44,
-   "age_h": 10.3,
-   "category": "Minecraft",
-   "page": "https://kick.com/malakaq/clips/clip_01M9RRDSY3ZP54M4PV1AZ0XB1A",
-   "video": "https://clips.kick.com/clips/7b/clip_01M9RRDSY3ZP54M4PV1AZ0XB1A/playlist.m3u8",
+   "channel": "deibyruiz",
+   "title": "bdjdkd",
+   "views": 25837,
+   "per_h": 2808,
+   "dur": 42,
+   "age_h": 9.2,
+   "category": "IRL",
+   "page": "https://kick.com/deibyruiz/clips/clip_01M9VBX3SSEMDKA6FTS63D95QW",
+   "video": "https://clips.kick.com/clips/88/clip_01M9VBX3SSEMDKA6FTS63D95QW/playlist.m3u8",
    "mature": false,
-   "id": "k:clip_01M9RRDSY3ZP54M4PV1AZ0XB1A",
+   "id": "k:clip_01M9VBX3SSEMDKA6FTS63D95QW",
    "new": true
   },
   {
    "src": "kick",
    "area": "irl",
-   "channel": "achtenwlodar",
-   "title": "Jasper gadka rentowa o 200zl z trevorem(grzeskiem)",
-   "views": 5229,
-   "per_h": 550,
-   "dur": 23,
-   "age_h": 9.5,
+   "channel": "la_cukiss",
+   "title": "dsa",
+   "views": 11894,
+   "per_h": 2832,
+   "dur": 30,
+   "age_h": 4.2,
    "category": "Just Chatting",
-   "page": "https://kick.com/achtenwlodar/clips/clip_01M9RV16F05JJ8F7NF9PE9X1BM",
-   "video": "https://clips.kick.com/clips/72/clip_01M9RV16F05JJ8F7NF9PE9X1BM/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M9RV16F05JJ8F7NF9PE9X1BM",
+   "page": "https://kick.com/la_cukiss/clips/clip_01M9VWVAMW4HBABFAYCY3SDJV3",
+   "video": "https://clips.kick.com/clips/cb/clip_01M9VWVAMW4HBABFAYCY3SDJV3/playlist.m3u8",
+   "mature": false,
+   "id": "k:clip_01M9VWVAMW4HBABFAYCY3SDJV3",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "destiny",
+   "title": "qzvrtoplk",
+   "views": 10250,
+   "per_h": 1424,
+   "dur": 50,
+   "age_h": 7.2,
+   "category": "Just Chatting",
+   "page": "https://kick.com/destiny/clips/clip_01M9VJNWQ5FJMCA55XKP58RNZ9",
+   "video": "https://clips.kick.com/clips/af/clip_01M9VJNWQ5FJMCA55XKP58RNZ9/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M9VJNWQ5FJMCA55XKP58RNZ9",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "lilskydie",
+   "title": "running into cheater",
+   "views": 8254,
+   "per_h": 860,
+   "dur": 105,
+   "age_h": 9.6,
+   "category": "Apex Legends",
+   "page": "https://kick.com/lilskydie/clips/clip_01M9VAA33X9MQCSN8N869FFS6X",
+   "video": "https://clips.kick.com/clips/22/clip_01M9VAA33X9MQCSN8N869FFS6X/playlist.m3u8",
+   "mature": false,
+   "id": "k:clip_01M9VAA33X9MQCSN8N869FFS6X",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "deibyruiz",
+   "title": "vvv",
+   "views": 7565,
+   "per_h": 822,
+   "dur": 46,
+   "age_h": 9.2,
+   "category": "IRL",
+   "page": "https://kick.com/deibyruiz/clips/clip_01M9VBYD9DYFJP5XZ7FJ9EB875",
+   "video": "https://clips.kick.com/clips/fa/clip_01M9VBYD9DYFJP5XZ7FJ9EB875/playlist.m3u8",
+   "mature": false,
+   "id": "k:clip_01M9VBYD9DYFJP5XZ7FJ9EB875",
    "new": true
   },
   {
    "src": "kick",
    "area": "irl",
    "channel": "xqc",
-   "title": "After 4 hours of prompting, x reviews his game",
-   "views": 4210,
-   "per_h": 468,
-   "dur": 31,
+   "title": "fihshdkq",
+   "views": 6144,
+   "per_h": 683,
+   "dur": 41,
    "age_h": 9.0,
    "category": "Just Chatting",
-   "page": "https://kick.com/xqc/clips/clip_01M9RWV6NCVQZMS3PN6M5ZTZCE",
-   "video": "https://clips.kick.com/clips/22/clip_01M9RWV6NCVQZMS3PN6M5ZTZCE/master.m3u8",
+   "page": "https://kick.com/xqc/clips/clip_01M9VCFJTZ2NRF3CW8RBNX8051",
+   "video": "https://clips.kick.com/clips/10/clip_01M9VCFJTZ2NRF3CW8RBNX8051/master.m3u8",
    "mature": true,
-   "id": "k:clip_01M9RWV6NCVQZMS3PN6M5ZTZCE",
+   "id": "k:clip_01M9VCFJTZ2NRF3CW8RBNX8051",
    "new": true
   },
   {
    "src": "kick",
    "area": "irl",
-   "channel": "sergioeleven",
-   "title": "Sexl",
-   "views": 3258,
-   "per_h": 100,
+   "channel": "deibyruiz",
+   "title": "jorjais",
+   "views": 6088,
+   "per_h": 676,
    "dur": 180,
-   "age_h": 32.5,
-   "category": "Just Chatting",
-   "page": "https://kick.com/sergioeleven/clips/clip_01M9PC8NW5AB0S2247X5BH28Z5",
-   "video": "https://clips.kick.com/clips/6c/clip_01M9PC8NW5AB0S2247X5BH28Z5/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M9PC8NW5AB0S2247X5BH28Z5",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "baldu",
-   "title": "F Silla",
-   "views": 3109,
-   "per_h": 661,
-   "dur": 11,
-   "age_h": 4.7,
-   "category": "League of Legends",
-   "page": "https://kick.com/baldu/clips/clip_01M9SBSWA8NDP0BTBVTYYNXSXF",
-   "video": "https://clips.kick.com/clips/ce/clip_01M9SBSWA8NDP0BTBVTYYNXSXF/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M9SBSWA8NDP0BTBVTYYNXSXF",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "sergioeleven",
-   "title": "x",
-   "views": 2500,
-   "per_h": 77,
-   "dur": 180,
-   "age_h": 32.4,
-   "category": "Just Chatting",
-   "page": "https://kick.com/sergioeleven/clips/clip_01M9PCQ628G54WHVES3F9FJWGC",
-   "video": "https://clips.kick.com/clips/c0/clip_01M9PCQ628G54WHVES3F9FJWGC/master.m3u8",
-   "mature": true,
-   "id": "k:clip_01M9PCQ628G54WHVES3F9FJWGC",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "lasapaaaaa",
-   "title": "NO LE PEGUE A LA NEGRA",
-   "views": 2120,
-   "per_h": 366,
-   "dur": 30,
-   "age_h": 5.8,
-   "category": "Special Events",
-   "page": "https://kick.com/lasapaaaaa/clips/clip_01M9S7SYHVGE2D38DWN346GC3Q",
-   "video": "https://clips.kick.com/clips/f3/clip_01M9S7SYHVGE2D38DWN346GC3Q/master.m3u8",
+   "age_h": 9.0,
+   "category": "IRL",
+   "page": "https://kick.com/deibyruiz/clips/clip_01M9VCFXNFPA24CVH38RR6WMXY",
+   "video": "https://clips.kick.com/clips/b5/clip_01M9VCFXNFPA24CVH38RR6WMXY/playlist.m3u8",
    "mature": false,
-   "id": "k:clip_01M9S7SYHVGE2D38DWN346GC3Q",
+   "id": "k:clip_01M9VCFXNFPA24CVH38RR6WMXY",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "jlexis",
+   "title": "Los nenes😍✨",
+   "views": 5970,
+   "per_h": 995,
+   "dur": 143,
+   "age_h": 6.0,
+   "category": "IRL",
+   "page": "https://kick.com/jlexis/clips/clip_01M9VPY5RXB7F3540JA0EKB06Y",
+   "video": "https://clips.kick.com/clips/67/clip_01M9VPY5RXB7F3540JA0EKB06Y/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M9VPY5RXB7F3540JA0EKB06Y",
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
    "site": "IGN",
-   "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
-   "page": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
-   "age_h": 1.4,
-   "id": "n:microsoft-issues-statement-after-ai-moderation-incorrectly-b",
-   "sites": [
-    "IGN"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Spin On This walkthrough: Tyrone’s final Kitty Litter mission",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission/",
+   "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+   "page": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
    "age_h": 7.7,
-   "id": "n:gta-6-spin-on-this-walkthrough-tyrone-s-final-kitty-litter-m",
+   "id": "n:epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-r",
    "sites": [
-    "VGC"
+    "IGN",
+    "Kotaku"
    ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 All Kitty Litter lab locations: Where to find all drug labs & North Balsero code",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/",
-   "age_h": 9.8,
-   "id": "n:gta-6-all-kitty-litter-lab-locations-where-to-find-all-drug-",
+   "site": "RockstarINTEL",
+   "title": "GTA VI Players Got Banned on Xbox Because of an Achievement",
+   "page": "https://rockstarintel.com/gta-vi-players-got-banned-on-xbox-because-of-an-achievement/",
+   "age_h": 14.2,
+   "id": "n:gta-vi-players-got-banned-on-xbox-because-of-an-achievement",
    "sites": [
-    "VGC"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "Should you kill or spare Halifax in GTA 6?",
-   "page": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
-   "age_h": 9.8,
-   "id": "n:should-you-kill-or-spare-halifax-in-gta-6-",
-   "sites": [
+    "RockstarINTEL",
     "VGC"
    ],
    "new": true
@@ -190,10 +167,10 @@
    "src": "news",
    "area": "gaming",
    "site": "Insider Gaming",
-   "title": "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
-   "page": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
-   "age_h": 11.7,
-   "id": "n:gta-6-drove-red-dead-redemption-2-gta-4-to-new-peak-player-c",
+   "title": "How to Find the Snapmatic Black Bear in GTA 6—Location",
+   "page": "https://insider-gaming.com/gta-6-snapmatic-black-bear-location/",
+   "age_h": 7.2,
+   "id": "n:how-to-find-the-snapmatic-black-bear-in-gta-6-location",
    "sites": [
     "Insider Gaming"
    ],
@@ -202,67 +179,93 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "VGC",
-   "title": "All Paranormal, Hidden and Secret missions in GTA 6",
-   "page": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
-   "age_h": 12.8,
-   "id": "n:all-paranormal-hidden-and-secret-missions-in-gta-6",
+   "site": "Insider Gaming",
+   "title": "How to Find the Snapmatic Buck in GTA 6—Location",
+   "page": "https://insider-gaming.com/how-to-find-the-snapmatic-buck-in-gta-6-location/",
+   "age_h": 7.7,
+   "id": "n:how-to-find-the-snapmatic-buck-in-gta-6-location",
    "sites": [
-    "VGC"
+    "Insider Gaming"
    ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
-   "age_h": 13.8,
-   "id": "n:gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and",
+   "site": "Kotaku",
+   "title": "How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator",
+   "page": "https://kotaku.com/how-to-use-a-cheat-code-to-turn-gta-6-into-a-chaos-simulator-2001008554",
+   "age_h": 12.0,
+   "id": "n:how-to-use-a-cheat-code-to-turn-gta-6-into-a-chaos-simulator",
    "sites": [
-    "VGC"
+    "Kotaku"
    ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "PC Gamer",
-   "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
-   "page": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
-   "age_h": 14.8,
-   "id": "n:gta-6-s-star-studded-album-has-topped-the-charts-but-its-ori",
-   "sites": [
-    "PC Gamer"
-   ],
-   "new": false
+   "new": true
   },
   {
    "src": "news",
    "area": "gaming",
    "site": "RockstarINTEL",
-   "title": "List of Movie References Found in GTA VI Achievements",
-   "page": "https://rockstarintel.com/list-of-movie-references-found-in-gta-vi-achievements/",
-   "age_h": 15.3,
-   "id": "n:list-of-movie-references-found-in-gta-vi-achievements",
+   "title": "GTA VI Players May Have Discovered the Lost City of Atlantis",
+   "page": "https://rockstarintel.com/gta-vi-players-may-have-discovered-the-lost-city-of-atlantis/",
+   "age_h": 14.0,
+   "id": "n:gta-vi-players-may-have-discovered-the-lost-city-of-atlantis",
    "sites": [
     "RockstarINTEL"
    ],
-   "new": false
+   "new": true
   },
   {
    "src": "news",
    "area": "gaming",
    "site": "RockstarINTEL",
-   "title": "GTA VI Players Think Rockstar Referenced a Real-Life Airport Shooting",
-   "page": "https://rockstarintel.com/gta-vi-players-think-rockstar-referenced-a-real-life-airport-shooting/",
-   "age_h": 15.6,
-   "id": "n:gta-vi-players-think-rockstar-referenced-a-real-life-airport",
+   "title": "GTA VI Players Discover a New Glitch That Sends Them Flying Across the Map",
+   "page": "https://rockstarintel.com/gta-vi-players-discover-a-new-glitch-that-sends-them-flying-across-the-map/",
+   "age_h": 14.0,
+   "id": "n:gta-vi-players-discover-a-new-glitch-that-sends-them-flying-",
    "sites": [
     "RockstarINTEL"
    ],
-   "new": false
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "GameSpot",
+   "title": "GTA 6 Players Have Found A Pretty Crappy Way To Rob Jewelry Stores",
+   "page": "https://www.gamespot.com/articles/gta-6-players-have-found-a-pretty-crappy-way-to-rob-jewelry-stores/",
+   "age_h": 16.2,
+   "id": "n:gta-6-players-have-found-a-pretty-crappy-way-to-rob-jewelry-",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "GameSpot",
+   "title": "Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station",
+   "page": "https://www.gamespot.com/articles/avenged-sevenfold-singer-suggests-slayers-kerry-king-dumped-the-band-from-gta-6-radio-station/",
+   "age_h": 17.6,
+   "id": "n:avenged-sevenfold-singer-suggests-slayer-s-kerry-king-dumped",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "How to Create Tommy Vercetti’s Iconic Outfits in GTA VI",
+   "page": "https://rockstarintel.com/how-to-create-tommy-vercettis-iconic-outfits-in-gta-vi/",
+   "age_h": 22.1,
+   "id": "n:how-to-create-tommy-vercetti-s-iconic-outfits-in-gta-vi",
+   "sites": [
+    "RockstarINTEL"
+   ],
+   "new": true
   }
  ]
 }
