@@ -1,17 +1,15 @@
-# Alarme – Stand 16.12.2026 02:20 (Europe/Berlin)
+# Alarme – Stand 16.12.2026 02:35 (Europe/Berlin)
 
-stand_utc: 2026-12-16T01:20:55Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2026-12-16T01:35:02Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
 ## Daten veraltet oder nicht lesbar
-- trends/latest.json ist 17 h alt (erlaubt 14 h) – die Action liefert nichts Neues, auch wenn sie grün aussieht.
+- trends/latest.json ist 18 h alt (erlaubt 14 h) – die Action liefert nichts Neues, auch wenn sie grün aussieht.
 - trends/latest.json: reddit r/LivestreamFail: HTTP 404; reddit r/GTA6: HTTP 429; reddit r/GTA: HTTP 429
-- campaigns/latest.json ist 26 h alt (erlaubt 14 h) – die Action liefert nichts Neues, auch wenn sie grün aussieht.
 
 ## Action fehlgeschlagen oder lange nicht gelaufen
-- Action 'trendscout': letzter erfolgreicher Lauf vor 17 h (erlaubt 12 h).
-- Action 'kampagnen': letzter erfolgreicher Lauf vor 26 h (erlaubt 15 h).
+- Action 'trendscout': letzter erfolgreicher Lauf vor 18 h (erlaubt 12 h).
 
 ## Repo wächst zu stark
 - Repo ist 6307 MB groß (Alarm ab 3500 MB; GitHub empfiehlt unter 5 GB). Livewatch-Rohdateien (clips/live-*/raw_*.mp4) wachsen mit.
