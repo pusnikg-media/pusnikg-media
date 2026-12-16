@@ -1,4 +1,4 @@
-# Zahlen – Stand 14.12.2026 23:54 (Europe/Berlin)
+# Zahlen – Stand 16.12.2026 02:20 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
@@ -33,7 +33,7 @@ Posts gezählt: 35 · Views gesamt: 12.262 · Zuwachs 24 h: 0
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 
 ## Pusnik G
-Posts gezählt: 55 · Views gesamt: 26.188 · Zuwachs 24 h: 3
+Posts gezählt: 55 · Views gesamt: 26.191 · Zuwachs 24 h: 3
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Posts gezählt: 55 · Views gesamt: 26.188 · Zuwachs 24 h: 3
 | 2026-11-30 | youtube | GTA 6 Sales vs GTA 5: Day One Compared #shorts | 349 | 0 | 172 | 2 |  |
 | 2026-11-29 | tiktok | GTA 6 on PC isn't announced yet, and GTA 5 took  | 258 | 0 | 258 | 4 |  |
 | 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 365 | 0 | 221 | 3 |  |
-| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 453 | 0 | 228 | 13 |  |
+| 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 454 | 1 | 228 | 13 |  |
 | 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 268 | 0 | 265 | 0 |  |
 | 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 243 | 0 | 223 | 3 |  |
 | 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.282 | 0 | 1.205 | 25 |  |
@@ -66,9 +66,9 @@ Posts gezählt: 55 · Views gesamt: 26.188 · Zuwachs 24 h: 3
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
 | Streamhouse LA | 17 | 6.442 | 856 | – |
-| Kai Cenat GTA 6 | 8 | 11.934 | 6.577 | – |
+| Kai Cenat GTA 6 | 8 | 11.935 | 6.577 | – |
 | TJR | 17 | 4.971 | 748 | 0 von 17 |
-| Warzone S1 | 6 | 1.484 | 253 | – |
+| Warzone S1 | 6 | 1.485 | 253 | – |
 | MW4 DMZ | 3 | 783 | 278 | – |
 | JasonTheWeen | 1 | 849 | 849 | – |
 | SEGA Virtua Fighter | 3 | 757 | 257 | – |
