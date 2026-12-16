@@ -1,7 +1,7 @@
 {
- "at": "2026-12-16T04:54:54+00:00",
+ "at": "2026-12-16T20:05:02+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 429",
+  "reddit r/LivestreamFail: HTTP 404",
   "reddit r/GTA6: HTTP 404",
   "reddit r/GTA: HTTP 404"
  ],
@@ -9,142 +9,93 @@
   {
    "src": "kick",
    "area": "irl",
-   "channel": "jlexis",
-   "title": "Los nenes😍✨",
-   "views": 27062,
-   "per_h": 1006,
-   "dur": 143,
-   "age_h": 26.9,
-   "category": "IRL",
-   "page": "https://kick.com/jlexis/clips/clip_01M9VPY5RXB7F3540JA0EKB06Y",
-   "video": "https://clips.kick.com/clips/67/clip_01M9VPY5RXB7F3540JA0EKB06Y/master.m3u8",
-   "mature": false,
-   "id": "k:clip_01M9VPY5RXB7F3540JA0EKB06Y",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "la_cukiss",
-   "title": "dsa",
-   "views": 24404,
-   "per_h": 968,
-   "dur": 30,
-   "age_h": 25.2,
-   "category": "Just Chatting",
-   "page": "https://kick.com/la_cukiss/clips/clip_01M9VWVAMW4HBABFAYCY3SDJV3",
-   "video": "https://clips.kick.com/clips/cb/clip_01M9VWVAMW4HBABFAYCY3SDJV3/playlist.m3u8",
-   "mature": false,
-   "id": "k:clip_01M9VWVAMW4HBABFAYCY3SDJV3",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "destiny",
-   "title": "qzvrtoplk",
-   "views": 23431,
-   "per_h": 834,
-   "dur": 50,
-   "age_h": 28.1,
-   "category": "Just Chatting",
-   "page": "https://kick.com/destiny/clips/clip_01M9VJNWQ5FJMCA55XKP58RNZ9",
-   "video": "https://clips.kick.com/clips/af/clip_01M9VJNWQ5FJMCA55XKP58RNZ9/master.m3u8",
-   "mature": false,
-   "id": "k:clip_01M9VJNWQ5FJMCA55XKP58RNZ9",
-   "new": false
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "missbombastic",
-   "title": "that was cool",
-   "views": 6924,
-   "per_h": 285,
-   "dur": 30,
-   "age_h": 24.3,
-   "category": "Grand Theft Auto V (GTA)",
-   "page": "https://kick.com/missbombastic/clips/clip_01M9VZKQ5VRGTSVJ19RPEZWBZB",
-   "video": "https://clips.kick.com/clips/b9/clip_01M9VZKQ5VRGTSVJ19RPEZWBZB/master.m3u8",
-   "mature": false,
-   "id": "k:clip_01M9VZKQ5VRGTSVJ19RPEZWBZB",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
-   "channel": "la_cukiss",
-   "title": "Hola cukisss❤️❤️❤️",
-   "views": 5344,
-   "per_h": 214,
-   "dur": 30,
-   "age_h": 25.0,
-   "category": "Just Chatting",
-   "page": "https://kick.com/la_cukiss/clips/clip_01M9VXD739YK72AJ3DPHYX30D0",
-   "video": "https://clips.kick.com/clips/25/clip_01M9VXD739YK72AJ3DPHYX30D0/playlist.m3u8",
-   "mature": false,
-   "id": "k:clip_01M9VXD739YK72AJ3DPHYX30D0",
-   "new": true
-  },
-  {
-   "src": "kick",
-   "area": "irl",
    "channel": "asmongold",
    "title": "pxhgwnzetu",
-   "views": 4476,
-   "per_h": 430,
+   "views": 5915,
+   "per_h": 231,
    "dur": 164,
-   "age_h": 10.4,
+   "age_h": 25.6,
    "category": "Just Chatting",
    "page": "https://kick.com/asmongold/clips/clip_01M9XFEYXG4PQXNGCYPF5MFPFK",
    "video": "https://clips.kick.com/clips/77/clip_01M9XFEYXG4PQXNGCYPF5MFPFK/master.m3u8",
    "mature": true,
    "id": "k:clip_01M9XFEYXG4PQXNGCYPF5MFPFK",
+   "new": false
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "buddha",
+   "title": "lang verdict",
+   "views": 2604,
+   "per_h": 107,
+   "dur": 58,
+   "age_h": 24.4,
+   "category": "Grand Theft Auto V (GTA)",
+   "page": "https://kick.com/buddha/clips/clip_01M9XKC6KQH4W66N134WR7BJDJ",
+   "video": "https://clips.kick.com/clips/6b/clip_01M9XKC6KQH4W66N134WR7BJDJ/master.m3u8",
+   "mature": false,
+   "id": "k:clip_01M9XKC6KQH4W66N134WR7BJDJ",
    "new": true
   },
   {
    "src": "kick",
    "area": "irl",
-   "channel": "jlexis",
-   "title": "anuel reaccion",
-   "views": 4435,
-   "per_h": 169,
-   "dur": 30,
-   "age_h": 26.2,
-   "category": "IRL",
-   "page": "https://kick.com/jlexis/clips/clip_01M9VS6B0V0FT6P0WZJKF0WWNE",
-   "video": "https://clips.kick.com/clips/9d/clip_01M9VS6B0V0FT6P0WZJKF0WWNE/master.m3u8",
-   "mature": false,
-   "id": "k:clip_01M9VS6B0V0FT6P0WZJKF0WWNE",
+   "channel": "herabtv1",
+   "title": "snow party x 2377",
+   "views": 2511,
+   "per_h": 89,
+   "dur": 59,
+   "age_h": 28.1,
+   "category": "Slots & Casino",
+   "page": "https://kick.com/herabtv1/clips/clip_01M9X6PV9P7Q4FFV9Z31DN2VVA",
+   "video": "https://clips.kick.com/clips/fd/clip_01M9X6PV9P7Q4FFV9Z31DN2VVA/playlist.m3u8",
+   "mature": true,
+   "id": "k:clip_01M9X6PV9P7Q4FFV9Z31DN2VVA",
    "new": true
   },
   {
    "src": "kick",
    "area": "irl",
-   "channel": "selenareyezz",
-   "title": "SON FELICES JUNTOOOOOOOOOS💗",
-   "views": 3304,
-   "per_h": 129,
-   "dur": 30,
-   "age_h": 25.7,
-   "category": "Just Chatting",
-   "page": "https://kick.com/selenareyezz/clips/clip_01M9VTSW8GKXAGQ9BJMHZY1H65",
-   "video": "https://clips.kick.com/clips/a8/clip_01M9VTSW8GKXAGQ9BJMHZY1H65/playlist.m3u8",
+   "channel": "buddha",
+   "title": "Classic Lang Getaway",
+   "views": 2389,
+   "per_h": 108,
+   "dur": 34,
+   "age_h": 22.1,
+   "category": "Grand Theft Auto V (GTA)",
+   "page": "https://kick.com/buddha/clips/clip_01M9XVCR5N6FTBFVA8W69S3D5P",
+   "video": "https://clips.kick.com/clips/bb/clip_01M9XVCR5N6FTBFVA8W69S3D5P/master.m3u8",
    "mature": false,
-   "id": "k:clip_01M9VTSW8GKXAGQ9BJMHZY1H65",
+   "id": "k:clip_01M9XVCR5N6FTBFVA8W69S3D5P",
+   "new": true
+  },
+  {
+   "src": "kick",
+   "area": "irl",
+   "channel": "xenathewitch",
+   "title": "STRIP CLUB fun",
+   "views": 2011,
+   "per_h": 56,
+   "dur": 180,
+   "age_h": 35.6,
+   "category": "Grand Theft Auto VI (GTA)",
+   "page": "https://kick.com/xenathewitch/clips/clip_01M9WD784M5BNKXH8HC9Q6FQ7T",
+   "video": "https://clips.kick.com/clips/8a/clip_01M9WD784M5BNKXH8HC9Q6FQ7T/master.m3u8",
+   "mature": true,
+   "id": "k:clip_01M9WD784M5BNKXH8HC9Q6FQ7T",
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "PC Gamer",
-   "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
-   "page": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-   "age_h": 8.6,
-   "id": "n:epic-games-exec-says-gta-6-style-games-are-not-out-of-the-re",
+   "site": "Kotaku",
+   "title": "24 Advanced GTA 6 Tips You Probably Didn’t Know About",
+   "page": "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942",
+   "age_h": 2.1,
+   "id": "n:24-advanced-gta-6-tips-you-probably-didn-t-know-about",
    "sites": [
-    "PC Gamer",
-    "Eurogamer"
+    "Kotaku"
    ],
    "new": true
   },
@@ -152,12 +103,24 @@
    "src": "news",
    "area": "gaming",
    "site": "IGN",
-   "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
-   "page": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
-   "age_h": 9.2,
-   "id": "n:avenged-sevenfold-frontman-responds-after-slayer-s-kerry-kin",
+   "title": "GTA V Is $9.99 Today Only in Best Buy’s 12 Days of Gaming Sale",
+   "page": "https://www.ign.com/articles/gta-v-is-on-sale-today-only-in-best-buys-12-days-of-gaming-sale",
+   "age_h": 2.7,
+   "id": "n:gta-v-is-9-99-today-only-in-best-buy-s-12-days-of-gaming-sal",
    "sites": [
-    "IGN",
+    "IGN"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "PC Gamer",
+   "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
+   "age_h": 3.6,
+   "id": "n:during-the-avengers-doomsday-press-tour-anthony-mackie-revea",
+   "sites": [
     "PC Gamer"
    ],
    "new": true
@@ -165,26 +128,65 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "Rockstar Paid Avenged Sevenfold To Be In GTA VI, But Where Are They?",
+   "page": "https://rockstarintel.com/rockstar-paid-avenged-sevenfold-to-be-in-gta-vi-but-where-are-they/",
+   "age_h": 3.8,
+   "id": "n:rockstar-paid-avenged-sevenfold-to-be-in-gta-vi-but-where-ar",
+   "sites": [
+    "RockstarINTEL"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "GameSpot",
-   "title": "GTA 6 Gets A $10 Discount On PS5",
-   "page": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
+   "title": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It’s Carnage",
+   "page": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
+   "age_h": 3.8,
+   "id": "n:people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "GTA VI Brings Back Vice City’s Legendary Cuban Hermes",
+   "page": "https://rockstarintel.com/gta-vi-brings-back-vice-citys-legendary-cuban-hermes/",
+   "age_h": 3.9,
+   "id": "n:gta-vi-brings-back-vice-city-s-legendary-cuban-hermes",
+   "sites": [
+    "RockstarINTEL"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Eurogamer",
+   "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
+   "page": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
+   "age_h": 7.2,
+   "id": "n:grand-theft-auto-6-is-no-mockery-of-weird-florida-it-s-a-lov",
+   "sites": [
+    "Eurogamer"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Eurogamer",
+   "title": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
+   "page": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
    "age_h": 8.4,
-   "id": "n:gta-6-gets-a-10-discount-on-ps5",
+   "id": "n:between-the-record-breaking-launch-of-gta-6-and-a-renewed-lo",
    "sites": [
-    "GameSpot"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Kotaku",
-   "title": "Trying To Get To The Bottom Of One Of GTA 6′s Most Debated Features",
-   "page": "https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336",
-   "age_h": 11.4,
-   "id": "n:trying-to-get-to-the-bottom-of-one-of-gta-6-s-most-debated-f",
-   "sites": [
-    "Kotaku"
+    "Eurogamer"
    ],
    "new": true
   },
@@ -192,10 +194,10 @@
    "src": "news",
    "area": "gaming",
    "site": "VGC",
-   "title": "GTA 6: Biker Hideout safe code location",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-biker-hideout-safe-code-location/",
-   "age_h": 11.5,
-   "id": "n:gta-6-biker-hideout-safe-code-location",
+   "title": "GTA 6: Full Vice City retro easter egg walkthrough, all rewards",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+   "age_h": 8.6,
+   "id": "n:gta-6-full-vice-city-retro-easter-egg-walkthrough-all-reward",
    "sites": [
     "VGC"
    ],
@@ -205,64 +207,12 @@
    "src": "news",
    "area": "gaming",
    "site": "VGC",
-   "title": "GTA 6: How to whistle in Grand Theft Auto 6",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-how-to-whistle-grand-theft-auto/",
-   "age_h": 11.5,
-   "id": "n:gta-6-how-to-whistle-in-grand-theft-auto-6",
+   "title": "GTA 6 Chapter 2 Mission List: Every Mission in Order & Point Of No Return",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/",
+   "age_h": 9.1,
+   "id": "n:gta-6-chapter-2-mission-list-every-mission-in-order-point-of",
    "sites": [
     "VGC"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "All GTA 6 Endings Explained & How to Get The Best Ending",
-   "page": "https://insider-gaming.com/all-gta-6-endings-explained-how-to-get-best-ending/",
-   "age_h": 11.5,
-   "id": "n:all-gta-6-endings-explained-how-to-get-the-best-ending",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Best Early Locations For Easy Cash in GTA 6—Fast Money-Making, Explained",
-   "page": "https://insider-gaming.com/gta-6-early-game-locations-make-money/",
-   "age_h": 11.8,
-   "id": "n:best-early-locations-for-easy-cash-in-gta-6-fast-money-makin",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Kotaku",
-   "title": "In Grand Theft Auto 6, Being A Gross Little Freak Is More Effective Than Being Violent",
-   "page": "https://kotaku.com/grand-theft-auto-6-hunting-deer-manure-poop-bank-robbery-heist-2001009360",
-   "age_h": 12.4,
-   "id": "n:in-grand-theft-auto-6-being-a-gross-little-freak-is-more-eff",
-   "sites": [
-    "Kotaku"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "GameSpot",
-   "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
-   "page": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/",
-   "age_h": 13.1,
-   "id": "n:gta-6-s-crudest-achievement-is-getting-xbox-players-banned",
-   "sites": [
-    "GameSpot"
    ],
    "new": true
   }
