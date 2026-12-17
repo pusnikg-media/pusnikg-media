@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T11:18:19+00:00",
+ "at": "2026-12-17T20:00:22+00:00",
  "errors": [
   "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
@@ -9,53 +9,27 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "How to Find the Cuban Hermes from Vice City in GTA 6",
-   "page": "https://insider-gaming.com/how-to-find-cuban-hermes-gta-6/",
-   "age_h": 12.1,
-   "id": "n:how-to-find-the-cuban-hermes-from-vice-city-in-gta-6",
+   "site": "Eurogamer",
+   "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+   "page": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+   "age_h": 6.0,
+   "id": "n:surprising-no-one-gta-6-had-the-biggest-video-game-launch-in",
    "sites": [
-    "Insider Gaming",
-    "RockstarINTEL"
+    "Eurogamer",
+    "Kotaku"
    ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Someone Has Completed GTA 6 in a 22-Hour Speedrun",
-   "page": "https://insider-gaming.com/gta-6-speedrun-under-24-hours/",
-   "age_h": 0.1,
-   "id": "n:someone-has-completed-gta-6-in-a-22-hour-speedrun",
+   "site": "PC Gamer",
+   "title": "The first 10 GTA 6 mods we want when it comes to PC",
+   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
+   "age_h": 0.5,
+   "id": "n:the-first-10-gta-6-mods-we-want-when-it-comes-to-pc",
    "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "GTA 6’s NSFW Real Dimez Song Is Out Now, and The ‘True’ Lyrics Are Confirmed",
-   "page": "https://insider-gaming.com/gta-6-nsfw-real-dimez-song-out-now-true-lyrics-confirmed/",
-   "age_h": 0.4,
-   "id": "n:gta-6-s-nsfw-real-dimez-song-is-out-now-and-the-true-lyrics-",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "How To Get The GTA Online LS Pounders License Plate This Week",
-   "page": "https://rockstarintel.com/how-to-get-the-rare-gta-online-ls-pounders-license-plate-this-week-december/",
-   "age_h": 2.2,
-   "id": "n:how-to-get-the-gta-online-ls-pounders-license-plate-this-wee",
-   "sites": [
-    "RockstarINTEL"
+    "PC Gamer"
    ],
    "new": true
   },
@@ -63,10 +37,10 @@
    "src": "news",
    "area": "gaming",
    "site": "Polygon",
-   "title": "Tattoo parlor locations and options in GTA 6",
-   "page": "https://www.polygon.com/gta-6-tattoo-parlor-locations-options/",
-   "age_h": 12.7,
-   "id": "n:tattoo-parlor-locations-and-options-in-gta-6",
+   "title": "GTA 6 Mod Adds Number One Fan Request That May Never Officially Happen",
+   "page": "https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc/",
+   "age_h": 1.2,
+   "id": "n:gta-6-mod-adds-number-one-fan-request-that-may-never-officia",
    "sites": [
     "Polygon"
    ],
@@ -75,13 +49,78 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "GTA Online Event Week: Christmas Weekly Update (December 17th-22nd)",
-   "page": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-17th-22nd/",
-   "age_h": 13.4,
-   "id": "n:gta-online-event-week-christmas-weekly-update-december-17th-",
+   "site": "Polygon",
+   "title": "Should Lucia accept the steroids during 'Making Gainz' in GTA 6?",
+   "page": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/",
+   "age_h": 1.4,
+   "id": "n:should-lucia-accept-the-steroids-during-making-gainz-in-gta-",
    "sites": [
-    "RockstarINTEL"
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "IGN",
+   "title": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
+   "page": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
+   "age_h": 3.0,
+   "id": "n:gta-6-trading-cards-are-arriving-december-18-with-limited-st",
+   "sites": [
+    "IGN"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "GameSpot",
+   "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
+   "page": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+   "age_h": 3.4,
+   "id": "n:china-s-gta-6-ban-expands-after-taiwan-flag-controversy",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
+   "page": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
+   "age_h": 3.6,
+   "id": "n:all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "GameSpot",
+   "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
+   "page": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
+   "age_h": 3.7,
+   "id": "n:witcher-4-dev-in-awe-of-gta-6-won-t-try-to-replicate-it",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "VGC",
+   "title": "GTA 6: Secret fishing lure, Candy Fish location",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/",
+   "age_h": 3.8,
+   "id": "n:gta-6-secret-fishing-lure-candy-fish-location",
+   "sites": [
+    "VGC"
    ],
    "new": true
   },
@@ -89,53 +128,14 @@
    "src": "news",
    "area": "gaming",
    "site": "Kotaku",
-   "title": "24 Advanced GTA 6 Tips You Probably Didn’t Know About",
-   "page": "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942",
-   "age_h": 17.3,
-   "id": "n:24-advanced-gta-6-tips-you-probably-didn-t-know-about",
+   "title": "Watching People React To Grand Theft Auto 6’s Ending Is The Best",
+   "page": "https://kotaku.com/grand-theft-auto-6-good-ending-reaction-jason-lucia-2001010327",
+   "age_h": 4.0,
+   "id": "n:watching-people-react-to-grand-theft-auto-6-s-ending-is-the-",
    "sites": [
     "Kotaku"
    ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "PC Gamer",
-   "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
-   "age_h": 18.8,
-   "id": "n:during-the-avengers-doomsday-press-tour-anthony-mackie-revea",
-   "sites": [
-    "PC Gamer"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "Rockstar Paid Avenged Sevenfold To Be In GTA VI, But Where Are They?",
-   "page": "https://rockstarintel.com/rockstar-paid-avenged-sevenfold-to-be-in-gta-vi-but-where-are-they/",
-   "age_h": 19.0,
-   "id": "n:rockstar-paid-avenged-sevenfold-to-be-in-gta-vi-but-where-ar",
-   "sites": [
-    "RockstarINTEL"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "GameSpot",
-   "title": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It’s Carnage",
-   "page": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
-   "age_h": 19.1,
-   "id": "n:people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-",
-   "sites": [
-    "GameSpot"
-   ],
-   "new": false
+   "new": true
   }
  ]
 }
