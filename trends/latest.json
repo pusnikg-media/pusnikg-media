@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T20:00:22+00:00",
+ "at": "2026-12-18T10:50:14+00:00",
  "errors": [
   "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
@@ -12,11 +12,89 @@
    "site": "Eurogamer",
    "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
    "page": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-   "age_h": 6.0,
+   "age_h": 20.8,
    "id": "n:surprising-no-one-gta-6-had-the-biggest-video-game-launch-in",
    "sites": [
     "Eurogamer",
     "Kotaku"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "GTA VI Breaks All-Time Sales Records and Surges Console Sales",
+   "page": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/",
+   "age_h": 0.1,
+   "id": "n:gta-vi-breaks-all-time-sales-records-and-surges-console-sale",
+   "sites": [
+    "RockstarINTEL"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "Official GTA VI Collectible Figures Are Coming From Sideshow and Rockstar",
+   "page": "https://rockstarintel.com/official-gta-vi-collectible-figures-are-coming-from-sideshow-and-rockstar/",
+   "age_h": 0.9,
+   "id": "n:official-gta-vi-collectible-figures-are-coming-from-sideshow",
+   "sites": [
+    "RockstarINTEL"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "IGN",
+   "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+   "page": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
+   "age_h": 1.6,
+   "id": "n:gta-6-exploit-lets-you-permanently-register-a-tank-or-any-ot",
+   "sites": [
+    "IGN"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "Dwayne Johnson Would ‘Run Towards’ a GTA Movie Role",
+   "page": "https://insider-gaming.com/dwayne-johnson-would-run-towards-a-gta-movie-role/",
+   "age_h": 11.7,
+   "id": "n:dwayne-johnson-would-run-towards-a-gta-movie-role",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "IGN",
+   "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
+   "page": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
+   "age_h": 12.6,
+   "id": "n:rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-",
+   "sites": [
+    "IGN"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "Best GTA 6 Mods on PS5, XBOX & PC",
+   "page": "https://insider-gaming.com/best-gta-6-mods/",
+   "age_h": 12.9,
+   "id": "n:best-gta-6-mods-on-ps5-xbox-pc",
+   "sites": [
+    "Insider Gaming"
    ],
    "new": true
   },
@@ -26,51 +104,12 @@
    "site": "PC Gamer",
    "title": "The first 10 GTA 6 mods we want when it comes to PC",
    "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
-   "age_h": 0.5,
+   "age_h": 15.4,
    "id": "n:the-first-10-gta-6-mods-we-want-when-it-comes-to-pc",
    "sites": [
     "PC Gamer"
    ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Polygon",
-   "title": "GTA 6 Mod Adds Number One Fan Request That May Never Officially Happen",
-   "page": "https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc/",
-   "age_h": 1.2,
-   "id": "n:gta-6-mod-adds-number-one-fan-request-that-may-never-officia",
-   "sites": [
-    "Polygon"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Polygon",
-   "title": "Should Lucia accept the steroids during 'Making Gainz' in GTA 6?",
-   "page": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/",
-   "age_h": 1.4,
-   "id": "n:should-lucia-accept-the-steroids-during-making-gainz-in-gta-",
-   "sites": [
-    "Polygon"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store",
-   "page": "https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy",
-   "age_h": 3.0,
-   "id": "n:gta-6-trading-cards-are-arriving-december-18-with-limited-st",
-   "sites": [
-    "IGN"
-   ],
-   "new": true
+   "new": false
   },
   {
    "src": "news",
@@ -78,25 +117,12 @@
    "site": "GameSpot",
    "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
    "page": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
-   "age_h": 3.4,
+   "age_h": 18.2,
    "id": "n:china-s-gta-6-ban-expands-after-taiwan-flag-controversy",
    "sites": [
     "GameSpot"
    ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
-   "page": "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
-   "age_h": 3.6,
-   "id": "n:all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
+   "new": false
   },
   {
    "src": "news",
@@ -104,38 +130,12 @@
    "site": "GameSpot",
    "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
    "page": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
-   "age_h": 3.7,
+   "age_h": 18.5,
    "id": "n:witcher-4-dev-in-awe-of-gta-6-won-t-try-to-replicate-it",
    "sites": [
     "GameSpot"
    ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6: Secret fishing lure, Candy Fish location",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/",
-   "age_h": 3.8,
-   "id": "n:gta-6-secret-fishing-lure-candy-fish-location",
-   "sites": [
-    "VGC"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Kotaku",
-   "title": "Watching People React To Grand Theft Auto 6’s Ending Is The Best",
-   "page": "https://kotaku.com/grand-theft-auto-6-good-ending-reaction-jason-lucia-2001010327",
-   "age_h": 4.0,
-   "id": "n:watching-people-react-to-grand-theft-auto-6-s-ending-is-the-",
-   "sites": [
-    "Kotaku"
-   ],
-   "new": true
+   "new": false
   }
  ]
 }

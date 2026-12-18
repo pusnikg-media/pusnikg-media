@@ -1,20 +1,20 @@
-# Trendscout – 17.12.2026 20:00 UTC
+# Trendscout – 18.12.2026 10:50 UTC
 
 Automatisch gesammelt (Reddit, Kick, YouTube-Feeds, Gaming-News), ohne Login/Credits. NEW = beim letzten Lauf noch nicht dabei.
 
 ## GTA-6-News (letzte 30 h, Gaming-Newsseiten)
 Mehrere Quellen = große Geschichte. Für Shorts nur Fakten verwenden, die im verlinkten Artikel stehen; Leaks/Gerüchte als solche benennen.
 
-- NEW [2 Quellen] Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the … – Eurogamer, Kotaku, vor 6 h → https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report
-- NEW The first 10 GTA 6 mods we want when it comes to PC – PC Gamer, vor 0 h → https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/
-- NEW GTA 6 Mod Adds Number One Fan Request That May Never Officially Happen – Polygon, vor 1 h → https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc/
-- NEW Should Lucia accept the steroids during 'Making Gainz' in GTA 6? – Polygon, vor 1 h → https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/
-- NEW GTA 6 Trading Cards Are Arriving December 18, With Limited Stock at IGN Store – IGN, vor 3 h → https://www.ign.com/articles/grand-theft-auto-6-panini-trading-cards-where-to-buy
-- NEW China’s GTA 6 Ban Expands After Taiwan Flag Controversy – GameSpot, vor 3 h → https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/
-- NEW All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes – Insider Gaming, vor 4 h → https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/
-- NEW Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It – GameSpot, vor 4 h → https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/
-- NEW GTA 6: Secret fishing lure, Candy Fish location – VGC, vor 4 h → https://www.videogameschronicle.com/guide/gta-6-secret-fishing-lure-candy-fish-location/
-- NEW Watching People React To Grand Theft Auto 6’s Ending Is The Best – Kotaku, vor 4 h → https://kotaku.com/grand-theft-auto-6-good-ending-reaction-jason-lucia-2001010327
+- [2 Quellen] Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the … – Eurogamer, Kotaku, vor 21 h → https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report
+- NEW GTA VI Breaks All-Time Sales Records and Surges Console Sales – RockstarINTEL, vor 0 h → https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/
+- NEW Official GTA VI Collectible Figures Are Coming From Sideshow and Rockstar – RockstarINTEL, vor 1 h → https://rockstarintel.com/official-gta-vi-collectible-figures-are-coming-from-sideshow-and-rockstar/
+- NEW GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice – IGN, vor 2 h → https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit
+- NEW Dwayne Johnson Would ‘Run Towards’ a GTA Movie Role – Insider Gaming, vor 12 h → https://insider-gaming.com/dwayne-johnson-would-run-towards-a-gta-movie-role/
+- NEW Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open – IGN, vor 13 h → https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open
+- NEW Best GTA 6 Mods on PS5, XBOX & PC – Insider Gaming, vor 13 h → https://insider-gaming.com/best-gta-6-mods/
+- The first 10 GTA 6 mods we want when it comes to PC – PC Gamer, vor 15 h → https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/
+- China’s GTA 6 Ban Expands After Taiwan Flag Controversy – GameSpot, vor 18 h → https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/
+- Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It – GameSpot, vor 18 h → https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/
 
 ## Nicht erreichbar
 
