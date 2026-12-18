@@ -1,4 +1,4 @@
-# Zahlen – Stand 18.12.2026 12:26 (Europe/Berlin)
+# Zahlen – Stand 18.12.2026 21:36 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
@@ -33,7 +33,7 @@ Posts gezählt: 35 · Views gesamt: 12.262 · Zuwachs 24 h: 0
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 
 ## Pusnik G
-Posts gezählt: 55 · Views gesamt: 26.196 · Zuwachs 24 h: 2
+Posts gezählt: 55 · Views gesamt: 26.196 · Zuwachs 24 h: 0
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Posts gezählt: 55 · Views gesamt: 26.196 · Zuwachs 24 h: 2
 | 2026-11-23 | youtube | GTA 6 Map: Where Are You Going First? #shorts | 214 | 0 | 193 | 0 |  |
 | 2026-11-22 | tiktok | GTA 6 story or pure chaos, what are you doing fi | 217 | 0 | 216 | 0 |  |
 | 2026-11-22 | youtube | GTA 6: Story First or Chaos First? #shorts | 87 | 0 | 85 | 2 |  |
-| 2026-11-21 | tiktok | GTA 6 characters debate: Jason or Lucia, who's t | 222 | 1 | 217 | 5 |  |
+| 2026-11-21 | tiktok | GTA 6 characters debate: Jason or Lucia, who's t | 222 | 0 | 217 | 5 |  |
 | 2026-11-21 | youtube | GTA 6 Characters: Jason or Lucia? #shorts | 497 | 0 | 486 | 12 |  |
 | 2026-11-20 | tiktok | GTA 6 story tip: don't rush it, explore Leonida  | 253 | 0 | 243 | 8 |  |
 | 2026-11-20 | youtube | Don't Rush GTA 6. Here's Why #shorts | 368 | 0 | 356 | 3 |  |
