@@ -1,48 +1,113 @@
 {
- "at": "2026-12-18T10:50:14+00:00",
+ "at": "2026-12-18T20:04:00+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 429",
+  "reddit r/LivestreamFail: HTTP 404",
   "reddit r/GTA6: HTTP 404",
-  "reddit r/GTA: HTTP 429"
+  "reddit r/GTA: HTTP 404"
  ],
  "items": [
   {
    "src": "news",
    "area": "gaming",
-   "site": "Eurogamer",
-   "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-   "page": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-   "age_h": 20.8,
-   "id": "n:surprising-no-one-gta-6-had-the-biggest-video-game-launch-in",
+   "site": "Kotaku",
+   "title": "China’s Sudden GTA 6 Ban On Livestreaming Platforms Linked To In-Game Taiwanese Flag",
+   "page": "https://kotaku.com/gta6-grand-theft-auto-vi-china-taiwan-flag-streaming-video-ban-2001010698",
+   "age_h": 6.1,
+   "id": "n:china-s-sudden-gta-6-ban-on-livestreaming-platforms-linked-t",
    "sites": [
-    "Eurogamer",
+    "Kotaku",
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
+   "page": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+   "age_h": 1.6,
+   "id": "n:gta-6-s-unofficial-pc-ports-already-have-mods-adding-home-ow",
+   "sites": [
     "Kotaku"
    ],
-   "new": false
+   "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "GTA VI Breaks All-Time Sales Records and Surges Console Sales",
-   "page": "https://rockstarintel.com/gta-vi-breaks-all-time-sales-records-and-surges-console-sales/",
-   "age_h": 0.1,
-   "id": "n:gta-vi-breaks-all-time-sales-records-and-surges-console-sale",
+   "site": "GameSpot",
+   "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
+   "page": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
+   "age_h": 2.9,
+   "id": "n:gta-6-players-are-getting-very-serious-about-their-mafia-rol",
    "sites": [
-    "RockstarINTEL"
+    "GameSpot"
    ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "Official GTA VI Collectible Figures Are Coming From Sideshow and Rockstar",
-   "page": "https://rockstarintel.com/official-gta-vi-collectible-figures-are-coming-from-sideshow-and-rockstar/",
-   "age_h": 0.9,
-   "id": "n:official-gta-vi-collectible-figures-are-coming-from-sideshow",
+   "site": "Polygon",
+   "title": "GTA 6 Exploit Lets Players Register Tanks, Boats, and More",
+   "page": "https://www.polygon.com/gta-6-hidden-exploit-register-tanks-boats/",
+   "age_h": 3.1,
+   "id": "n:gta-6-exploit-lets-players-register-tanks-boats-and-more",
    "sites": [
-    "RockstarINTEL"
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Polygon",
+   "title": "GTA 6 standout vehicles and where to find them",
+   "page": "https://www.polygon.com/gta-6-standout-vehicles-all-locations-list-grand-theft-auto/",
+   "age_h": 3.2,
+   "id": "n:gta-6-standout-vehicles-and-where-to-find-them",
+   "sites": [
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "VGC",
+   "title": "GTA 6: Gallivanter Baller ST-D vehicle location",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/",
+   "age_h": 5.1,
+   "id": "n:gta-6-gallivanter-baller-st-d-vehicle-location",
+   "sites": [
+    "VGC"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "GameSpot",
+   "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
+   "page": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
+   "age_h": 5.2,
+   "id": "n:gta-5-saw-sales-surge-during-gta-6-launch-month",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "VGC",
+   "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
+   "page": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
+   "age_h": 5.6,
+   "id": "n:gta-6-all-1010-mural-locations-secret-mission-walkthrough",
+   "sites": [
+    "VGC"
    ],
    "new": true
   },
@@ -50,10 +115,10 @@
    "src": "news",
    "area": "gaming",
    "site": "IGN",
-   "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
-   "page": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
-   "age_h": 1.6,
-   "id": "n:gta-6-exploit-lets-you-permanently-register-a-tank-or-any-ot",
+   "title": "'Competition Keeps You Sharp' — IO Interactive CEO Reacts to GTA 6's Game Awards Sweep",
+   "page": "https://www.ign.com/articles/competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gta-6s-game-awards-sweep",
+   "age_h": 6.1,
+   "id": "n:-competition-keeps-you-sharp-io-interactive-ceo-reacts-to-gt",
    "sites": [
     "IGN"
    ],
@@ -62,80 +127,15 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Dwayne Johnson Would ‘Run Towards’ a GTA Movie Role",
-   "page": "https://insider-gaming.com/dwayne-johnson-would-run-towards-a-gta-movie-role/",
-   "age_h": 11.7,
-   "id": "n:dwayne-johnson-would-run-towards-a-gta-movie-role",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
-   "page": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
-   "age_h": 12.6,
-   "id": "n:rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-",
-   "sites": [
-    "IGN"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Best GTA 6 Mods on PS5, XBOX & PC",
-   "page": "https://insider-gaming.com/best-gta-6-mods/",
-   "age_h": 12.9,
-   "id": "n:best-gta-6-mods-on-ps5-xbox-pc",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "PC Gamer",
-   "title": "The first 10 GTA 6 mods we want when it comes to PC",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
-   "age_h": 15.4,
-   "id": "n:the-first-10-gta-6-mods-we-want-when-it-comes-to-pc",
-   "sites": [
-    "PC Gamer"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
    "site": "GameSpot",
-   "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
-   "page": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
-   "age_h": 18.2,
-   "id": "n:china-s-gta-6-ban-expands-after-taiwan-flag-controversy",
+   "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
+   "page": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
+   "age_h": 6.6,
+   "id": "n:nexus-mods-has-a-message-for-gta-6-s-eager-modding-community",
    "sites": [
     "GameSpot"
    ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "GameSpot",
-   "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
-   "page": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
-   "age_h": 18.5,
-   "id": "n:witcher-4-dev-in-awe-of-gta-6-won-t-try-to-replicate-it",
-   "sites": [
-    "GameSpot"
-   ],
-   "new": false
+   "new": true
   }
  ]
 }
