@@ -1,18 +1,31 @@
 {
- "at": "2026-12-19T19:19:47+00:00",
+ "at": "2026-12-19T22:34:22+00:00",
  "errors": [
   "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
-  "reddit r/GTA: HTTP 404"
+  "reddit r/GTA: HTTP 429"
  ],
  "items": [
   {
    "src": "news",
    "area": "gaming",
    "site": "Kotaku",
+   "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+   "page": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+   "age_h": 2.1,
+   "id": "n:newly-discovered-gta-6-glitch-lets-you-keep-and-customize-th",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
    "title": "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
    "page": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
-   "age_h": 20.3,
+   "age_h": 23.6,
    "id": "n:gta-6-s-rubber-banding-problem-has-ruined-racing-for-me",
    "sites": [
     "Kotaku"
@@ -25,7 +38,7 @@
    "site": "IGN",
    "title": "How to Play the Grand Theft Auto Games in Order",
    "page": "https://www.ign.com/articles/gta-games-in-order",
-   "age_h": 22.0,
+   "age_h": 25.3,
    "id": "n:how-to-play-the-grand-theft-auto-games-in-order",
    "sites": [
     "IGN"
@@ -38,7 +51,7 @@
    "site": "Kotaku",
    "title": "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
    "page": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
-   "age_h": 24.8,
+   "age_h": 28.1,
    "id": "n:gta-6-s-unofficial-pc-ports-already-have-mods-adding-home-ow",
    "sites": [
     "Kotaku"
@@ -51,75 +64,10 @@
    "site": "GameSpot",
    "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
    "page": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-   "age_h": 26.1,
+   "age_h": 29.4,
    "id": "n:gta-6-players-are-getting-very-serious-about-their-mafia-rol",
    "sites": [
     "GameSpot"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "GameSpot",
-   "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
-   "page": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
-   "age_h": 28.4,
-   "id": "n:gta-5-saw-sales-surge-during-gta-6-launch-month",
-   "sites": [
-    "GameSpot"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6: Gallivanter Baller ST-D vehicle location",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-gallivanter-baller-st-d-vehicle-location/",
-   "age_h": 28.4,
-   "id": "n:gta-6-gallivanter-baller-st-d-vehicle-location",
-   "sites": [
-    "VGC"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "GTA 6: All 1010 Mural locations, secret mission walkthrough",
-   "page": "https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough/",
-   "age_h": 28.8,
-   "id": "n:gta-6-all-1010-mural-locations-secret-mission-walkthrough",
-   "sites": [
-    "VGC"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "GameSpot",
-   "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
-   "page": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
-   "age_h": 29.9,
-   "id": "n:nexus-mods-has-a-message-for-gta-6-s-eager-modding-community",
-   "sites": [
-    "GameSpot"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "PC Gamer",
-   "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
-   "page": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-   "age_h": 29.9,
-   "id": "n:epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-g",
-   "sites": [
-    "PC Gamer"
    ],
    "new": false
   }
