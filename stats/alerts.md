@@ -1,6 +1,6 @@
-# Alarme – Stand 20.12.2026 17:17 (Europe/Berlin)
+# Alarme – Stand 20.12.2026 21:10 (Europe/Berlin)
 
-stand_utc: 2026-12-20T16:17:34Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2026-12-20T20:10:30Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
@@ -50,6 +50,8 @@ Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene P
 - Tages-Short vom 2026-12-18 fehlt auf tiktok (Pusnik G, erwartet 17:30–18:45 Uhr).
 - Tages-Short vom 2026-12-19 fehlt auf youtube (Pusnik G, erwartet 17:30–18:45 Uhr).
 - Tages-Short vom 2026-12-19 fehlt auf tiktok (Pusnik G, erwartet 17:30–18:45 Uhr).
+- Tages-Short vom 2026-12-20 fehlt auf youtube (Pusnik G, erwartet 17:30–18:45 Uhr).
+- Tages-Short vom 2026-12-20 fehlt auf tiktok (Pusnik G, erwartet 17:30–18:45 Uhr).
 
 ## Post nach 19:30
 - Pusnik G youtube um 19.11. 23:17 Uhr: „Kai Cenat's GTA 6 car tracker snitches to the cops“ – https://www.youtube.com/shorts/H8lGLGHgJSY
