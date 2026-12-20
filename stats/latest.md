@@ -1,4 +1,4 @@
-# Zahlen – Stand 20.12.2026 17:12 (Europe/Berlin)
+# Zahlen – Stand 20.12.2026 21:10 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
