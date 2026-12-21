@@ -1,7 +1,7 @@
 {
- "at": "2026-12-21T12:21:45+00:00",
+ "at": "2026-12-21T22:47:46+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 429",
+  "reddit r/LivestreamFail: HTTP 404",
   "reddit r/GTA6: HTTP 429",
   "reddit r/GTA: HTTP 429"
  ],
@@ -9,15 +9,120 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "GameSpot",
+   "title": "GTA 6 Has Given A “Spark To The Whole Industry” Of What’s Possible, BioShock Creator Says",
+   "page": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
+   "age_h": 8.2,
+   "id": "n:gta-6-has-given-a-spark-to-the-whole-industry-of-what-s-poss",
+   "sites": [
+    "GameSpot",
+    "PC Gamer"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Polygon",
+   "title": "La Cascara Motel safe code location in GTA 6",
+   "page": "https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location/",
+   "age_h": 0.7,
+   "id": "n:la-cascara-motel-safe-code-location-in-gta-6",
+   "sites": [
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "Hottest GTA 6 Characters—Which GTA 6 Characters Are The Sexiest?",
+   "page": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters/",
+   "age_h": 1.4,
+   "id": "n:hottest-gta-6-characters-which-gta-6-characters-are-the-sexi",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Polygon",
+   "title": "All Lombank Ocean Beach safe code locations in GTA 6",
+   "page": "https://www.polygon.com/gta-6-lombank-ocean-beach-safe-code-location-all/",
+   "age_h": 1.5,
+   "id": "n:all-lombank-ocean-beach-safe-code-locations-in-gta-6",
+   "sites": [
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "What is BOB RU in GTA 6? License Plate Bug, Explained",
+   "page": "https://insider-gaming.com/what-is-bob-ru-in-gta-6-license-plate-bug-explained/",
+   "age_h": 1.7,
+   "id": "n:what-is-bob-ru-in-gta-6-license-plate-bug-explained",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De-Loop, And Crash-Landed It Into The Sea",
+   "page": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-steal-plane-crash-emergent-play-2001011648",
+   "age_h": 5.8,
+   "id": "n:i-wanted-to-complain-about-gta-6-but-then-i-stole-a-747-did-",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "GameSpot",
+   "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
+   "page": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
+   "age_h": 6.6,
+   "id": "n:gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numb",
+   "sites": [
+    "GameSpot"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "VGC",
+   "title": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026",
+   "page": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
+   "age_h": 9.5,
+   "id": "n:this-is-why-grand-theft-auto-6-is-vgc-s-game-of-the-year-202",
+   "sites": [
+    "VGC"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "RockstarINTEL",
    "title": "New GTA Online Battle Royale Mode Made In FiveM",
    "page": "https://rockstarintel.com/new-gta-online-battle-royale-mode-made-in-fivem/",
-   "age_h": 1.7,
+   "age_h": 12.1,
    "id": "n:new-gta-online-battle-royale-mode-made-in-fivem",
    "sites": [
     "RockstarINTEL"
    ],
-   "new": true
+   "new": false
   },
   {
    "src": "news",
@@ -25,7 +130,7 @@
    "site": "PC Gamer",
    "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
    "page": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
-   "age_h": 15.7,
+   "age_h": 26.1,
    "id": "n:the-pearl-abyss-game-that-looks-like-a-creature-collecting-g",
    "sites": [
     "PC Gamer"
