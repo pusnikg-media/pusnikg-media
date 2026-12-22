@@ -1,7 +1,7 @@
 {
- "at": "2026-12-22T12:05:23+00:00",
+ "at": "2026-12-22T21:04:18+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
   "reddit r/GTA: HTTP 429"
  ],
@@ -12,36 +12,35 @@
    "site": "Eurogamer",
    "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
    "page": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
-   "age_h": 2.2,
+   "age_h": 11.1,
    "id": "n:where-are-you-in-gta-6-only-a-fraction-of-players-have-manag",
    "sites": [
     "Eurogamer",
     "GameSpot"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "GameSpot",
-   "title": "GTA 6 Has Given A “Spark To The Whole Industry” Of What’s Possible, BioShock Creator Says",
-   "page": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
-   "age_h": 21.5,
-   "id": "n:gta-6-has-given-a-spark-to-the-whole-industry-of-what-s-poss",
-   "sites": [
-    "GameSpot",
-    "PC Gamer"
    ],
    "new": false
   },
   {
    "src": "news",
    "area": "gaming",
+   "site": "Kotaku",
+   "title": "Let’s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6",
+   "page": "https://kotaku.com/lets-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-6-2001012296",
+   "age_h": 1.5,
+   "id": "n:let-s-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "Polygon",
-   "title": "GTA 6 Redeems the PS5's Most Neglected Hardware Three Years Later",
-   "page": "https://www.polygon.com/gta-6-performance-playstation-portal-streaming-cloud/",
-   "age_h": 0.1,
-   "id": "n:gta-6-redeems-the-ps5-s-most-neglected-hardware-three-years-",
+   "title": "Grand Theft Auto 6 Officially Expands With a Surprise New Release",
+   "page": "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/",
+   "age_h": 2.0,
+   "id": "n:grand-theft-auto-6-officially-expands-with-a-surprise-new-re",
    "sites": [
     "Polygon"
    ],
@@ -50,13 +49,52 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "IGN",
+   "title": "On the Heels of GTA 6, Fable Picked the Perfect Moment To Return",
+   "page": "https://www.ign.com/articles/on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-return",
+   "age_h": 3.1,
+   "id": "n:on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-ret",
+   "sites": [
+    "IGN"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "Kotaku",
-   "title": "Japanese Industry Figures Choose Ocarina Of Time Over GTA6 As Game Of The Year",
-   "page": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
-   "age_h": 1.1,
-   "id": "n:japanese-industry-figures-choose-ocarina-of-time-over-gta6-a",
+   "title": "The Best Games To Play After Finishing GTA 6",
+   "page": "https://kotaku.com/the-best-games-to-play-after-finishing-gta-6-2001012273",
+   "age_h": 3.5,
+   "id": "n:the-best-games-to-play-after-finishing-gta-6",
    "sites": [
     "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year",
+   "page": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
+   "age_h": 10.1,
+   "id": "n:japanese-industry-figures-choose-ocarina-of-time-over-gta-6-",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "IGN",
+   "title": "The GTA 6 Mapping Project Is Over, but for the People Behind It, the Work Has Only Just Begun",
+   "page": "https://www.ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun",
+   "age_h": 10.2,
+   "id": "n:the-gta-6-mapping-project-is-over-but-for-the-people-behind-",
+   "sites": [
+    "IGN"
    ],
    "new": true
   },
@@ -66,75 +104,10 @@
    "site": "VGC",
    "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
    "page": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
-   "age_h": 1.3,
+   "age_h": 10.3,
    "id": "n:the-gta-6-spoiler-interview-pt-2-rockstar-explains-gta-6-s-e",
    "sites": [
     "VGC"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Hottest GTA 6 Characters—Which GTA 6 Characters Are The Sexiest?",
-   "page": "https://insider-gaming.com/hottest-gta-6-characters-sexiest-characters/",
-   "age_h": 14.7,
-   "id": "n:hottest-gta-6-characters-which-gta-6-characters-are-the-sexi",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "What is BOB RU in GTA 6? License Plate Bug, Explained",
-   "page": "https://insider-gaming.com/what-is-bob-ru-in-gta-6-license-plate-bug-explained/",
-   "age_h": 14.9,
-   "id": "n:what-is-bob-ru-in-gta-6-license-plate-bug-explained",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Kotaku",
-   "title": "I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De-Loop, And Crash-Landed It Into The Sea",
-   "page": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-steal-plane-crash-emergent-play-2001011648",
-   "age_h": 19.1,
-   "id": "n:i-wanted-to-complain-about-gta-6-but-then-i-stole-a-747-did-",
-   "sites": [
-    "Kotaku"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "VGC",
-   "title": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026",
-   "page": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
-   "age_h": 22.8,
-   "id": "n:this-is-why-grand-theft-auto-6-is-vgc-s-game-of-the-year-202",
-   "sites": [
-    "VGC"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "New GTA Online Battle Royale Mode Made In FiveM",
-   "page": "https://rockstarintel.com/new-gta-online-battle-royale-mode-made-in-fivem/",
-   "age_h": 25.4,
-   "id": "n:new-gta-online-battle-royale-mode-made-in-fivem",
-   "sites": [
-    "RockstarINTEL"
    ],
    "new": false
   }
