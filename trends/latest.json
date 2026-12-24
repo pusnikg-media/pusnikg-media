@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T20:56:47+00:00",
+ "at": "2026-12-24T11:58:59+00:00",
  "errors": [
   "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
@@ -9,14 +9,15 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Polygon",
-   "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
-   "page": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
-   "age_h": 0.2,
-   "id": "n:gta-6-s-lucia-and-travis-scott-just-gave-fans-a-taste-of-a-g",
+   "site": "Kotaku",
+   "title": "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
+   "page": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+   "age_h": 14.1,
+   "id": "n:lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-c",
    "sites": [
-    "Polygon",
-    "RockstarINTEL"
+    "Kotaku",
+    "RockstarINTEL",
+    "IGN"
    ],
    "new": true
   },
@@ -24,10 +25,10 @@
    "src": "news",
    "area": "gaming",
    "site": "Polygon",
-   "title": "Four horses mystery walkthrough in GTA 6",
-   "page": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/",
-   "age_h": 1.6,
-   "id": "n:four-horses-mystery-walkthrough-in-gta-6",
+   "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
+   "page": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
+   "age_h": 11.0,
+   "id": "n:gta-6-s-most-unlikely-rival-didn-t-even-exist-when-it-challe",
    "sites": [
     "Polygon"
    ],
@@ -36,13 +37,13 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Polygon",
-   "title": "Which VIP guests should you pick during 'Headliners' in GTA 6?",
-   "page": "https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick/",
-   "age_h": 3.9,
-   "id": "n:which-vip-guests-should-you-pick-during-headliners-in-gta-6-",
+   "site": "IGN",
+   "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
+   "page": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
+   "age_h": 13.2,
+   "id": "n:5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doe",
    "sites": [
-    "Polygon"
+    "IGN"
    ],
    "new": true
   },
@@ -52,7 +53,7 @@
    "site": "RockstarINTEL",
    "title": "How To Get The Rare GTA Online Liberty City Plate This Week",
    "page": "https://rockstarintel.com/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-december-2026/",
-   "age_h": 10.4,
+   "age_h": 25.5,
    "id": "n:how-to-get-the-rare-gta-online-liberty-city-plate-this-week",
    "sites": [
     "RockstarINTEL"
@@ -65,36 +66,10 @@
    "site": "RockstarINTEL",
    "title": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
    "page": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
-   "age_h": 10.5,
+   "age_h": 25.6,
    "id": "n:gta-online-event-week-christmas-weekly-update-december-23rd-",
    "sites": [
     "RockstarINTEL"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "PC Gamer",
-   "title": "The 6 things we want most from GTA 6 Online",
-   "page": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
-   "age_h": 20.6,
-   "id": "n:the-6-things-we-want-most-from-gta-6-online",
-   "sites": [
-    "PC Gamer"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Kotaku",
-   "title": "Let’s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6",
-   "page": "https://kotaku.com/lets-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-6-2001012296",
-   "age_h": 25.4,
-   "id": "n:let-s-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-",
-   "sites": [
-    "Kotaku"
    ],
    "new": false
   }
