@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T11:58:59+00:00",
+ "at": "2026-12-24T20:53:54+00:00",
  "errors": [
   "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
@@ -12,25 +12,51 @@
    "site": "Kotaku",
    "title": "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
    "page": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
-   "age_h": 14.1,
+   "age_h": 23.1,
    "id": "n:lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-c",
    "sites": [
     "Kotaku",
     "RockstarINTEL",
     "IGN"
    ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "How To Register Advanced Tracker Cars in GTA 6—Keep Stolen Cars & Remove All Trackers",
+   "page": "https://insider-gaming.com/register-advanced-tracker-cars-gta-6/",
+   "age_h": 5.7,
+   "id": "n:how-to-register-advanced-tracker-cars-in-gta-6-keep-stolen-c",
+   "sites": [
+    "Insider Gaming"
+   ],
    "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "Polygon",
-   "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
-   "page": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
-   "age_h": 11.0,
-   "id": "n:gta-6-s-most-unlikely-rival-didn-t-even-exist-when-it-challe",
+   "site": "Insider Gaming",
+   "title": "All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Location",
+   "page": "https://insider-gaming.com/gta-6-permanent-stat-boost/",
+   "age_h": 6.2,
+   "id": "n:all-gta-6-permanent-stat-boosts-for-health-focus-stamina-eve",
    "sites": [
-    "Polygon"
+    "Insider Gaming"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "All Unreleased GTA VI Vehicles List Revealed",
+   "page": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/",
+   "age_h": 7.7,
+   "id": "n:all-unreleased-gta-vi-vehicles-list-revealed",
+   "sites": [
+    "RockstarINTEL"
    ],
    "new": true
   },
@@ -40,36 +66,10 @@
    "site": "IGN",
    "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
    "page": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
-   "age_h": 13.2,
+   "age_h": 22.1,
    "id": "n:5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doe",
    "sites": [
     "IGN"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "How To Get The Rare GTA Online Liberty City Plate This Week",
-   "page": "https://rockstarintel.com/how-to-get-the-rare-gta-online-liberty-city-plate-this-week-december-2026/",
-   "age_h": 25.5,
-   "id": "n:how-to-get-the-rare-gta-online-liberty-city-plate-this-week",
-   "sites": [
-    "RockstarINTEL"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "GTA Online Event Week: Christmas Weekly Update (December 23rd-29th)",
-   "page": "https://rockstarintel.com/gta-online-event-week-christmas-weekly-update-december-23rd-29th/",
-   "age_h": 25.6,
-   "id": "n:gta-online-event-week-christmas-weekly-update-december-23rd-",
-   "sites": [
-    "RockstarINTEL"
    ],
    "new": false
   }
