@@ -1,39 +1,39 @@
-# Zahlen – Stand 24.12.2026 13:35 (Europe/Berlin)
+# Zahlen – Stand 24.12.2026 22:20 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik IRL
-Posts gezählt: 35 · Views gesamt: 12.264 · Zuwachs 24 h: 1
+Posts gezählt: 35 · Views gesamt: 12.264 · Zuwachs 24 h: 5.874
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
-| 2026-12-05 | tiktok | She is DONE with the studio rules 😤 Was she righ | 717 | 0 | 717 | 1 | Streamhouse LA |
+| 2026-12-05 | tiktok | She is DONE with the studio rules 😤 Was she righ | 717 | 717 | 717 | 1 | Streamhouse LA |
 | 2026-12-05 | tiktok | K Shiday takes the Best Verse challenge 🏆 Did sh | 691 | 0 | 689 | 3 | Streamhouse LA |
 | 2026-12-04 | tiktok | Everyone in the house is convinced the $5K is th | 643 | 0 | 643 | 3 | Streamhouse LA |
 | 2026-12-04 | youtube | Who Followed Who FIRST On Instagram?! #shorts | 0 | 0 | 0 | 0 | Streamhouse LA |
-| 2026-12-04 | tiktok | Who followed who first?! The villa receipts just | 638 | 0 | 636 | 3 | Streamhouse LA |
+| 2026-12-04 | tiktok | Who followed who first?! The villa receipts just | 638 | 638 | 636 | 3 | Streamhouse LA |
 | 2026-12-03 | youtube | Noel: 5 Minutes To Write A Verse And ChatGPT Is  | 9 | 0 | 2 | 0 | Streamhouse LA |
-| 2026-12-03 | tiktok | Noel has five minutes to write a verse and ChatG | 698 | 0 | 696 | 7 | Streamhouse LA |
-| 2026-12-03 | tiktok | Noel spills what went down in the studio when DJ | 607 | 0 | 604 | 2 | Streamhouse LA |
+| 2026-12-03 | tiktok | Noel has five minutes to write a verse and ChatG | 698 | 698 | 696 | 7 | Streamhouse LA |
+| 2026-12-03 | tiktok | Noel spills what went down in the studio when DJ | 607 | 607 | 604 | 2 | Streamhouse LA |
 | 2026-12-03 | youtube | Noel Says DJ SkyHigh Baby Got PISSED Over One Ex | 5 | 0 | 0 | 0 | Streamhouse LA |
 | 2026-12-02 | tiktok | The best verse challenge had zero rules about ta | 623 | 0 | 622 | 4 | Streamhouse LA |
 | 2026-12-02 | youtube | When Your "Best Verse" Is A List Of Underwear Ne | 0 | 0 | 0 | 0 | Streamhouse LA |
-| 2026-12-02 | tiktok | "I'm not going to fight for a man, I'm going to  | 685 | 1 | 684 | 29 | Streamhouse LA |
+| 2026-12-02 | tiktok | "I'm not going to fight for a man, I'm going to  | 685 | 0 | 684 | 29 | Streamhouse LA |
 | 2026-12-02 | youtube | She'd Rather Fight For RESPECT Than Over A Man # | 0 | 0 | 0 | 0 | Streamhouse LA |
-| 2026-12-01 | tiktok | "Don't you hear my UK accent?!" 😭 Do you buy it? | 269 | 0 | – | 18 | Streamhouse LA |
+| 2026-12-01 | tiktok | "Don't you hear my UK accent?!" 😭 Do you buy it? | 269 | 269 | – | 18 | Streamhouse LA |
 | 2026-12-01 | youtube | "Don't You Hear My UK Accent?" #shorts | 2 | 0 | – | 0 | Streamhouse LA |
-| 2026-12-01 | tiktok | She can't decide if she's catching feelings or g | 856 | 0 | – | 8 | Streamhouse LA |
+| 2026-12-01 | tiktok | She can't decide if she's catching feelings or g | 856 | 856 | – | 8 | Streamhouse LA |
 | 2026-12-01 | youtube | JoJo's Pimp Skit Has Her Questioning Her CRUSH # | 0 | 0 | – | 0 | Streamhouse LA |
 | 2026-11-19 | youtube | TJR After 24 Hours Of Living Broke #shorts | 0 | 0 | 0 | 0 | TJR |
 | 2026-11-19 | tiktok | TJR's verdict after 24 hours of living broke: le | 693 | 0 | 692 | 9 | TJR |
 | 2026-11-19 | youtube | This Back Seat Is Insane 🤯 #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
-| 2026-11-19 | tiktok | TJR checks out the back seat of this SUV and it  | 650 | 0 | 650 | 4 | TJR |
+| 2026-11-19 | tiktok | TJR checks out the back seat of this SUV and it  | 650 | 650 | 650 | 4 | TJR |
 | 2026-11-18 | youtube | TJR: "Worst Day Of My Life" #shorts | 0 | 0 | 0 | 0 | TJR |
-| 2026-11-18 | tiktok | TJR after a few hours without his usual routine: | 748 | 0 | 748 | 4 | TJR |
+| 2026-11-18 | tiktok | TJR after a few hours without his usual routine: | 748 | 748 | 748 | 4 | TJR |
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 
 ## Pusnik G
-Posts gezählt: 55 · Views gesamt: 26.232 · Zuwachs 24 h: 3
+Posts gezählt: 55 · Views gesamt: 26.233 · Zuwachs 24 h: 3
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Posts gezählt: 55 · Views gesamt: 26.232 · Zuwachs 24 h: 3
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
 | Streamhouse LA | 17 | 6.443 | 856 | – |
-| Kai Cenat GTA 6 | 8 | 11.949 | 6.578 | – |
+| Kai Cenat GTA 6 | 8 | 11.950 | 6.578 | – |
 | TJR | 17 | 4.972 | 748 | 0 von 17 |
 | Warzone S1 | 6 | 1.486 | 254 | – |
 | MW4 DMZ | 3 | 783 | 278 | – |
