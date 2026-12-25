@@ -1,4 +1,4 @@
-# Zahlen – Stand 25.12.2026 13:21 (Europe/Berlin)
+# Zahlen – Stand 25.12.2026 22:22 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
@@ -33,7 +33,7 @@ Posts gezählt: 35 · Views gesamt: 12.265 · Zuwachs 24 h: 1
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 
 ## Pusnik G
-Posts gezählt: 55 · Views gesamt: 26.235 · Zuwachs 24 h: 3
+Posts gezählt: 55 · Views gesamt: 26.238 · Zuwachs 24 h: 5
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Posts gezählt: 55 · Views gesamt: 26.235 · Zuwachs 24 h: 3
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
 | Streamhouse LA | 17 | 6.444 | 856 | – |
-| Kai Cenat GTA 6 | 8 | 11.952 | 6.578 | – |
+| Kai Cenat GTA 6 | 8 | 11.955 | 6.578 | – |
 | TJR | 17 | 4.972 | 748 | 0 von 17 |
 | Warzone S1 | 6 | 1.486 | 254 | – |
 | MW4 DMZ | 3 | 783 | 278 | – |
