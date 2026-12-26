@@ -1,4 +1,4 @@
-# Zahlen – Stand 26.12.2026 12:46 (Europe/Berlin)
+# Zahlen – Stand 26.12.2026 21:11 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
@@ -33,7 +33,7 @@ Posts gezählt: 35 · Views gesamt: 12.267 · Zuwachs 24 h: 2
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 
 ## Pusnik G
-Posts gezählt: 55 · Views gesamt: 26.243 · Zuwachs 24 h: 8
+Posts gezählt: 55 · Views gesamt: 26.246 · Zuwachs 24 h: 8
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -66,9 +66,9 @@ Posts gezählt: 55 · Views gesamt: 26.243 · Zuwachs 24 h: 8
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
 | Streamhouse LA | 17 | 6.446 | 856 | – |
-| Kai Cenat GTA 6 | 8 | 11.960 | 6.578 | – |
+| Kai Cenat GTA 6 | 8 | 11.962 | 6.578 | – |
 | TJR | 17 | 4.972 | 748 | 0 von 17 |
-| Warzone S1 | 6 | 1.486 | 254 | – |
+| Warzone S1 | 6 | 1.487 | 255 | – |
 | MW4 DMZ | 3 | 783 | 278 | – |
 | JasonTheWeen | 1 | 849 | 849 | – |
 | SEGA Virtua Fighter | 3 | 757 | 257 | – |
