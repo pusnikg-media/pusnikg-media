@@ -1,23 +1,36 @@
 {
- "at": "2026-12-25T20:54:15+00:00",
+ "at": "2026-12-26T11:18:44+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 429",
-  "reddit r/GTA6: HTTP 404",
+  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/GTA6: HTTP 429",
   "reddit r/GTA: HTTP 429"
  ],
  "items": [
   {
    "src": "news",
    "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "Rockstar Trademarks GTA VI Online Launcher ‘SixM’",
+   "page": "https://rockstarintel.com/rockstar-trademarks-gta-vi-online-launcher-sixm/",
+   "age_h": 11.9,
+   "id": "n:rockstar-trademarks-gta-vi-online-launcher-sixm-",
+   "sites": [
+    "RockstarINTEL"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "Insider Gaming",
    "title": "All GTA 6 Chapters Ranked From Worst To Best",
    "page": "https://insider-gaming.com/gta-6-chapters-ranked/",
-   "age_h": 0.9,
+   "age_h": 15.3,
    "id": "n:all-gta-6-chapters-ranked-from-worst-to-best",
    "sites": [
     "Insider Gaming"
    ],
-   "new": true
+   "new": false
   },
   {
    "src": "news",
@@ -25,12 +38,12 @@
    "site": "Insider Gaming",
    "title": "Can Jason & Lucia Cheat On Each Other in GTA 6?",
    "page": "https://insider-gaming.com/jason-lucia-cheat-gta-6/",
-   "age_h": 4.9,
+   "age_h": 19.3,
    "id": "n:can-jason-lucia-cheat-on-each-other-in-gta-6-",
    "sites": [
     "Insider Gaming"
    ],
-   "new": true
+   "new": false
   },
   {
    "src": "news",
@@ -38,12 +51,12 @@
    "site": "Insider Gaming",
    "title": "Can You Make Mandy Naked in GTA 6? Romance & Relationship Details",
    "page": "https://insider-gaming.com/mandy-naked-gta-6/",
-   "age_h": 8.9,
+   "age_h": 23.3,
    "id": "n:can-you-make-mandy-naked-in-gta-6-romance-relationship-detai",
    "sites": [
     "Insider Gaming"
    ],
-   "new": true
+   "new": false
   }
  ]
 }
