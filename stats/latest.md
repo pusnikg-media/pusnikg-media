@@ -1,13 +1,13 @@
-# Zahlen – Stand 25.12.2026 22:22 (Europe/Berlin)
+# Zahlen – Stand 26.12.2026 12:46 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
 ## Pusnik IRL
-Posts gezählt: 35 · Views gesamt: 12.265 · Zuwachs 24 h: 1
+Posts gezählt: 35 · Views gesamt: 12.267 · Zuwachs 24 h: 2
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
-| 2026-12-05 | tiktok | She is DONE with the studio rules 😤 Was she righ | 717 | 0 | 717 | 1 | Streamhouse LA |
+| 2026-12-05 | tiktok | She is DONE with the studio rules 😤 Was she righ | 719 | 2 | 717 | 1 | Streamhouse LA |
 | 2026-12-05 | tiktok | K Shiday takes the Best Verse challenge 🏆 Did sh | 691 | 0 | 689 | 3 | Streamhouse LA |
 | 2026-12-04 | tiktok | Everyone in the house is convinced the $5K is th | 643 | 0 | 643 | 3 | Streamhouse LA |
 | 2026-12-04 | youtube | Who Followed Who FIRST On Instagram?! #shorts | 0 | 0 | 0 | 0 | Streamhouse LA |
@@ -18,7 +18,7 @@ Posts gezählt: 35 · Views gesamt: 12.265 · Zuwachs 24 h: 1
 | 2026-12-03 | youtube | Noel Says DJ SkyHigh Baby Got PISSED Over One Ex | 5 | 0 | 0 | 0 | Streamhouse LA |
 | 2026-12-02 | tiktok | The best verse challenge had zero rules about ta | 623 | 0 | 622 | 4 | Streamhouse LA |
 | 2026-12-02 | youtube | When Your "Best Verse" Is A List Of Underwear Ne | 0 | 0 | 0 | 0 | Streamhouse LA |
-| 2026-12-02 | tiktok | "I'm not going to fight for a man, I'm going to  | 686 | 1 | 684 | 29 | Streamhouse LA |
+| 2026-12-02 | tiktok | "I'm not going to fight for a man, I'm going to  | 686 | 0 | 684 | 29 | Streamhouse LA |
 | 2026-12-02 | youtube | She'd Rather Fight For RESPECT Than Over A Man # | 0 | 0 | 0 | 0 | Streamhouse LA |
 | 2026-12-01 | tiktok | "Don't you hear my UK accent?!" 😭 Do you buy it? | 269 | 0 | – | 18 | Streamhouse LA |
 | 2026-12-01 | youtube | "Don't You Hear My UK Accent?" #shorts | 2 | 0 | – | 0 | Streamhouse LA |
@@ -33,7 +33,7 @@ Posts gezählt: 35 · Views gesamt: 12.265 · Zuwachs 24 h: 1
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 
 ## Pusnik G
-Posts gezählt: 55 · Views gesamt: 26.238 · Zuwachs 24 h: 5
+Posts gezählt: 55 · Views gesamt: 26.243 · Zuwachs 24 h: 8
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -65,8 +65,8 @@ Posts gezählt: 55 · Views gesamt: 26.238 · Zuwachs 24 h: 5
 ## Kampagnen
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
-| Streamhouse LA | 17 | 6.444 | 856 | – |
-| Kai Cenat GTA 6 | 8 | 11.955 | 6.578 | – |
+| Streamhouse LA | 17 | 6.446 | 856 | – |
+| Kai Cenat GTA 6 | 8 | 11.960 | 6.578 | – |
 | TJR | 17 | 4.972 | 748 | 0 von 17 |
 | Warzone S1 | 6 | 1.486 | 254 | – |
 | MW4 DMZ | 3 | 783 | 278 | – |
