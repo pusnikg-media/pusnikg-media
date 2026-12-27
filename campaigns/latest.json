@@ -1,11 +1,10 @@
 {
- "at": "2026-12-26T20:58:58+00:00",
+ "at": "2026-12-27T11:54:33+00:00",
  "errors": [],
  "new": [
-  "16372325-26c7-4171-876b-d345899673f1",
-  "2950c5e8-e346-4494-9ebc-ed6665ff7b50",
-  "2be41f0c-cf33-49c8-bd49-e6e84e4d0cb4",
-  "de90f251-a49f-420d-af26-1da73ba09e8f"
+  "4cc2d971-d46b-4586-a96d-6d91ed221b55",
+  "69b7d88c-71c1-4331-829a-29b6c260fb13",
+  "d286059b-767b-4b53-a807-8a965c3b6fca"
  ],
  "items": [
   {
@@ -23,11 +22,11 @@
    "pool": false,
    "rate": 2.4,
    "rate_max": 2.4,
-   "spent": 9381.0,
-   "budget": 46167.0,
-   "clippers": 344,
+   "spent": 9600.0,
+   "budget": 46200.0,
+   "clippers": 353,
    "age": "3w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -56,8 +55,8 @@
    "files": 2,
    "hidden_rules": 2,
    "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 300.0,
-   "left": 36786.0,
+   "paid_24h": 400.0,
+   "left": 36600.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": true,
@@ -67,246 +66,6 @@
     "2 Regel(n) erst nach Beitritt sichtbar"
    ],
    "score": 15.8,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-12T20:54:02+00:00",
-   "id": "b069e7cb-f580-48b5-9a0c-87b9f74678a5",
-   "url": "https://contentrewards.com/c/campaigns/b069e7cb-f580-48b5-9a0c-87b9f74678a5",
-   "title": "Sad Baby X Nook Nooks Clipping",
-   "brand": "Clip Influence",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram"
-   ],
-   "pool": false,
-   "rate": 1.75,
-   "rate_max": 1.75,
-   "spent": 13300.0,
-   "budget": 20000.0,
-   "clippers": 75,
-   "age": "3w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "instagram": {
-     "rate": 1.75,
-     "min_payout": 1.75,
-     "max_payout": 500.0
-    },
-    "tiktok": {
-     "rate": 1.75,
-     "min_payout": 1.75,
-     "max_payout": 500.0
-    }
-   },
-   "description": "Sad Baby X Nook Nooks Clipping — Clip Influence campaign on Instagram, TikTok. Accepting clips. $1.75 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "3 weeks ago",
-   "category": "Entertainment",
-   "files": 3,
-   "detail_at": "2026-12-24T12:37:58+00:00",
-   "paid_24h": 2200.0,
-   "left": 6700.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (3 Dateien)"
-   ],
-   "score": 14.3,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-21T23:40:31+00:00",
-   "id": "20d56579-a0c2-46dd-96d3-3f68df810602",
-   "url": "https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602",
-   "title": "Modo Rips Clipping",
-   "brand": "Clip Farm",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 1.5,
-   "rate_max": 1.5,
-   "spent": 2900.0,
-   "budget": 120000.0,
-   "clippers": 186,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.5,
-     "min_payout": 2.25,
-     "max_payout": 350.0
-    },
-    "instagram": {
-     "rate": 1.5,
-     "min_payout": 2.25,
-     "max_payout": 350.0
-    },
-    "youtube": {
-     "rate": 1.5,
-     "min_payout": 3.0,
-     "max_payout": 350.0
-    }
-   },
-   "description": "Modo Rips Clipping — Clip Farm campaign on TikTok, Instagram, YouTube. Accepting clips. $1.50 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 week ago",
-   "category": "Entertainment",
-   "files": 1,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-25T12:24:13+00:00",
-   "paid_24h": 400.0,
-   "left": 117100.0,
-   "views_needed": 1500,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (1 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 14.0,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-21T23:40:31+00:00",
-   "id": "0920f245-8601-407a-8531-c1ecd26233de",
-   "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de",
-   "title": "Howard Lutnick Clipping",
-   "brand": "ClipUp Official",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 1.35,
-   "rate_max": 1.35,
-   "spent": 1600.0,
-   "budget": 7000.0,
-   "clippers": 25,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.35,
-     "up_to": true,
-     "min_payout": 2.7,
-     "max_payout": 400.0
-    },
-    "instagram": {
-     "rate": 1.35,
-     "min_payout": 2.7,
-     "max_payout": 400.0
-    },
-    "youtube": {
-     "rate": 1.35,
-     "up_to": true,
-     "min_payout": 2.7,
-     "max_payout": 400.0
-    }
-   },
-   "description": "Howard Lutnick Clipping — ClipUp Official campaign on TikTok, Instagram, YouTube. Accepting clips. Up to $1.35 per 1,000 views; varies by audience country.",
-   "status": "Accepting clips",
-   "launched": "6 days ago",
-   "category": "News & Politics",
-   "by_country": "TikTok YouTube North America Canada, United States $1.35/1K Other countries Not paid No country data Not paid",
-   "files": 1,
-   "detail_at": "2026-12-25T12:24:13+00:00",
-   "paid_24h": 775.0,
-   "left": 5400.0,
-   "views_needed": 2000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Bezahlung hängt vom Zuschauerland ab (TikTok YouTube North America Canada, United States $1.35/1K Other countries Not paid No co)",
-    "Material liegt bei (1 Dateien)"
-   ],
-   "score": 13.4,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-17T06:21:27+00:00",
-   "id": "acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b",
-   "url": "https://contentrewards.com/c/campaigns/acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b",
-   "title": "GLP-1 Animation Clipping • $3 CPM",
-   "brand": "CoreAge Rx",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube",
-    "x",
-    "facebook"
-   ],
-   "pool": false,
-   "rate": 3.0,
-   "rate_max": 3.0,
-   "spent": 4170.0,
-   "budget": 6250.0,
-   "clippers": 41,
-   "age": "3mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 3.0,
-     "min_payout": 3.0,
-     "max_payout": 300.0
-    },
-    "instagram": {
-     "rate": 3.0,
-     "min_payout": 3.0,
-     "max_payout": 300.0
-    },
-    "youtube": {
-     "rate": 3.0,
-     "min_payout": 3.0,
-     "max_payout": 300.0
-    },
-    "x": {
-     "rate": 3.0,
-     "min_payout": 3.0,
-     "max_payout": 300.0
-    },
-    "facebook": {
-     "rate": 3.0,
-     "min_payout": 3.0,
-     "max_payout": 300.0
-    }
-   },
-   "description": "CoreAge Rx campaign on TikTok, Instagram, YouTube, X, Facebook. Accepting clips. $3.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "3 months ago",
-   "category": "Weight Loss",
-   "files": 3,
-   "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 600.0,
-   "left": 2080.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (3 Dateien)"
-   ],
-   "score": 13.1,
    "joined": null,
    "gone": false
   },
@@ -325,11 +84,11 @@
    "pool": false,
    "rate": 2.0,
    "rate_max": 2.0,
-   "spent": 3600.0,
+   "spent": 5200.0,
    "budget": 22000.0,
-   "clippers": 134,
+   "clippers": 168,
    "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -358,8 +117,8 @@
    "files": 2,
    "hidden_rules": 2,
    "detail_at": "2026-12-26T11:47:35+00:00",
-   "paid_24h": 100.0,
-   "left": 18400.0,
+   "paid_24h": 1700.0,
+   "left": 16800.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": true,
@@ -368,16 +127,67 @@
     "Material liegt bei (2 Dateien)",
     "2 Regel(n) erst nach Beitritt sichtbar"
    ],
-   "score": 13.0,
+   "score": 15.0,
    "joined": null,
    "gone": false
   },
   {
    "first": "2026-12-12T20:54:02+00:00",
-   "id": "214bf1e1-be34-4cb0-be20-2fff2e2c9c35",
-   "url": "https://contentrewards.com/c/campaigns/214bf1e1-be34-4cb0-be20-2fff2e2c9c35",
-   "title": "NBA FRANCE",
-   "brand": "ClipHaus",
+   "id": "b069e7cb-f580-48b5-9a0c-87b9f74678a5",
+   "url": "https://contentrewards.com/c/campaigns/b069e7cb-f580-48b5-9a0c-87b9f74678a5",
+   "title": "Sad Baby X Nook Nooks Clipping",
+   "brand": "Clip Influence",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "pool": false,
+   "rate": 1.75,
+   "rate_max": 1.75,
+   "spent": 13300.0,
+   "budget": 20000.0,
+   "clippers": 76,
+   "age": "3w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "instagram": {
+     "rate": 1.75,
+     "min_payout": 1.75,
+     "max_payout": 500.0
+    },
+    "tiktok": {
+     "rate": 1.75,
+     "min_payout": 1.75,
+     "max_payout": 500.0
+    }
+   },
+   "description": "Sad Baby X Nook Nooks Clipping — Clip Influence campaign on Instagram, TikTok. Accepting clips. $1.75 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "3 weeks ago",
+   "category": "Entertainment",
+   "files": 3,
+   "detail_at": "2026-12-24T12:37:58+00:00",
+   "paid_24h": 300.0,
+   "left": 6700.0,
+   "views_needed": 1000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (3 Dateien)"
+   ],
+   "score": 14.3,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-21T23:40:31+00:00",
+   "id": "0920f245-8601-407a-8531-c1ecd26233de",
+   "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de",
+   "title": "Howard Lutnick Clipping",
+   "brand": "ClipUp Official",
    "verified": true,
    "platforms": [
     "tiktok",
@@ -385,47 +195,280 @@
     "youtube"
    ],
    "pool": false,
+   "rate": 1.35,
+   "rate_max": 1.35,
+   "spent": 2000.0,
+   "budget": 7000.0,
+   "clippers": 35,
+   "age": "1w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.35,
+     "up_to": true,
+     "min_payout": 2.7,
+     "max_payout": 400.0
+    },
+    "instagram": {
+     "rate": 1.35,
+     "min_payout": 2.7,
+     "max_payout": 400.0
+    },
+    "youtube": {
+     "rate": 1.35,
+     "up_to": true,
+     "min_payout": 2.7,
+     "max_payout": 400.0
+    }
+   },
+   "description": "Howard Lutnick Clipping — ClipUp Official campaign on TikTok, Instagram, YouTube. Accepting clips. Up to $1.35 per 1,000 views; varies by audience country.",
+   "status": "Accepting clips",
+   "launched": "6 days ago",
+   "category": "News & Politics",
+   "by_country": "TikTok YouTube North America Canada, United States $1.35/1K Other countries Not paid No country data Not paid",
+   "files": 1,
+   "detail_at": "2026-12-25T12:24:13+00:00",
+   "paid_24h": 500.0,
+   "left": 5000.0,
+   "views_needed": 2000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Bezahlung hängt vom Zuschauerland ab (TikTok YouTube North America Canada, United States $1.35/1K Other countries Not paid No co)",
+    "Material liegt bei (1 Dateien)"
+   ],
+   "score": 13.2,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-21T23:40:31+00:00",
+   "id": "20d56579-a0c2-46dd-96d3-3f68df810602",
+   "url": "https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602",
+   "title": "Modo Rips Clipping",
+   "brand": "Clip Farm",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 1.5,
+   "rate_max": 1.5,
+   "spent": 3000.0,
+   "budget": 120000.0,
+   "clippers": 192,
+   "age": "1w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.5,
+     "min_payout": 2.25,
+     "max_payout": 350.0
+    },
+    "instagram": {
+     "rate": 1.5,
+     "min_payout": 2.25,
+     "max_payout": 350.0
+    },
+    "youtube": {
+     "rate": 1.5,
+     "min_payout": 3.0,
+     "max_payout": 350.0
+    }
+   },
+   "description": "Modo Rips Clipping — Clip Farm campaign on TikTok, Instagram, YouTube. Accepting clips. $1.50 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 week ago",
+   "category": "Entertainment",
+   "files": 1,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-25T12:24:13+00:00",
+   "paid_24h": 200.0,
+   "left": 117000.0,
+   "views_needed": 1500,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (1 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 13.0,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-11-16T07:48:38+00:00",
+   "id": "188c3e39-7850-4896-94df-e7a5be0cfec3",
+   "url": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3",
+   "title": "BOXABL",
+   "brand": "Clip Farm",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "x",
+    "facebook"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 2.0,
+   "spent": 61100.0,
+   "budget": 145100.0,
+   "clippers": 1100,
+   "age": "5mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "youtube": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 500.0
+    },
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 500.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 500.0
+    },
+    "x": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 500.0
+    }
+   },
+   "description": "Boxabl Official Clipping — Clip Farm campaign on YouTube, TikTok, Instagram, X. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "5 months ago",
+   "category": "Business",
+   "files": 2,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-25T21:59:24+00:00",
+   "paid_24h": 9900.0,
+   "left": 84000.0,
+   "views_needed": 3000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (2 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 12.5,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-26T20:58:58+00:00",
+   "id": "2950c5e8-e346-4494-9ebc-ed6665ff7b50",
+   "url": "https://contentrewards.com/c/campaigns/2950c5e8-e346-4494-9ebc-ed6665ff7b50",
+   "title": "$10,000 o13 Sound Pool Campaign",
+   "brand": "ClippedIn",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "pool": false,
    "rate": 1.0,
    "rate_max": 1.0,
-   "spent": 4100.0,
+   "spent": 6700.0,
    "budget": 10000.0,
-   "clippers": 160,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "clippers": 29,
+   "age": "1w",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
      "rate": 1.0,
      "min_payout": 2.0,
-     "max_payout": 150.0
+     "max_payout": 200.0
     },
     "instagram": {
      "rate": 1.0,
      "min_payout": 2.0,
-     "max_payout": 150.0
-    },
-    "youtube": {
-     "rate": 1.0,
-     "min_payout": 2.0,
-     "max_payout": 150.0
+     "max_payout": 200.0
     }
    },
-   "description": "NBA FRANCE — ClipHaus campaign on TikTok, Instagram, YouTube. Accepting clips. $1.00 per 1,000 views.",
+   "description": "o13 Sound — ClippedIn campaign on TikTok. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 week ago",
+   "category": "Music",
+   "files": 2,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 300.0,
+   "left": 3300.0,
+   "views_needed": 2000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "Musik"
+   ],
+   "flags": [
+    "Material liegt bei (2 Dateien)"
+   ],
+   "score": 11.7,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-24T12:37:58+00:00",
+   "id": "749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
+   "url": "https://contentrewards.com/c/campaigns/749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
+   "title": "Fanvue Clipping Campaign [VIRAL]",
+   "brand": "Bounty",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "pool": false,
+   "rate": 1.5,
+   "rate_max": 1.5,
+   "spent": 996.0,
+   "budget": 12600.0,
+   "clippers": 59,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "instagram": {
+     "rate": 1.5,
+     "min_payout": 1.5,
+     "max_payout": 200.0
+    },
+    "tiktok": {
+     "rate": 1.5,
+     "min_payout": 1.5,
+     "max_payout": 200.0
+    }
+   },
+   "description": "Bounty campaign on Instagram, TikTok. Accepting clips. $1.50 per 1,000 views.",
    "status": "Accepting clips",
    "launched": "1 month ago",
-   "category": "Sports",
+   "category": "AI Tools",
    "files": 1,
-   "detail_at": "2026-12-26T11:47:35+00:00",
-   "paid_24h": 300.0,
-   "left": 5900.0,
-   "views_needed": 2000,
+   "detail_at": "2026-12-24T12:37:58+00:00",
+   "paid_24h": 41.0,
+   "left": 11604.0,
+   "views_needed": 1000,
    "account": "Sonstige",
    "ok": true,
    "why_not": [],
    "flags": [
     "Material liegt bei (1 Dateien)"
    ],
-   "score": 11.7,
+   "score": 11.4,
    "joined": null,
    "gone": false
   },
@@ -446,9 +489,9 @@
    "rate_max": 2.0,
    "spent": 7600.0,
    "budget": 12400.0,
-   "clippers": 114,
+   "clippers": 115,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -489,100 +532,71 @@
    "gone": false
   },
   {
-   "first": "2026-12-24T12:37:58+00:00",
-   "id": "749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
-   "url": "https://contentrewards.com/c/campaigns/749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
-   "title": "Fanvue Clipping Campaign [VIRAL]",
-   "brand": "Bounty",
-   "verified": true,
+   "first": "2026-11-17T06:21:27+00:00",
+   "id": "acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b",
+   "url": "https://contentrewards.com/c/campaigns/acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b",
+   "title": "GLP-1 Animation Clipping • $3 CPM",
+   "brand": "CoreAge Rx",
+   "verified": false,
    "platforms": [
     "tiktok",
-    "instagram"
+    "instagram",
+    "youtube",
+    "x",
+    "facebook"
    ],
    "pool": false,
-   "rate": 1.5,
-   "rate_max": 1.5,
-   "spent": 966.0,
-   "budget": 12600.0,
-   "clippers": 57,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "rate": 3.0,
+   "rate_max": 3.0,
+   "spent": 4200.0,
+   "budget": 6300.0,
+   "clippers": 41,
+   "age": "3mo",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
-    "instagram": {
-     "rate": 1.5,
-     "min_payout": 1.5,
-     "max_payout": 200.0
-    },
     "tiktok": {
-     "rate": 1.5,
-     "min_payout": 1.5,
-     "max_payout": 200.0
+     "rate": 3.0,
+     "min_payout": 3.0,
+     "max_payout": 300.0
+    },
+    "instagram": {
+     "rate": 3.0,
+     "min_payout": 3.0,
+     "max_payout": 300.0
+    },
+    "youtube": {
+     "rate": 3.0,
+     "min_payout": 3.0,
+     "max_payout": 300.0
+    },
+    "x": {
+     "rate": 3.0,
+     "min_payout": 3.0,
+     "max_payout": 300.0
+    },
+    "facebook": {
+     "rate": 3.0,
+     "min_payout": 3.0,
+     "max_payout": 300.0
     }
    },
-   "description": "Bounty campaign on Instagram, TikTok. Accepting clips. $1.50 per 1,000 views.",
+   "description": "CoreAge Rx campaign on TikTok, Instagram, YouTube, X, Facebook. Accepting clips. $3.00 per 1,000 views.",
    "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "AI Tools",
-   "files": 1,
-   "detail_at": "2026-12-24T12:37:58+00:00",
-   "paid_24h": 21.0,
-   "left": 11634.0,
+   "launched": "3 months ago",
+   "category": "Weight Loss",
+   "files": 3,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 100.0,
+   "left": 2100.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": true,
    "why_not": [],
    "flags": [
-    "Material liegt bei (1 Dateien)"
-   ],
-   "score": 11.2,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-25T12:24:13+00:00",
-   "id": "ca90f413-2a5a-4435-89c5-f7cdf6ba6cf9",
-   "url": "https://contentrewards.com/c/campaigns/ca90f413-2a5a-4435-89c5-f7cdf6ba6cf9",
-   "title": "أحمد القحطاني",
-   "brand": "Arabic Clipping",
-   "verified": true,
-   "platforms": [
-    "tiktok"
-   ],
-   "pool": false,
-   "rate": 0.5,
-   "rate_max": 0.5,
-   "spent": 11700.0,
-   "budget": 15000.0,
-   "clippers": 30,
-   "age": "3w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 0.5,
-     "min_payout": 2.0,
-     "max_payout": 50.0
-    }
-   },
-   "description": "أحمد القحطاني — Arabic Clipping campaign on TikTok. Accepting clips. $0.50 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "3 weeks ago",
-   "category": "Education",
-   "files": 3,
-   "detail_at": "2026-12-25T12:24:13+00:00",
-   "paid_24h": 300.0,
-   "left": 3300.0,
-   "views_needed": 4000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "nicht englisch: arabic"
-   ],
-   "flags": [
     "Material liegt bei (3 Dateien)"
    ],
-   "score": 10.7,
+   "score": 11.1,
    "joined": null,
    "gone": false
   },
@@ -601,11 +615,11 @@
    "pool": false,
    "rate": 2.0,
    "rate_max": 2.0,
-   "spent": 13900.0,
+   "spent": 14300.0,
    "budget": 15000.0,
-   "clippers": 427,
+   "clippers": 429,
    "age": "3w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -631,8 +645,8 @@
    "files": 1,
    "hidden_rules": 2,
    "detail_at": "2026-12-24T22:03:22+00:00",
-   "paid_24h": 400.0,
-   "left": 1100.0,
+   "paid_24h": 300.0,
+   "left": 700.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": true,
@@ -641,66 +655,7 @@
     "Material liegt bei (1 Dateien)",
     "2 Regel(n) erst nach Beitritt sichtbar"
    ],
-   "score": 10.6,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-16T07:48:38+00:00",
-   "id": "1db63081-715e-4e04-9b11-fbc1d4e8e700",
-   "url": "https://contentrewards.com/c/campaigns/1db63081-715e-4e04-9b11-fbc1d4e8e700",
-   "title": "ForgeGUI [UNLIMITED]",
-   "brand": "BloxClips",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 288400.0,
-   "budget": 293400.0,
-   "clippers": 4700,
-   "age": "7mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 1000.0
-    },
-    "instagram": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 1000.0
-    },
-    "youtube": {
-     "rate": 0.5,
-     "min_payout": 1.0,
-     "max_payout": 500.0
-    }
-   },
-   "description": "Basic Clipping — BloxClips campaign on TikTok, Instagram, YouTube. Accepting clips. $0.50–$1.00 per 1,000 views; varies by platform.",
-   "status": "Accepting clips",
-   "launched": "7 months ago",
-   "category": "Technology",
-   "files": 2,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-26T11:47:35+00:00",
-   "paid_24h": 1800.0,
-   "left": 5000.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (2 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 10.5,
+   "score": 10.4,
    "joined": null,
    "gone": false
   },
@@ -724,7 +679,7 @@
    "budget": 3500.0,
    "clippers": 18,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -768,241 +723,116 @@
    "gone": false
   },
   {
-   "first": "2026-12-25T12:24:13+00:00",
-   "id": "d78fe802-f49d-4354-8ef4-cd520a64aa4d",
-   "url": "https://contentrewards.com/c/campaigns/d78fe802-f49d-4354-8ef4-cd520a64aa4d",
-   "title": "EchoLive | Logo Clips | $0.20 CPM",
-   "brand": "Acrune",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 0.2,
-   "rate_max": 0.2,
-   "spent": 6600.0,
-   "budget": 9900.0,
-   "clippers": 32,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 0.2,
-     "min_payout": 1.0,
-     "max_payout": 300.0
-    },
-    "instagram": {
-     "rate": 0.2,
-     "min_payout": 1.0,
-     "max_payout": 300.0
-    },
-    "youtube": {
-     "rate": 0.2,
-     "min_payout": 1.0,
-     "max_payout": 300.0
-    }
-   },
-   "description": "Acrune campaign on TikTok, Instagram, YouTube. Accepting clips. $0.20 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "5 days ago",
-   "category": "Entertainment",
-   "files": 5,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-25T12:24:13+00:00",
-   "paid_24h": 2300.0,
-   "left": 3300.0,
-   "views_needed": 5000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "Rate 0.2 $ zu niedrig"
-   ],
-   "flags": [
-    "Logo/Wasserzeichen Pflicht",
-    "Material liegt bei (5 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 10.1,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-22T12:49:47+00:00",
-   "id": "48d6c182-203f-42b6-9470-cc1a5bfbfba7",
-   "url": "https://contentrewards.com/c/campaigns/48d6c182-203f-42b6-9470-cc1a5bfbfba7",
-   "title": "My Mini Clipping",
-   "brand": "Clip Influence",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 1.25,
-   "rate_max": 1.25,
-   "spent": 17900.0,
-   "budget": 20000.0,
-   "clippers": 91,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "instagram": {
-     "rate": 1.5,
-     "min_payout": 1.5,
-     "max_payout": 600.0
-    },
-    "tiktok": {
-     "rate": 1.5,
-     "min_payout": 1.5,
-     "max_payout": 600.0
-    },
-    "youtube": {
-     "rate": 1.5,
-     "min_payout": 1.5,
-     "max_payout": 600.0
-    }
-   },
-   "description": "My Mini Christmas Clipping — Clip Influence campaign on Instagram, TikTok, YouTube. Accepting clips. $1.50 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 week ago",
-   "category": "Consumer Brand",
-   "files": 3,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 4800.0,
-   "left": 2100.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (3 Dateien)"
-   ],
-   "score": 10.0,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-01T13:27:37+00:00",
-   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
-   "title": "Kim Constable · FAN PAGE CLIPPING",
-   "brand": "creatorXchange",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 2.0,
-   "rate_max": 2.0,
-   "spent": 672.0,
-   "budget": 4500.0,
-   "clippers": 266,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 2.0,
-     "min_payout": 3.0,
-     "max_payout": 250.0
-    },
-    "instagram": {
-     "rate": 2.0,
-     "min_payout": 3.0,
-     "max_payout": 250.0
-    },
-    "youtube": {
-     "rate": 2.0,
-     "min_payout": 3.0,
-     "max_payout": 250.0
-    }
-   },
-   "description": "Kim Constable · FAN PAGE CLIPPING — creatorXchange campaign on TikTok, Instagram, YouTube. Accepting clips. $2.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Health & Wellness",
-   "files": 3,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 74.0,
-   "left": 3828.0,
-   "views_needed": 1500,
-   "account": "Pusnik IRL",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (3 Dateien)"
-   ],
-   "score": 9.9,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-11-16T07:48:38+00:00",
-   "id": "188c3e39-7850-4896-94df-e7a5be0cfec3",
-   "url": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3",
-   "title": "Boxabl Official Clipping",
-   "brand": "Clip Farm",
+   "id": "1db63081-715e-4e04-9b11-fbc1d4e8e700",
+   "url": "https://contentrewards.com/c/campaigns/1db63081-715e-4e04-9b11-fbc1d4e8e700",
+   "title": "ForgeGUI [UNLIMITED]",
+   "brand": "BloxClips",
    "verified": true,
    "platforms": [
     "tiktok",
     "instagram",
-    "youtube",
-    "x"
+    "youtube"
    ],
    "pool": false,
    "rate": 1.0,
    "rate_max": 1.0,
-   "spent": 32200.000000000004,
-   "budget": 120100.0,
-   "clippers": 1100,
-   "age": "5mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "spent": 289400.0,
+   "budget": 293400.0,
+   "clippers": 4700,
+   "age": "7mo",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
-    "youtube": {
-     "rate": 1.0,
-     "min_payout": 3.0,
-     "max_payout": 500.0
-    },
     "tiktok": {
      "rate": 1.0,
-     "min_payout": 3.0,
-     "max_payout": 500.0
+     "min_payout": 1.0,
+     "max_payout": 1000.0
     },
     "instagram": {
      "rate": 1.0,
-     "min_payout": 3.0,
-     "max_payout": 500.0
+     "min_payout": 1.0,
+     "max_payout": 1000.0
     },
-    "x": {
-     "rate": 1.0,
-     "min_payout": 3.0,
+    "youtube": {
+     "rate": 0.5,
+     "min_payout": 1.0,
      "max_payout": 500.0
     }
    },
-   "description": "Boxabl Official Clipping — Clip Farm campaign on YouTube, TikTok, Instagram, X. Accepting clips. $1.00 per 1,000 views.",
+   "description": "Basic Clipping — BloxClips campaign on TikTok, Instagram, YouTube. Accepting clips. $0.50–$1.00 per 1,000 views; varies by platform.",
    "status": "Accepting clips",
-   "launched": "5 months ago",
-   "category": "Business",
+   "launched": "7 months ago",
+   "category": "Technology",
    "files": 2,
    "hidden_rules": 1,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 0,
-   "left": 87900.0,
-   "views_needed": 3000,
+   "detail_at": "2026-12-26T11:47:35+00:00",
+   "paid_24h": 1900.0,
+   "left": 4000.0,
+   "views_needed": 1000,
    "account": "Sonstige",
    "ok": true,
    "why_not": [],
    "flags": [
     "Material liegt bei (2 Dateien)",
     "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 10.0,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-12T20:54:02+00:00",
+   "id": "214bf1e1-be34-4cb0-be20-2fff2e2c9c35",
+   "url": "https://contentrewards.com/c/campaigns/214bf1e1-be34-4cb0-be20-2fff2e2c9c35",
+   "title": "NBA FRANCE",
+   "brand": "ClipHaus",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 4200.0,
+   "budget": 10000.0,
+   "clippers": 164,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 2.0,
+     "max_payout": 150.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 2.0,
+     "max_payout": 150.0
+    },
+    "youtube": {
+     "rate": 1.0,
+     "min_payout": 2.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "NBA FRANCE — ClipHaus campaign on TikTok, Instagram, YouTube. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 month ago",
+   "category": "Sports",
+   "files": 1,
+   "detail_at": "2026-12-26T11:47:35+00:00",
+   "paid_24h": 100.0,
+   "left": 5800.0,
+   "views_needed": 2000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (1 Dateien)"
    ],
    "score": 9.6,
    "joined": null,
@@ -1023,11 +853,11 @@
    "pool": false,
    "rate": 0.8,
    "rate_max": 0.8,
-   "spent": 18900.0,
+   "spent": 19000.0,
    "budget": 26300.0,
    "clippers": 156,
    "age": "3mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1053,7 +883,7 @@
    "files": 2,
    "detail_at": "2026-12-25T21:59:24+00:00",
    "paid_24h": 100.0,
-   "left": 7400.0,
+   "left": 7300.0,
    "views_needed": 2000,
    "account": "Pusnik G",
    "ok": false,
@@ -1064,6 +894,187 @@
     "Material liegt bei (2 Dateien)"
    ],
    "score": 9.5,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-25T12:24:13+00:00",
+   "id": "ca90f413-2a5a-4435-89c5-f7cdf6ba6cf9",
+   "url": "https://contentrewards.com/c/campaigns/ca90f413-2a5a-4435-89c5-f7cdf6ba6cf9",
+   "title": "أحمد القحطاني",
+   "brand": "Arabic Clipping",
+   "verified": true,
+   "platforms": [
+    "tiktok"
+   ],
+   "pool": false,
+   "rate": 0.5,
+   "rate_max": 0.5,
+   "spent": 12900.0,
+   "budget": 15000.0,
+   "clippers": 30,
+   "age": "3w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 0.5,
+     "min_payout": 2.0,
+     "max_payout": 50.0
+    }
+   },
+   "description": "أحمد القحطاني — Arabic Clipping campaign on TikTok. Accepting clips. $0.50 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "3 weeks ago",
+   "category": "Education",
+   "files": 3,
+   "detail_at": "2026-12-25T12:24:13+00:00",
+   "paid_24h": 1300.0,
+   "left": 2100.0,
+   "views_needed": 4000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "nicht englisch: arabic"
+   ],
+   "flags": [
+    "Material liegt bei (3 Dateien)"
+   ],
+   "score": 9.5,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-26T20:58:58+00:00",
+   "id": "de90f251-a49f-420d-af26-1da73ba09e8f",
+   "url": "https://contentrewards.com/c/campaigns/de90f251-a49f-420d-af26-1da73ba09e8f",
+   "title": "Clips Hablando - 1$ por cada 1000 visitas",
+   "brand": "Carlos Esparraga Clipping",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 0.25,
+   "rate_max": 1.0,
+   "spent": 2200.0,
+   "budget": 10000.0,
+   "clippers": 25,
+   "age": "2d",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [
+    "Caption must mention @carlos_espaarraga4",
+    "El clip debe durar minimo 10 segundos.",
+    "Carlos debe aparecer un 70% del video.",
+    "PROHIBIDO CONECTAR INSTAGRAM CON FACEBOOK.",
+    "La PRIMERA linea de la descripcion en INSTAGRAM debe ser:",
+    "\"Cuenta principal: @carlos_espaarraga4\" y etiquetarlo en la publicacion.",
+    "La PRIMERA linea de la descripcion en Youtube y Tiktok debe ser:",
+    "\"Sigueme en Instagram: @carlos_espaarraga4 \"",
+    "Queda prohibido utilizar ganchos de mujeres, humoristicos o nada que no tenga que ver con carlos.",
+    "Para poder monetizar un video o un reto, tienes que estar activo en las 3 redes sociales subiendo 1 reel al dia.",
+    "No se puede monetizar el mismo video mas de una vez, a menos que se haya cambiado notablemente la edicion.",
+    "Hay que hacer todo lo posible por tener la maxima audiencia española, esos clips tendran prioridad a la hora de ser aceptados.",
+    "Cualquier video que no encaje con la vision y valores de carlos sera rechazado y el creador sera expulsado.",
+    "No se pueden resubir videos de otros creadores. Puedes utilizar la misma idea y replicarlo parecido, pero con tu propio estilo.",
+    "El video no puede tener marcas de agua."
+   ],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 0.3,
+     "min_payout": 7.5,
+     "max_payout": 50.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 10.0,
+     "max_payout": 100.0
+    },
+    "youtube": {
+     "rate": 0.25,
+     "min_payout": 5.0,
+     "max_payout": 35.0
+    }
+   },
+   "description": "Carlos Esparraga Clipping campaign on TikTok, Instagram, YouTube. Accepting clips. $0.25–$1.00 per 1,000 views; varies by platform.",
+   "status": "Accepting clips",
+   "launched": "2 days ago",
+   "category": "Personal Brand",
+   "files": 1,
+   "views": 3700000,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 200.0,
+   "left": 7800.0,
+   "views_needed": 10000,
+   "account": "Pusnik IRL",
+   "ok": false,
+   "why_not": [
+    "nicht englisch: español",
+    "Rate 0.25 $ zu niedrig"
+   ],
+   "flags": [
+    "Material liegt bei (1 Dateien)"
+   ],
+   "score": 9.5,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-01T13:27:37+00:00",
+   "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
+   "title": "Kim Constable · FAN PAGE CLIPPING",
+   "brand": "creatorXchange",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 2.0,
+   "rate_max": 2.0,
+   "spent": 689.0,
+   "budget": 4500.0,
+   "clippers": 266,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 2.0,
+     "min_payout": 3.0,
+     "max_payout": 250.0
+    },
+    "instagram": {
+     "rate": 2.0,
+     "min_payout": 3.0,
+     "max_payout": 250.0
+    },
+    "youtube": {
+     "rate": 2.0,
+     "min_payout": 3.0,
+     "max_payout": 250.0
+    }
+   },
+   "description": "Kim Constable · FAN PAGE CLIPPING — creatorXchange campaign on TikTok, Instagram, YouTube. Accepting clips. $2.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 month ago",
+   "category": "Health & Wellness",
+   "files": 3,
+   "detail_at": "2026-12-25T21:59:24+00:00",
+   "paid_24h": 22.0,
+   "left": 3811.0,
+   "views_needed": 1500,
+   "account": "Pusnik IRL",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (3 Dateien)"
+   ],
+   "score": 9.4,
    "joined": null,
    "gone": false
   },
@@ -1122,6 +1133,65 @@
    "gone": true
   },
   {
+   "first": "2026-12-27T11:54:33+00:00",
+   "id": "d286059b-767b-4b53-a807-8a965c3b6fca",
+   "url": "https://contentrewards.com/c/campaigns/d286059b-767b-4b53-a807-8a965c3b6fca",
+   "title": "TUCKER CARLSON CLIPPING",
+   "brand": "ClipHaus",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 1265.0,
+   "budget": 5000.0,
+   "clippers": 35,
+   "age": "5d",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 150.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 150.0
+    },
+    "youtube": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "TUCKER CARLSON CLIPPING — ClipHaus campaign on TikTok, Instagram, YouTube. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "5 days ago",
+   "category": "News & Politics",
+   "files": 1,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 0,
+   "left": 3735.0,
+   "views_needed": 3000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (1 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 8.9,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-12-16T01:23:19+00:00",
    "id": "2ee5b0a2-e10c-4c94-af25-44f3e90941c0",
    "url": "https://contentrewards.com/c/campaigns/2ee5b0a2-e10c-4c94-af25-44f3e90941c0",
@@ -1141,7 +1211,7 @@
    "budget": 5000.0,
    "clippers": 16,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -1187,59 +1257,6 @@
    "gone": false
   },
   {
-   "first": "2026-12-26T20:58:58+00:00",
-   "id": "2950c5e8-e346-4494-9ebc-ed6665ff7b50",
-   "url": "https://contentrewards.com/c/campaigns/2950c5e8-e346-4494-9ebc-ed6665ff7b50",
-   "title": "$10,000 o13 Sound Pool Campaign",
-   "brand": "ClippedIn",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 6390.0,
-   "budget": 10000.0,
-   "clippers": 29,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 2.0,
-     "max_payout": 200.0
-    },
-    "instagram": {
-     "rate": 1.0,
-     "min_payout": 2.0,
-     "max_payout": 200.0
-    }
-   },
-   "description": "o13 Sound — ClippedIn campaign on TikTok. Accepting clips. $1.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 week ago",
-   "category": "Music",
-   "files": 2,
-   "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 0,
-   "left": 3610.0,
-   "views_needed": 2000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "Musik"
-   ],
-   "flags": [
-    "Material liegt bei (2 Dateien)"
-   ],
-   "score": 8.8,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-11-16T07:48:38+00:00",
    "id": "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a",
    "url": "https://contentrewards.com/c/campaigns/7b094e71-4021-4c56-95ad-e1c0c3cd7f1a",
@@ -1254,11 +1271,11 @@
    "pool": false,
    "rate": 2.0,
    "rate_max": 2.0,
-   "spent": 1608.0,
+   "spent": 1600.0,
    "budget": 5000.0,
    "clippers": 71,
    "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1285,7 +1302,7 @@
    "hidden_rules": 1,
    "detail_at": "2026-12-26T20:58:58+00:00",
    "paid_24h": 0,
-   "left": 3392.0,
+   "left": 3400.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": false,
@@ -1319,7 +1336,7 @@
    "budget": 4000.0,
    "clippers": 3000,
    "age": "7mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -1374,11 +1391,11 @@
    "pool": false,
    "rate": 1.5,
    "rate_max": 1.5,
-   "spent": 2353.0,
+   "spent": 2500.0,
    "budget": 4600.0,
-   "clippers": 92,
+   "clippers": 101,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1405,7 +1422,7 @@
    "detail_at": "2026-12-26T20:58:58+00:00",
    "paid_24h": 200.0,
    "hidden_rules": 1,
-   "left": 2247.0,
+   "left": 2100.0,
    "views_needed": 533,
    "account": "Sonstige",
    "ok": true,
@@ -1414,66 +1431,69 @@
     "Material liegt bei (1 Dateien)",
     "1 Regel(n) erst nach Beitritt sichtbar"
    ],
-   "score": 8.6,
+   "score": 8.5,
    "joined": null,
    "gone": false
   },
   {
-   "first": "2026-11-16T07:48:38+00:00",
-   "id": "18496202-6029-4a29-a44c-9fc33678fcb9",
-   "url": "https://contentrewards.com/c/campaigns/18496202-6029-4a29-a44c-9fc33678fcb9",
-   "title": "Call of Duty MW4 (en Français)",
-   "brand": "French Clipping",
+   "first": "2026-12-25T12:24:13+00:00",
+   "id": "d78fe802-f49d-4354-8ef4-cd520a64aa4d",
+   "url": "https://contentrewards.com/c/campaigns/d78fe802-f49d-4354-8ef4-cd520a64aa4d",
+   "title": "EchoLive | Logo Clips | $0.20 CPM",
+   "brand": "Acrune",
    "verified": true,
    "platforms": [
     "tiktok",
     "instagram",
-    "x"
+    "youtube"
    ],
    "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 19700.0,
-   "budget": 23000.0,
-   "clippers": 98,
-   "age": "4mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "rate": 0.2,
+   "rate_max": 0.2,
+   "spent": 8400.0,
+   "budget": 9900.0,
+   "clippers": 32,
+   "age": "1w",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
-     "rate": 1.0,
-     "min_payout": 3.0,
-     "max_payout": 100.0
+     "rate": 0.2,
+     "min_payout": 1.0,
+     "max_payout": 300.0
     },
     "instagram": {
-     "rate": 1.0,
-     "min_payout": 3.0,
-     "max_payout": 100.0
+     "rate": 0.2,
+     "min_payout": 1.0,
+     "max_payout": 300.0
     },
-    "x": {
-     "rate": 1.0,
-     "min_payout": 3.0,
-     "max_payout": 100.0
+    "youtube": {
+     "rate": 0.2,
+     "min_payout": 1.0,
+     "max_payout": 300.0
     }
    },
-   "description": "Call of Duty MW4 (en Français) — French Clipping campaign on TikTok, Instagram, X. Accepting clips. $1.00 per 1,000 views.",
+   "description": "Acrune campaign on TikTok, Instagram, YouTube. Accepting clips. $0.20 per 1,000 views.",
    "status": "Accepting clips",
-   "launched": "4 months ago",
+   "launched": "5 days ago",
    "category": "Entertainment",
-   "files": 2,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 100.0,
-   "left": 3300.0,
-   "views_needed": 3000,
-   "account": "Pusnik G",
+   "files": 5,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-25T12:24:13+00:00",
+   "paid_24h": 3300.0,
+   "left": 1500.0,
+   "views_needed": 5000,
+   "account": "Sonstige",
    "ok": false,
    "why_not": [
-    "nicht englisch: french"
+    "Rate 0.2 $ zu niedrig"
    ],
    "flags": [
-    "Material liegt bei (2 Dateien)"
+    "Logo/Wasserzeichen Pflicht",
+    "Material liegt bei (5 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
    ],
-   "score": 8.3,
+   "score": 8.1,
    "joined": null,
    "gone": false
   },
@@ -1491,11 +1511,11 @@
    "pool": false,
    "rate": 1.0,
    "rate_max": 1.0,
-   "spent": 439.0,
+   "spent": 452.0,
    "budget": 2000.0,
    "clippers": 12,
    "age": "3w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1515,8 +1535,8 @@
    "category": "Music",
    "files": 3,
    "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 30.0,
-   "left": 1561.0,
+   "paid_24h": 21.0,
+   "left": 1548.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": false,
@@ -1527,7 +1547,236 @@
    "flags": [
     "Material liegt bei (3 Dateien)"
    ],
-   "score": 8.1,
+   "score": 8.0,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-26T20:58:58+00:00",
+   "id": "2be41f0c-cf33-49c8-bd49-e6e84e4d0cb4",
+   "url": "https://contentrewards.com/c/campaigns/2be41f0c-cf33-49c8-bd49-e6e84e4d0cb4",
+   "title": "Rumbombe – BIERJUNGE | Song Clipping",
+   "brand": "Rumbombe",
+   "verified": false,
+   "platforms": [
+    "tiktok"
+   ],
+   "pool": false,
+   "rate": 2.0,
+   "rate_max": 2.0,
+   "spent": 920.0,
+   "budget": 1000.0,
+   "clippers": 79,
+   "age": "1w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 2.0,
+     "min_payout": 1.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "Rumbombe campaign on TikTok. Accepting clips. $2.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 week ago",
+   "category": "Music",
+   "files": 4,
+   "hidden_rules": 3,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 194.0,
+   "left": 80.0,
+   "views_needed": 500,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "Musik/UGC: song",
+    "Musik",
+    "nur noch 80 $ im Topf"
+   ],
+   "flags": [
+    "Material liegt bei (4 Dateien)",
+    "3 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 8.0,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-05T14:30:43+00:00",
+   "id": "bf07452d-a6dc-42e6-9882-edb85088664e",
+   "url": "https://contentrewards.com/c/campaigns/bf07452d-a6dc-42e6-9882-edb85088664e",
+   "title": "DreamyShorts Clips — $1.50 per 1K views",
+   "brand": "dream labs",
+   "verified": false,
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "pool": false,
+   "rate": 1.5,
+   "rate_max": 1.5,
+   "spent": 8300.0,
+   "budget": 9000.0,
+   "clippers": 10,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "facebook": {
+     "rate": 1.5,
+     "min_payout": 15.0,
+     "max_payout": 150.0
+    },
+    "instagram": {
+     "rate": 1.5,
+     "min_payout": 15.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "dream labs campaign on Facebook, Instagram. Accepting clips. $1.50 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 month ago",
+   "category": "Technology",
+   "files": 1,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-24T22:03:22+00:00",
+   "paid_24h": 100.0,
+   "left": 700.0,
+   "views_needed": 10000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (1 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 7.8,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-09T19:08:06+00:00",
+   "id": "508cacc7-530a-42f5-95b4-9b9c59488cbc",
+   "url": "https://contentrewards.com/c/campaigns/508cacc7-530a-42f5-95b4-9b9c59488cbc",
+   "title": "Will Clarke - Dance With Me | Drive Edits + Repost",
+   "brand": "Artist Influence",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 198.0,
+   "budget": 1200.0,
+   "clippers": 4,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 150.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "Artist Influence campaign on TikTok, Instagram. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 month ago",
+   "category": "Music",
+   "files": 3,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 33.0,
+   "left": 1002.0,
+   "views_needed": 1000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "Musik/UGC: artist",
+    "Musik"
+   ],
+   "flags": [
+    "Material liegt bei (3 Dateien)"
+   ],
+   "score": 7.8,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-11-16T07:48:38+00:00",
+   "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
+   "url": "https://contentrewards.com/c/campaigns/86842687-ba2b-4638-a024-995dcf3d25a3",
+   "title": "Michael Sartain's Clipping Army",
+   "brand": "Michael Sartain's Clipper Army",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "x",
+    "facebook"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 2.0,
+   "spent": 25300.0,
+   "budget": 26000.0,
+   "clippers": 40,
+   "age": "4mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 10.0,
+     "max_payout": 100.0
+    },
+    "x": {
+     "rate": 1.0,
+     "min_payout": 10.0,
+     "max_payout": 100.0
+    },
+    "instagram": {
+     "rate": 2.0,
+     "min_payout": 19.0,
+     "max_payout": 200.0
+    },
+    "youtube": {
+     "rate": 1.5,
+     "min_payout": 15.0,
+     "max_payout": 100.0
+    },
+    "facebook": {
+     "rate": 2.0,
+     "min_payout": 19.0,
+     "max_payout": 200.0
+    }
+   },
+   "description": "Michael Sartain's Clipper Army campaign on TikTok, X, Instagram, YouTube, Facebook. Accepting clips. $1.00–$2.00 per 1,000 views; varies by platform.",
+   "status": "Accepting clips",
+   "launched": "4 months ago",
+   "category": "Personal Brand",
+   "files": 2,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-25T21:59:24+00:00",
+   "paid_24h": 300.0,
+   "left": 700.0,
+   "views_needed": 9500,
+   "account": "Pusnik IRL",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (2 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 7.7,
    "joined": null,
    "gone": false
   },
@@ -1547,11 +1796,11 @@
    "pool": false,
    "rate": 0.75,
    "rate_max": 1.0,
-   "spent": 6500.0,
+   "spent": 6800.0,
    "budget": 8200.0,
    "clippers": 51,
    "age": "4d",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1581,8 +1830,8 @@
    "category": "Entertainment",
    "files": 2,
    "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 4200.0,
-   "left": 1700.0,
+   "paid_24h": 3000.0,
+   "left": 1400.0,
    "views_needed": 3000,
    "account": "Sonstige",
    "ok": true,
@@ -1590,61 +1839,7 @@
    "flags": [
     "Material liegt bei (2 Dateien)"
    ],
-   "score": 8.0,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-09T19:08:06+00:00",
-   "id": "508cacc7-530a-42f5-95b4-9b9c59488cbc",
-   "url": "https://contentrewards.com/c/campaigns/508cacc7-530a-42f5-95b4-9b9c59488cbc",
-   "title": "Will Clarke - Dance With Me | Drive Edits + Repost",
-   "brand": "Artist Influence",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 177.0,
-   "budget": 1150.0,
-   "clippers": 4,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    },
-    "instagram": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    }
-   },
-   "description": "Artist Influence campaign on TikTok, Instagram. Accepting clips. $1.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Music",
-   "files": 3,
-   "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 27.0,
-   "left": 973.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "Musik/UGC: artist",
-    "Musik"
-   ],
-   "flags": [
-    "Material liegt bei (3 Dateien)"
-   ],
-   "score": 7.8,
+   "score": 7.7,
    "joined": null,
    "gone": false
   },
@@ -1721,7 +1916,7 @@
    "budget": 4300.0,
    "clippers": 137,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1775,11 +1970,11 @@
    "pool": false,
    "rate": 1.0,
    "rate_max": 1.0,
-   "spent": 84.0,
+   "spent": 86.0,
    "budget": 1100.0,
    "clippers": 6,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -1800,7 +1995,7 @@
    "files": 2,
    "detail_at": "2026-12-24T22:03:22+00:00",
    "paid_24h": 3.0,
-   "left": 1016.0,
+   "left": 1014.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": false,
@@ -1813,313 +2008,6 @@
     "Material liegt bei (2 Dateien)"
    ],
    "score": 7.5,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-26T20:58:58+00:00",
-   "id": "de90f251-a49f-420d-af26-1da73ba09e8f",
-   "url": "https://contentrewards.com/c/campaigns/de90f251-a49f-420d-af26-1da73ba09e8f",
-   "title": "Clips Hablando - 1$ por cada 1000 visitas",
-   "brand": "Carlos Esparraga Clipping",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 0.25,
-   "rate_max": 1.0,
-   "spent": 1984.0,
-   "budget": 10000.0,
-   "clippers": 25,
-   "age": "2d",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [
-    "Caption must mention @carlos_espaarraga4",
-    "El clip debe durar minimo 10 segundos.",
-    "Carlos debe aparecer un 70% del video.",
-    "PROHIBIDO CONECTAR INSTAGRAM CON FACEBOOK.",
-    "La PRIMERA linea de la descripcion en INSTAGRAM debe ser:",
-    "\"Cuenta principal: @carlos_espaarraga4\" y etiquetarlo en la publicacion.",
-    "La PRIMERA linea de la descripcion en Youtube y Tiktok debe ser:",
-    "\"Sigueme en Instagram: @carlos_espaarraga4 \"",
-    "Queda prohibido utilizar ganchos de mujeres, humoristicos o nada que no tenga que ver con carlos.",
-    "Para poder monetizar un video o un reto, tienes que estar activo en las 3 redes sociales subiendo 1 reel al dia.",
-    "No se puede monetizar el mismo video mas de una vez, a menos que se haya cambiado notablemente la edicion.",
-    "Hay que hacer todo lo posible por tener la maxima audiencia española, esos clips tendran prioridad a la hora de ser aceptados.",
-    "Cualquier video que no encaje con la vision y valores de carlos sera rechazado y el creador sera expulsado.",
-    "No se pueden resubir videos de otros creadores. Puedes utilizar la misma idea y replicarlo parecido, pero con tu propio estilo.",
-    "El video no puede tener marcas de agua."
-   ],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 0.3,
-     "min_payout": 7.5,
-     "max_payout": 50.0
-    },
-    "instagram": {
-     "rate": 1.0,
-     "min_payout": 10.0,
-     "max_payout": 100.0
-    },
-    "youtube": {
-     "rate": 0.25,
-     "min_payout": 5.0,
-     "max_payout": 35.0
-    }
-   },
-   "description": "Carlos Esparraga Clipping campaign on TikTok, Instagram, YouTube. Accepting clips. $0.25–$1.00 per 1,000 views; varies by platform.",
-   "status": "Accepting clips",
-   "launched": "2 days ago",
-   "category": "Personal Brand",
-   "files": 1,
-   "views": 3700000,
-   "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 0,
-   "left": 8016.0,
-   "views_needed": 10000,
-   "account": "Pusnik IRL",
-   "ok": false,
-   "why_not": [
-    "nicht englisch: español",
-    "Rate 0.25 $ zu niedrig"
-   ],
-   "flags": [
-    "Material liegt bei (1 Dateien)"
-   ],
-   "score": 7.5,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-30T06:40:42+00:00",
-   "id": "8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a",
-   "url": "https://contentrewards.com/c/campaigns/8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a",
-   "title": "Organic Tarzan Clipping",
-   "brand": "VitaClips",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 2.0,
-   "rate_max": 2.0,
-   "spent": 2500.0,
-   "budget": 2800.0,
-   "clippers": 28,
-   "age": "3mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 2.0,
-     "min_payout": 4.5,
-     "max_payout": 200.0
-    },
-    "instagram": {
-     "rate": 2.0,
-     "min_payout": 4.5,
-     "max_payout": 200.0
-    },
-    "youtube": {
-     "rate": 2.0,
-     "min_payout": 4.5,
-     "max_payout": 200.0
-    }
-   },
-   "description": "VitaClips campaign on TikTok, Instagram, YouTube. Accepting clips. $2.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "3 months ago",
-   "category": "Health & Wellness",
-   "files": 2,
-   "hidden_rules": 2,
-   "detail_at": "2026-12-26T11:47:35+00:00",
-   "paid_24h": 100.0,
-   "left": 300.0,
-   "views_needed": 2250,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (2 Dateien)",
-    "2 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 7.4,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-29T12:08:42+00:00",
-   "id": "5ef17705-4888-44d0-836a-8ecdc074e547",
-   "url": "https://contentrewards.com/c/campaigns/5ef17705-4888-44d0-836a-8ecdc074e547",
-   "title": "Stealthy.lol [Faceless Screen Recording] - $2 CPM",
-   "brand": "Clip Max",
-   "verified": false,
-   "platforms": [
-    "tiktok"
-   ],
-   "pool": false,
-   "rate": 2.0,
-   "rate_max": 2.0,
-   "spent": 1082.0,
-   "budget": 2000.0,
-   "clippers": 28,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 2.0,
-     "min_payout": 4.0,
-     "max_payout": 300.0
-    }
-   },
-   "description": "Clip Max campaign on TikTok. Accepting clips. $2.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Technology",
-   "files": 4,
-   "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 0,
-   "hidden_rules": 1,
-   "left": 918.0,
-   "views_needed": 2000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (4 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 7.1,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-25T12:24:13+00:00",
-   "id": "5436d1e2-bd6f-4fc9-973a-d43311cf2b1e",
-   "url": "https://contentrewards.com/c/campaigns/5436d1e2-bd6f-4fc9-973a-d43311cf2b1e",
-   "title": "GIRLS PODCAST CLIPPING",
-   "brand": "ClipHaus",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram"
-   ],
-   "pool": false,
-   "rate": 0.5,
-   "rate_max": 0.5,
-   "spent": 2500.0,
-   "budget": 5000.0,
-   "clippers": 69,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "instagram": {
-     "rate": 0.5,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    },
-    "tiktok": {
-     "rate": 0.5,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    }
-   },
-   "description": "GIRLS PODCAST CLIPPING — ClipHaus campaign on Instagram, TikTok. Accepting clips. $0.50 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "6 days ago",
-   "category": "Podcasts",
-   "files": 1,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-25T12:24:13+00:00",
-   "paid_24h": 100.0,
-   "left": 2500.0,
-   "views_needed": 2000,
-   "account": "Pusnik IRL",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (1 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 7.0,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-16T07:48:38+00:00",
-   "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
-   "url": "https://contentrewards.com/c/campaigns/86842687-ba2b-4638-a024-995dcf3d25a3",
-   "title": "Michael Sartain's Clipping Army",
-   "brand": "Michael Sartain's Clipper Army",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube",
-    "x",
-    "facebook"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 2.0,
-   "spent": 25200.0,
-   "budget": 26000.0,
-   "clippers": 40,
-   "age": "4mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 10.0,
-     "max_payout": 100.0
-    },
-    "x": {
-     "rate": 1.0,
-     "min_payout": 10.0,
-     "max_payout": 100.0
-    },
-    "instagram": {
-     "rate": 2.0,
-     "min_payout": 19.0,
-     "max_payout": 200.0
-    },
-    "youtube": {
-     "rate": 1.5,
-     "min_payout": 15.0,
-     "max_payout": 100.0
-    },
-    "facebook": {
-     "rate": 2.0,
-     "min_payout": 19.0,
-     "max_payout": 200.0
-    }
-   },
-   "description": "Michael Sartain's Clipper Army campaign on TikTok, X, Instagram, YouTube, Facebook. Accepting clips. $1.00–$2.00 per 1,000 views; varies by platform.",
-   "status": "Accepting clips",
-   "launched": "4 months ago",
-   "category": "Personal Brand",
-   "files": 2,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 200.0,
-   "left": 800.0,
-   "views_needed": 9500,
-   "account": "Pusnik IRL",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (2 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 6.8,
    "joined": null,
    "gone": false
   },
@@ -2137,11 +2025,11 @@
    "pool": false,
    "rate": 1.0,
    "rate_max": 1.0,
-   "spent": 3205.0,
+   "spent": 3400.0,
    "budget": 4000.0,
-   "clippers": 93,
+   "clippers": 95,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2161,8 +2049,8 @@
    "category": "Lifestyle",
    "files": 1,
    "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 200.0,
-   "left": 795.0,
+   "paid_24h": 300.0,
+   "left": 600.0,
    "views_needed": 3000,
    "account": "Sonstige",
    "ok": true,
@@ -2170,7 +2058,366 @@
    "flags": [
     "Material liegt bei (1 Dateien)"
    ],
-   "score": 6.6,
+   "score": 7.4,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-11-16T07:48:38+00:00",
+   "id": "18496202-6029-4a29-a44c-9fc33678fcb9",
+   "url": "https://contentrewards.com/c/campaigns/18496202-6029-4a29-a44c-9fc33678fcb9",
+   "title": "Call of Duty MW4 (en Français)",
+   "brand": "French Clipping",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "x"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 19700.0,
+   "budget": 23000.0,
+   "clippers": 98,
+   "age": "4mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 100.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 100.0
+    },
+    "x": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 100.0
+    }
+   },
+   "description": "Call of Duty MW4 (en Français) — French Clipping campaign on TikTok, Instagram, X. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "4 months ago",
+   "category": "Entertainment",
+   "files": 2,
+   "detail_at": "2026-12-25T21:59:24+00:00",
+   "paid_24h": 0,
+   "left": 3300.0,
+   "views_needed": 3000,
+   "account": "Pusnik G",
+   "ok": false,
+   "why_not": [
+    "nicht englisch: french"
+   ],
+   "flags": [
+    "Material liegt bei (2 Dateien)"
+   ],
+   "score": 7.3,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-11-29T12:08:42+00:00",
+   "id": "5ef17705-4888-44d0-836a-8ecdc074e547",
+   "url": "https://contentrewards.com/c/campaigns/5ef17705-4888-44d0-836a-8ecdc074e547",
+   "title": "Stealthy.lol [Faceless Screen Recording] - $2 CPM",
+   "brand": "Clip Max",
+   "verified": false,
+   "platforms": [
+    "tiktok"
+   ],
+   "pool": false,
+   "rate": 2.0,
+   "rate_max": 2.0,
+   "spent": 1100.0,
+   "budget": 2000.0,
+   "clippers": 28,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 2.0,
+     "min_payout": 4.0,
+     "max_payout": 300.0
+    }
+   },
+   "description": "Clip Max campaign on TikTok. Accepting clips. $2.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 month ago",
+   "category": "Technology",
+   "files": 4,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 0,
+   "hidden_rules": 1,
+   "left": 900.0,
+   "views_needed": 2000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (4 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 7.1,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-05T14:30:43+00:00",
+   "id": "c78dfc62-45dc-45cd-896c-75b63a4f674c",
+   "url": "https://contentrewards.com/c/campaigns/c78dfc62-45dc-45cd-896c-75b63a4f674c",
+   "title": "Joey x Streetbike Tommy Jet Ski Backflip",
+   "brand": "meetjoey",
+   "verified": false,
+   "platforms": [
+    "instagram"
+   ],
+   "pool": false,
+   "rate": 2.0,
+   "rate_max": 2.0,
+   "spent": 834.0,
+   "budget": 2500.0,
+   "clippers": 327,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "instagram": {
+     "rate": 2.0,
+     "min_payout": 1.0,
+     "max_payout": 100.0
+    }
+   },
+   "description": "meetjoey campaign on Instagram. Accepting clips. $2.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 month ago",
+   "category": "Entertainment",
+   "files": 4,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 0,
+   "left": 1666.0,
+   "views_needed": 500,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (4 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 6.9,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-08T22:29:40+00:00",
+   "id": "1ac16fd4-1149-4f53-8960-3c4d693e3221",
+   "url": "https://contentrewards.com/c/campaigns/1ac16fd4-1149-4f53-8960-3c4d693e3221",
+   "title": "SAMSUNG - SEA (PH/TH/VN/ID/SG/MY)",
+   "brand": "Artist Influence",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 1056.0,
+   "budget": 2000.0,
+   "clippers": 79,
+   "age": "2mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "youtube": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 150.0
+    },
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "SAMSUNG - SEA (PH/TH/VN/ID/SG/MY) — Artist Influence campaign on YouTube, TikTok. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "2 months ago",
+   "category": "Technology",
+   "files": 2,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 100.0,
+   "left": 944.0,
+   "views_needed": 1000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (2 Dateien)"
+   ],
+   "score": 6.7,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-20T10:56:18+00:00",
+   "id": "f83b0119-767b-4232-90fa-8468e4bdceba",
+   "url": "https://contentrewards.com/c/campaigns/f83b0119-767b-4232-90fa-8468e4bdceba",
+   "title": "Hop In The Cybertruck — ThatBoyDrew22",
+   "brand": "ClipNest",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "x"
+   ],
+   "pool": false,
+   "rate": 0.7,
+   "rate_max": 1.5,
+   "spent": 1200.0,
+   "budget": 2000.0,
+   "clippers": 22,
+   "age": "3w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [
+    "Create original short-form videos promoting ThatBoyDrew22's song \"Hop In The Cybertruck.\"",
+    "CONTENT GUIDELINES",
+    "Use only the official campaign audio provided for TikTok and Instagram. Alternative audio versions are not allowed.",
+    "Create movie edits, memes, dancing and vibing edits, anime edits, music edits, Gta 6 edits and other creative edits.",
+    "Videos must be at least 15 seconds long.",
+    "Use a strong hook within the first 2 seconds.",
+    "Sync the song's drops and beats with the visuals.",
+    "Content must be in English.",
+    "ACCOUNT REQUIREMENTS",
+    "You MUST post on your existing social media pages with an established following.",
+    "Your page must have an audience and niche relevant to the content you are posting.",
+    "Suitable pages include:",
+    "Meme pages",
+    "Movie edit pages",
+    "Anime edit pages",
+    "Music edit pages",
+    "Dance and entertainment pages",
+    "Pop culture and viral entertainment pages",
+    "Do not create new accounts specifically for this campaign.",
+    "Do not post on unrelated or inactive pages."
+   ],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.5,
+     "min_payout": 15.0,
+     "max_payout": 75.0
+    },
+    "instagram": {
+     "rate": 0.7,
+     "min_payout": 15.0,
+     "max_payout": 75.0
+    },
+    "x": {
+     "rate": 1.0,
+     "min_payout": 15.0,
+     "max_payout": 75.0
+    }
+   },
+   "description": "ClipNest campaign on TikTok, Instagram, X. Accepting clips. $0.70–$1.50 per 1,000 views; varies by platform.",
+   "status": "Accepting clips",
+   "launched": "2 weeks ago",
+   "category": "Music",
+   "files": 1,
+   "views": 1200000,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 213.0,
+   "hidden_rules": 2,
+   "left": 800.0,
+   "views_needed": 10000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "Musik/UGC: song",
+    "Musik"
+   ],
+   "flags": [
+    "Material liegt bei (1 Dateien)",
+    "2 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 6.7,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-11-16T07:48:38+00:00",
+   "id": "488d8a64-6c64-446d-8038-b74001934705",
+   "url": "https://contentrewards.com/c/campaigns/488d8a64-6c64-446d-8038-b74001934705",
+   "title": "Mad Honey Hunters of the Himalayas – Clips",
+   "brand": "NM Trade Company BV",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "x",
+    "facebook"
+   ],
+   "pool": false,
+   "rate": 0.7,
+   "rate_max": 1.5,
+   "spent": 8700.0,
+   "budget": 11500.0,
+   "clippers": 86,
+   "age": "3mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.5,
+     "min_payout": 1.5,
+     "max_payout": 500.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 500.0
+    },
+    "youtube": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 500.0
+    },
+    "facebook": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 500.0
+    },
+    "x": {
+     "rate": 0.7,
+     "min_payout": 1.4,
+     "max_payout": 500.0
+    }
+   },
+   "description": "NM Trade Company BV campaign on TikTok, Instagram, YouTube, Facebook, X. Accepting clips. $0.70–$1.50 per 1,000 views; varies by platform.",
+   "status": "Accepting clips",
+   "launched": "3 months ago",
+   "category": "Documentary",
+   "files": 8,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-25T21:59:24+00:00",
+   "paid_24h": 100.0,
+   "left": 2800.0,
+   "views_needed": 1000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (8 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 6.5,
    "joined": null,
    "gone": false
   },
@@ -2189,11 +2436,11 @@
    "pool": false,
    "rate": 2.0,
    "rate_max": 2.0,
-   "spent": 1100.0,
-   "budget": 1900.0,
-   "clippers": 150,
+   "spent": 1122.0,
+   "budget": 1949.0,
+   "clippers": 154,
    "age": "2w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -2214,12 +2461,12 @@
    },
    "description": "Global Southing Podcast campaign on Instagram, YouTube, TikTok. Accepting clips. $2.00 per 1,000 views.",
    "status": "Accepting clips",
-   "launched": "1 week ago",
+   "launched": "2 weeks ago",
    "category": "Interview Podcast",
    "files": 2,
-   "detail_at": "2026-12-23T21:59:40+00:00",
+   "detail_at": "2026-12-27T11:54:33+00:00",
    "paid_24h": 0,
-   "left": 800.0,
+   "left": 827.0,
    "views_needed": 1500,
    "account": "Pusnik IRL",
    "ok": true,
@@ -2250,7 +2497,7 @@
    "budget": 3000.0,
    "clippers": 43,
    "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2289,95 +2536,61 @@
    "gone": false
   },
   {
-   "first": "2026-12-12T20:54:02+00:00",
-   "id": "f61f31ed-09bf-4394-8309-4533cbebcabe",
-   "url": "https://contentrewards.com/c/campaigns/f61f31ed-09bf-4394-8309-4533cbebcabe",
-   "title": "$30,000 CORE Pool Campaign",
-   "brand": "Reach",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube",
-    "x"
-   ],
-   "pool": false,
-   "rate": null,
-   "rate_max": null,
-   "spent": null,
-   "budget": 30000.0,
-   "clippers": 1600,
-   "age": "2w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {},
-   "description": "CORE — Reach campaign on TikTok, Instagram, X, YouTube. Accepting clips. $30,000.00 prize pool, split by views and paid when the pool ends.",
-   "status": "Accepting clips",
-   "launched": "1 week ago",
-   "category": "Streamer",
-   "files": 4,
-   "detail_at": "2026-12-24T12:37:58+00:00",
-   "paid_24h": 0,
-   "left": 30000.0,
-   "views_needed": null,
-   "account": "Pusnik IRL",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (4 Dateien)"
-   ],
-   "score": 6.4,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-16T07:48:38+00:00",
-   "id": "25533ec6-2d77-471d-9c90-7e095b522e66",
-   "url": "https://contentrewards.com/c/campaigns/25533ec6-2d77-471d-9c90-7e095b522e66",
-   "title": "Clippe Bryan",
-   "brand": "Bryan Clipping",
+   "first": "2026-11-30T06:40:42+00:00",
+   "id": "8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a",
+   "url": "https://contentrewards.com/c/campaigns/8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a",
+   "title": "Organic Tarzan Clipping",
+   "brand": "VitaClips",
    "verified": false,
    "platforms": [
     "tiktok",
-    "instagram"
+    "instagram",
+    "youtube"
    ],
    "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 2000.0,
-   "budget": 2900.0,
-   "clippers": 22,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "rate": 2.0,
+   "rate_max": 2.0,
+   "spent": 2500.0,
+   "budget": 2800.0,
+   "clippers": 28,
+   "age": "3mo",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
-     "rate": 1.0,
-     "min_payout": 10.0,
-     "max_payout": 110.0
+     "rate": 2.0,
+     "min_payout": 4.5,
+     "max_payout": 200.0
     },
     "instagram": {
-     "rate": 1.0,
-     "min_payout": 10.0,
-     "max_payout": 110.0
+     "rate": 2.0,
+     "min_payout": 4.5,
+     "max_payout": 200.0
+    },
+    "youtube": {
+     "rate": 2.0,
+     "min_payout": 4.5,
+     "max_payout": 200.0
     }
    },
-   "description": "Bryan Clipping campaign on TikTok, Instagram. Accepting clips. $1.00 per 1,000 views.",
+   "description": "VitaClips campaign on TikTok, Instagram, YouTube. Accepting clips. $2.00 per 1,000 views.",
    "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Business",
-   "files": 1,
-   "detail_at": "2026-12-24T22:03:22+00:00",
-   "paid_24h": 100.0,
-   "left": 900.0,
-   "views_needed": 10000,
+   "launched": "3 months ago",
+   "category": "Health & Wellness",
+   "files": 2,
+   "hidden_rules": 2,
+   "detail_at": "2026-12-26T11:47:35+00:00",
+   "paid_24h": 0,
+   "left": 300.0,
+   "views_needed": 2250,
    "account": "Sonstige",
    "ok": true,
    "why_not": [],
    "flags": [
-    "Material liegt bei (1 Dateien)"
+    "Material liegt bei (2 Dateien)",
+    "2 Regel(n) erst nach Beitritt sichtbar"
    ],
-   "score": 6.3,
+   "score": 6.4,
    "joined": null,
    "gone": false
   },
@@ -2396,11 +2609,11 @@
    "pool": false,
    "rate": 1.0,
    "rate_max": 1.0,
-   "spent": 56.0,
+   "spent": 66.0,
    "budget": 1200.0,
    "clippers": 35,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2425,8 +2638,8 @@
    "category": "Music",
    "files": 1,
    "detail_at": "2026-12-24T22:03:22+00:00",
-   "paid_24h": 6.0,
-   "left": 1144.0,
+   "paid_24h": 16.0,
+   "left": 1134.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": false,
@@ -2437,7 +2650,100 @@
    "flags": [
     "Material liegt bei (1 Dateien)"
    ],
-   "score": 6.3,
+   "score": 6.4,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-12T20:54:02+00:00",
+   "id": "f61f31ed-09bf-4394-8309-4533cbebcabe",
+   "url": "https://contentrewards.com/c/campaigns/f61f31ed-09bf-4394-8309-4533cbebcabe",
+   "title": "$30,000 CORE Pool Campaign",
+   "brand": "Reach",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "pool": false,
+   "rate": null,
+   "rate_max": null,
+   "spent": null,
+   "budget": 30000.0,
+   "clippers": 1700,
+   "age": "2w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {},
+   "description": "CORE — Reach campaign on TikTok, Instagram, X, YouTube. Accepting clips. $30,000.00 prize pool, split by views and paid when the pool ends.",
+   "status": "Accepting clips",
+   "launched": "1 week ago",
+   "category": "Streamer",
+   "files": 4,
+   "detail_at": "2026-12-24T12:37:58+00:00",
+   "paid_24h": 0,
+   "left": 30000.0,
+   "views_needed": null,
+   "account": "Pusnik IRL",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (4 Dateien)"
+   ],
+   "score": 6.4,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-22T12:49:47+00:00",
+   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
+   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
+   "title": "Terror on Tubi Clipping",
+   "brand": "ClipLaunch",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 6800.0,
+   "budget": 7500.0,
+   "clippers": 228,
+   "age": "6d",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 2.0,
+     "max_payout": 300.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 2.0,
+     "max_payout": 300.0
+    }
+   },
+   "description": "Terror on Tubi Clipping — ClipLaunch campaign on TikTok, Instagram. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "4 days ago",
+   "category": "Movies & TV",
+   "files": 2,
+   "detail_at": "2026-12-25T21:59:24+00:00",
+   "paid_24h": 100.0,
+   "left": 700.0,
+   "views_needed": 2000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (2 Dateien)"
+   ],
+   "score": 6.4,
    "joined": null,
    "gone": false
   },
@@ -2458,9 +2764,9 @@
    "rate_max": null,
    "spent": null,
    "budget": 8000.0,
-   "clippers": 494,
+   "clippers": 497,
    "age": "2w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {},
    "description": "Clipping Culture campaign on TikTok, Instagram, YouTube. Accepting clips. $8,000.00 prize pool, split by views and paid when the pool ends.",
@@ -2497,11 +2803,11 @@
    "pool": false,
    "rate": 2.0,
    "rate_max": 2.0,
-   "spent": 1557.0,
+   "spent": 1600.0,
    "budget": 2000.0,
    "clippers": 108,
    "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2518,7 +2824,7 @@
    "hidden_rules": 1,
    "detail_at": "2026-12-26T20:58:58+00:00",
    "paid_24h": 0,
-   "left": 443.0,
+   "left": 400.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": true,
@@ -2551,7 +2857,7 @@
    "budget": 5000.0,
    "clippers": 27,
    "age": "3mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2617,7 +2923,7 @@
    "budget": 1000.0,
    "clippers": 38,
    "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2658,67 +2964,6 @@
    "gone": false
   },
   {
-   "first": "2026-12-04T14:01:50+00:00",
-   "id": "b10e2698-1f7d-4f10-86c3-582e177d2c9d",
-   "url": "https://contentrewards.com/c/campaigns/b10e2698-1f7d-4f10-86c3-582e177d2c9d",
-   "title": "Dr. Mike Mew | Official Clipping Campaign",
-   "brand": "MIKE MEW",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 1.5,
-   "rate_max": 1.5,
-   "spent": 4400.0,
-   "budget": 4500.0,
-   "clippers": 15,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.5,
-     "min_payout": 5.0,
-     "max_payout": 1000.0
-    },
-    "instagram": {
-     "rate": 1.5,
-     "min_payout": 5.0,
-     "max_payout": 1000.0
-    },
-    "youtube": {
-     "rate": 1.5,
-     "min_payout": 5.0,
-     "max_payout": 1000.0
-    }
-   },
-   "description": "MIKE MEW campaign on TikTok, Instagram, YouTube. Accepting clips. $1.50 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Health & Wellness",
-   "files": 7,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-25T12:24:13+00:00",
-   "paid_24h": 100.0,
-   "left": 100.0,
-   "views_needed": 3333,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "nur noch 100 $ im Topf"
-   ],
-   "flags": [
-    "Material liegt bei (7 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 6.2,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-12-20T20:36:39+00:00",
    "id": "210d2118-75aa-42e9-ac43-a5610d2f4dd4",
    "url": "https://contentrewards.com/c/campaigns/210d2118-75aa-42e9-ac43-a5610d2f4dd4",
@@ -2734,11 +2979,11 @@
    "pool": false,
    "rate": 0.5,
    "rate_max": 1.0,
-   "spent": 705.0,
+   "spent": 774.0,
    "budget": 1000.0,
    "clippers": 93,
    "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2767,116 +3012,17 @@
    "launched": "1 week ago",
    "category": "Gaming",
    "files": 2,
-   "detail_at": "2026-12-23T21:59:40+00:00",
-   "paid_24h": 588.0,
-   "left": 295.0,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 657.0,
+   "left": 226.0,
    "views_needed": 5000,
    "account": "Pusnik G",
    "ok": false,
    "why_not": [
-    "nur noch 295 $ im Topf"
+    "nur noch 226 $ im Topf"
    ],
    "flags": [
     "Material liegt bei (2 Dateien)"
-   ],
-   "score": 6.2,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-20T20:36:39+00:00",
-   "id": "ae377015-7086-449b-9bb1-8aec8fbf9cc2",
-   "url": "https://contentrewards.com/c/campaigns/ae377015-7086-449b-9bb1-8aec8fbf9cc2",
-   "title": "Usher \"On me\" On Stage - $2 per 1k Views",
-   "brand": "Any Given Friday - Clipping",
-   "verified": false,
-   "platforms": [
-    "tiktok"
-   ],
-   "pool": false,
-   "rate": 2.0,
-   "rate_max": 2.0,
-   "spent": 825.0,
-   "budget": 1000.0,
-   "clippers": 787,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 2.0,
-     "min_payout": 0.01,
-     "max_payout": 2.0
-    }
-   },
-   "description": "Any Given Friday - Clipping campaign on TikTok. Accepting clips. $2.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "4 days ago",
-   "category": "Music",
-   "files": 2,
-   "detail_at": "2026-12-23T21:59:40+00:00",
-   "paid_24h": 7.0,
-   "left": 175.0,
-   "views_needed": 5,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "Musik",
-    "nur noch 175 $ im Topf"
-   ],
-   "flags": [
-    "Material liegt bei (2 Dateien)"
-   ],
-   "score": 6.2,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-26T20:58:58+00:00",
-   "id": "2be41f0c-cf33-49c8-bd49-e6e84e4d0cb4",
-   "url": "https://contentrewards.com/c/campaigns/2be41f0c-cf33-49c8-bd49-e6e84e4d0cb4",
-   "title": "Rumbombe – BIERJUNGE | Song Clipping",
-   "brand": "Rumbombe",
-   "verified": false,
-   "platforms": [
-    "tiktok"
-   ],
-   "pool": false,
-   "rate": 2.0,
-   "rate_max": 2.0,
-   "spent": 726.0,
-   "budget": 1000.0,
-   "clippers": 79,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 2.0,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    }
-   },
-   "description": "Rumbombe campaign on TikTok. Accepting clips. $2.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 week ago",
-   "category": "Music",
-   "files": 4,
-   "hidden_rules": 3,
-   "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 0,
-   "left": 274.0,
-   "views_needed": 500,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "Musik/UGC: song",
-    "Musik",
-    "nur noch 274 $ im Topf"
-   ],
-   "flags": [
-    "Material liegt bei (4 Dateien)",
-    "3 Regel(n) erst nach Beitritt sichtbar"
    ],
    "score": 6.2,
    "joined": null,
@@ -2901,7 +3047,7 @@
    "budget": 1000.0,
    "clippers": 88,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2956,11 +3102,11 @@
    "pool": false,
    "rate": 1.5,
    "rate_max": 1.5,
-   "spent": 1232.0,
+   "spent": 1200.0,
    "budget": 2000.0,
    "clippers": 23,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -2986,13 +3132,169 @@
    "files": 2,
    "detail_at": "2026-12-26T20:58:58+00:00",
    "paid_24h": 0,
-   "left": 768.0,
+   "left": 800.0,
    "views_needed": 1666,
    "account": "Sonstige",
    "ok": true,
    "why_not": [],
    "flags": [
     "Material liegt bei (2 Dateien)"
+   ],
+   "score": 6.1,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-20T20:36:39+00:00",
+   "id": "ae377015-7086-449b-9bb1-8aec8fbf9cc2",
+   "url": "https://contentrewards.com/c/campaigns/ae377015-7086-449b-9bb1-8aec8fbf9cc2",
+   "title": "Usher \"On me\" On Stage - $2 per 1k Views",
+   "brand": "Any Given Friday - Clipping",
+   "verified": false,
+   "platforms": [
+    "tiktok"
+   ],
+   "pool": false,
+   "rate": 2.0,
+   "rate_max": 2.0,
+   "spent": 829.0,
+   "budget": 1000.0,
+   "clippers": 787,
+   "age": "1w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 2.0,
+     "min_payout": 0.01,
+     "max_payout": 2.0
+    }
+   },
+   "description": "Any Given Friday - Clipping campaign on TikTok. Accepting clips. $2.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 week ago",
+   "category": "Music",
+   "files": 2,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 6.0,
+   "left": 171.0,
+   "views_needed": 5,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "Musik",
+    "nur noch 171 $ im Topf"
+   ],
+   "flags": [
+    "Material liegt bei (2 Dateien)"
+   ],
+   "score": 6.1,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-21T23:40:31+00:00",
+   "id": "d91c81b4-4420-4828-9cdc-8c71805070a8",
+   "url": "https://contentrewards.com/c/campaigns/d91c81b4-4420-4828-9cdc-8c71805070a8",
+   "title": "Clip for Sharp AI [Looksmaxxing Slideshows]",
+   "brand": "Kinetic",
+   "verified": false,
+   "platforms": [
+    "tiktok"
+   ],
+   "pool": false,
+   "rate": 1.25,
+   "rate_max": 1.25,
+   "spent": 545.0,
+   "budget": 1000.0,
+   "clippers": 15,
+   "age": "2w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.25,
+     "min_payout": 2.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "Kinetic campaign on TikTok. Accepting clips. $1.25 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "2 weeks ago",
+   "category": "Mobile App",
+   "files": 2,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-26T11:47:35+00:00",
+   "paid_24h": 75.0,
+   "left": 455.0,
+   "views_needed": 1600,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (2 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 6.1,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-27T11:54:33+00:00",
+   "id": "69b7d88c-71c1-4331-829a-29b6c260fb13",
+   "url": "https://contentrewards.com/c/campaigns/69b7d88c-71c1-4331-829a-29b6c260fb13",
+   "title": "WhatColorsSuitMe — Viral Color Test ($2/1K)",
+   "brand": "Justin Hartfield",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 2.0,
+   "rate_max": 2.0,
+   "spent": 896.0,
+   "budget": 1000.0,
+   "clippers": 47,
+   "age": "today",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 2.0,
+     "min_payout": 2.0,
+     "max_payout": 150.0
+    },
+    "instagram": {
+     "rate": 2.0,
+     "min_payout": 2.0,
+     "max_payout": 150.0
+    },
+    "youtube": {
+     "rate": 2.0,
+     "min_payout": 2.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "Justin Hartfield campaign on TikTok, Instagram, YouTube. Accepting clips. $2.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "today",
+   "category": "Lifestyle",
+   "files": 6,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 0,
+   "left": 104.0,
+   "views_needed": 1000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "nur noch 104 $ im Topf"
+   ],
+   "flags": [
+    "Material liegt bei (6 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
    ],
    "score": 6.1,
    "joined": null,
@@ -3013,11 +3315,11 @@
    "pool": false,
    "rate": 1.5,
    "rate_max": 1.5,
-   "spent": 361.0,
+   "spent": 362.0,
    "budget": 1100.0,
    "clippers": 23,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3042,8 +3344,8 @@
    "category": "Business",
    "files": 1,
    "detail_at": "2026-12-25T12:24:13+00:00",
-   "paid_24h": 2.0,
-   "left": 739.0,
+   "paid_24h": 1.0,
+   "left": 738.0,
    "views_needed": 4000,
    "account": "Sonstige",
    "ok": true,
@@ -3052,225 +3354,6 @@
     "Material liegt bei (1 Dateien)"
    ],
    "score": 6.0,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-25T21:59:24+00:00",
-   "id": "ba7a7c2f-7ad7-4091-b356-c27077f6ab92",
-   "url": "https://contentrewards.com/c/campaigns/ba7a7c2f-7ad7-4091-b356-c27077f6ab92",
-   "title": "Gasoline",
-   "brand": "NateWantsToBattle",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 808.0,
-   "budget": 1000.0,
-   "clippers": 109,
-   "age": "4d",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 10.0
-    },
-    "instagram": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 10.0
-    }
-   },
-   "description": "NateWantsToBattle campaign on TikTok, Instagram. Accepting clips. $1.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "3 days ago",
-   "category": "Music",
-   "files": 2,
-   "hidden_rules": 2,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 172.0,
-   "left": 192.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "Musik",
-    "nur noch 192 $ im Topf"
-   ],
-   "flags": [
-    "Material liegt bei (2 Dateien)",
-    "2 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 5.9,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-26T06:19:19+00:00",
-   "id": "401f9458-d426-47fb-9f8f-83002a162cb5",
-   "url": "https://contentrewards.com/c/campaigns/401f9458-d426-47fb-9f8f-83002a162cb5",
-   "title": "Jason Wojo Clipping | Coach & Mentor | Viral Clips",
-   "brand": "Jason Wojo",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube",
-    "facebook"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 17000.0,
-   "budget": 18400.0,
-   "clippers": 449,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 500.0
-    },
-    "instagram": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 500.0
-    },
-    "youtube": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 500.0
-    },
-    "facebook": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 500.0
-    }
-   },
-   "description": "Jason Wojo campaign on TikTok, Instagram, YouTube, Facebook. Accepting clips. $1.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Coach & Mentor",
-   "files": 2,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-23T21:59:40+00:00",
-   "paid_24h": 100.0,
-   "left": 1400.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (2 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 5.8,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-08T22:29:40+00:00",
-   "id": "1ac16fd4-1149-4f53-8960-3c4d693e3221",
-   "url": "https://contentrewards.com/c/campaigns/1ac16fd4-1149-4f53-8960-3c4d693e3221",
-   "title": "SAMSUNG - SEA (PH/TH/VN/ID/SG/MY)",
-   "brand": "Artist Influence",
-   "verified": true,
-   "platforms": [
-    "tiktok",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 1000.0,
-   "budget": 2000.0,
-   "clippers": 79,
-   "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "youtube": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    },
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    }
-   },
-   "description": "SAMSUNG - SEA (PH/TH/VN/ID/SG/MY) — Artist Influence campaign on YouTube, TikTok. Accepting clips. $1.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "2 months ago",
-   "category": "Technology",
-   "files": 2,
-   "detail_at": "2026-12-23T21:59:40+00:00",
-   "paid_24h": 0,
-   "left": 1000.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (2 Dateien)"
-   ],
-   "score": 5.8,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-21T23:40:31+00:00",
-   "id": "d91c81b4-4420-4828-9cdc-8c71805070a8",
-   "url": "https://contentrewards.com/c/campaigns/d91c81b4-4420-4828-9cdc-8c71805070a8",
-   "title": "Clip for Sharp AI [Looksmaxxing Slideshows]",
-   "brand": "Kinetic",
-   "verified": false,
-   "platforms": [
-    "tiktok"
-   ],
-   "pool": false,
-   "rate": 1.25,
-   "rate_max": 1.25,
-   "spent": 506.0,
-   "budget": 1000.0,
-   "clippers": 15,
-   "age": "2w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.25,
-     "min_payout": 2.0,
-     "max_payout": 150.0
-    }
-   },
-   "description": "Kinetic campaign on TikTok. Accepting clips. $1.25 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "2 weeks ago",
-   "category": "Mobile App",
-   "files": 2,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-26T11:47:35+00:00",
-   "paid_24h": 36.0,
-   "left": 494.0,
-   "views_needed": 1600,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (2 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 5.8,
    "joined": null,
    "gone": false
   },
@@ -3289,9 +3372,9 @@
    "rate_max": 1.5,
    "spent": 1700.0,
    "budget": 3000.0,
-   "clippers": 907,
+   "clippers": 908,
    "age": "3mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3320,110 +3403,51 @@
    "gone": false
   },
   {
-   "first": "2026-11-18T06:24:15+00:00",
-   "id": "40046522-56d9-45ad-9198-faea8eca90c6",
-   "url": "https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6",
-   "title": "GTA 6 Music Clipping Campaign",
-   "brand": "Placements",
+   "first": "2026-12-26T20:58:58+00:00",
+   "id": "16372325-26c7-4171-876b-d345899673f1",
+   "url": "https://contentrewards.com/c/campaigns/16372325-26c7-4171-876b-d345899673f1",
+   "title": "16MB Games - Terra Campaign",
+   "brand": "16MB Games",
    "verified": false,
    "platforms": [
-    "tiktok",
-    "instagram"
-   ],
-   "pool": false,
-   "rate": 0.5,
-   "rate_max": 0.5,
-   "spent": 5900.0,
-   "budget": 6600.0,
-   "clippers": 40,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 0.5,
-     "min_payout": 2.0,
-     "max_payout": 36.0
-    },
-    "instagram": {
-     "rate": 0.5,
-     "min_payout": 2.0,
-     "max_payout": 36.0
-    }
-   },
-   "description": "Placements campaign on TikTok, Instagram. Accepting clips. $0.50 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Music",
-   "files": 1,
-   "detail_at": "2026-12-24T22:03:22+00:00",
-   "paid_24h": 200.0,
-   "left": 700.0,
-   "views_needed": 4000,
-   "account": "Pusnik G",
-   "ok": false,
-   "why_not": [
-    "Musik"
-   ],
-   "flags": [
-    "Material liegt bei (1 Dateien)"
-   ],
-   "score": 5.7,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-23T21:59:40+00:00",
-   "id": "3cf464b7-9573-4bc0-b345-ecd64e9429d0",
-   "url": "https://contentrewards.com/c/campaigns/3cf464b7-9573-4bc0-b345-ecd64e9429d0",
-   "title": "Lick The Rapper Podcast Clipping Campaign",
-   "brand": "Wavs Digital",
-   "verified": false,
-   "platforms": [
-    "tiktok",
     "instagram",
     "youtube"
    ],
    "pool": false,
-   "rate": 1.5,
-   "rate_max": 1.5,
-   "spent": 210.0,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 524.0,
    "budget": 1000.0,
-   "clippers": 207,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "clippers": 63,
+   "age": "3d",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
-    "youtube": {
-     "rate": 1.5,
-     "min_payout": 5.0,
-     "max_payout": 150.0
-    },
     "instagram": {
-     "rate": 1.5,
-     "min_payout": 5.0,
-     "max_payout": 150.0
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 75.0
     },
-    "tiktok": {
-     "rate": 1.5,
-     "min_payout": 5.0,
-     "max_payout": 150.0
+    "youtube": {
+     "rate": 1.0,
+     "min_payout": 3.0,
+     "max_payout": 75.0
     }
    },
-   "description": "Wavs Digital campaign on YouTube, Instagram, TikTok. Accepting clips. $1.50 per 1,000 views.",
+   "description": "16MB Games campaign on Instagram, YouTube. Accepting clips. $1.00 per 1,000 views.",
    "status": "Accepting clips",
-   "launched": "1 week ago",
-   "category": "Podcasts",
-   "files": 5,
-   "detail_at": "2026-12-23T21:59:40+00:00",
-   "paid_24h": 24.0,
-   "left": 790.0,
-   "views_needed": 3333,
-   "account": "Pusnik IRL",
+   "launched": "2 days ago",
+   "category": "Gaming",
+   "files": 2,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 132.0,
+   "left": 476.0,
+   "views_needed": 3000,
+   "account": "Pusnik G",
    "ok": true,
    "why_not": [],
    "flags": [
-    "Material liegt bei (5 Dateien)"
+    "Material liegt bei (2 Dateien)"
    ],
    "score": 5.7,
    "joined": null,
@@ -3487,70 +3511,58 @@
    "gone": true
   },
   {
-   "first": "2026-11-16T07:48:38+00:00",
-   "id": "488d8a64-6c64-446d-8038-b74001934705",
-   "url": "https://contentrewards.com/c/campaigns/488d8a64-6c64-446d-8038-b74001934705",
-   "title": "Mad Honey Hunters of the Himalayas – Clips",
-   "brand": "NM Trade Company BV",
+   "first": "2026-11-16T18:15:41+00:00",
+   "id": "3f3e1a99-d5e0-4252-8605-719ef9f1ac6f",
+   "url": "https://contentrewards.com/c/campaigns/3f3e1a99-d5e0-4252-8605-719ef9f1ac6f",
+   "title": "DiMaggioVoss Clipping",
+   "brand": "DiMaggio Clips",
    "verified": false,
    "platforms": [
     "tiktok",
     "instagram",
-    "youtube",
-    "x",
-    "facebook"
+    "youtube"
    ],
    "pool": false,
-   "rate": 0.7,
-   "rate_max": 1.5,
-   "spent": 8600.0,
-   "budget": 11500.0,
-   "clippers": 86,
-   "age": "3mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "rate": 0.5,
+   "rate_max": 0.8,
+   "spent": 5700.0,
+   "budget": 6100.0,
+   "clippers": 27,
+   "age": "2mo",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
-     "rate": 1.5,
-     "min_payout": 1.5,
-     "max_payout": 500.0
+     "rate": 0.7,
+     "min_payout": 1.0,
+     "max_payout": 150.0
     },
     "instagram": {
-     "rate": 1.0,
+     "rate": 0.8,
      "min_payout": 1.0,
-     "max_payout": 500.0
+     "max_payout": 150.0
     },
     "youtube": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 500.0
-    },
-    "facebook": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 500.0
-    },
-    "x": {
-     "rate": 0.7,
-     "min_payout": 1.4,
-     "max_payout": 500.0
+     "rate": 0.5,
+     "min_payout": 2.0,
+     "max_payout": 150.0
     }
    },
-   "description": "NM Trade Company BV campaign on TikTok, Instagram, YouTube, Facebook, X. Accepting clips. $0.70–$1.50 per 1,000 views; varies by platform.",
+   "description": "DiMaggio Clips campaign on TikTok, Instagram, YouTube. Accepting clips. $0.50–$0.80 per 1,000 views; varies by platform.",
    "status": "Accepting clips",
-   "launched": "3 months ago",
-   "category": "Documentary",
-   "files": 8,
+   "launched": "1 month ago",
+   "category": "Personal Brand",
+   "files": 4,
    "hidden_rules": 1,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 0,
-   "left": 2900.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
+   "detail_at": "2026-12-25T12:24:13+00:00",
+   "paid_24h": 200.0,
+   "left": 400.0,
+   "views_needed": 1250,
+   "account": "Pusnik IRL",
    "ok": true,
    "why_not": [],
    "flags": [
-    "Material liegt bei (8 Dateien)",
+    "Material liegt bei (4 Dateien)",
     "1 Regel(n) erst nach Beitritt sichtbar"
    ],
    "score": 5.5,
@@ -3576,7 +3588,7 @@
    "budget": 5000.0,
    "clippers": 17,
    "age": "4mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -3615,51 +3627,122 @@
    "gone": false
   },
   {
-   "first": "2026-12-22T12:49:47+00:00",
-   "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "url": "https://contentrewards.com/c/campaigns/8b5b59b6-2171-4353-a148-f8b52c4b0dba",
-   "title": "Terror on Tubi Clipping",
-   "brand": "ClipLaunch",
-   "verified": true,
+   "first": "2026-11-26T06:19:19+00:00",
+   "id": "401f9458-d426-47fb-9f8f-83002a162cb5",
+   "url": "https://contentrewards.com/c/campaigns/401f9458-d426-47fb-9f8f-83002a162cb5",
+   "title": "Jason Wojo Clipping | Coach & Mentor | Viral Clips",
+   "brand": "Jason Wojo",
+   "verified": false,
    "platforms": [
     "tiktok",
-    "instagram"
+    "instagram",
+    "youtube",
+    "facebook"
    ],
    "pool": false,
    "rate": 1.0,
    "rate_max": 1.0,
-   "spent": 6700.0,
-   "budget": 7500.0,
-   "clippers": 227,
-   "age": "5d",
-   "last": "2026-12-26T20:58:58+00:00",
+   "spent": 17500.0,
+   "budget": 18400.0,
+   "clippers": 449,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
      "rate": 1.0,
-     "min_payout": 2.0,
-     "max_payout": 300.0
+     "min_payout": 1.0,
+     "max_payout": 250.0
     },
     "instagram": {
      "rate": 1.0,
-     "min_payout": 2.0,
-     "max_payout": 300.0
+     "min_payout": 1.0,
+     "max_payout": 250.0
+    },
+    "youtube": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 250.0
+    },
+    "facebook": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 250.0
     }
    },
-   "description": "Terror on Tubi Clipping — ClipLaunch campaign on TikTok, Instagram. Accepting clips. $1.00 per 1,000 views.",
+   "description": "Jason Wojo campaign on TikTok, Instagram, YouTube, Facebook. Accepting clips. $1.00 per 1,000 views.",
    "status": "Accepting clips",
-   "launched": "4 days ago",
-   "category": "Movies & TV",
+   "launched": "1 month ago",
+   "category": "Coach & Mentor",
    "files": 2,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 0,
-   "left": 800.0,
-   "views_needed": 2000,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 100.0,
+   "left": 900.0,
+   "views_needed": 1000,
    "account": "Sonstige",
    "ok": true,
    "why_not": [],
    "flags": [
-    "Material liegt bei (2 Dateien)"
+    "Material liegt bei (2 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 5.5,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-23T21:59:40+00:00",
+   "id": "3cf464b7-9573-4bc0-b345-ecd64e9429d0",
+   "url": "https://contentrewards.com/c/campaigns/3cf464b7-9573-4bc0-b345-ecd64e9429d0",
+   "title": "Lick The Rapper Podcast Clipping Campaign",
+   "brand": "Wavs Digital",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 1.5,
+   "rate_max": 1.5,
+   "spent": 212.0,
+   "budget": 1000.0,
+   "clippers": 207,
+   "age": "1w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "youtube": {
+     "rate": 1.5,
+     "min_payout": 5.0,
+     "max_payout": 150.0
+    },
+    "instagram": {
+     "rate": 1.5,
+     "min_payout": 5.0,
+     "max_payout": 150.0
+    },
+    "tiktok": {
+     "rate": 1.5,
+     "min_payout": 5.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "Wavs Digital campaign on YouTube, Instagram, TikTok. Accepting clips. $1.50 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 week ago",
+   "category": "Podcasts",
+   "files": 5,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 7.0,
+   "left": 788.0,
+   "views_needed": 3333,
+   "account": "Pusnik IRL",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (5 Dateien)"
    ],
    "score": 5.5,
    "joined": null,
@@ -3683,7 +3766,7 @@
    "budget": 1000.0,
    "clippers": 149,
    "age": "4mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3719,6 +3802,74 @@
    "gone": false
   },
   {
+   "first": "2026-11-28T06:20:17+00:00",
+   "id": "94a42668-3fd9-43a2-ad83-d1644cef6b81",
+   "url": "https://contentrewards.com/c/campaigns/94a42668-3fd9-43a2-ad83-d1644cef6b81",
+   "title": "CoinPoker | Poker Highlights Only",
+   "brand": "Coin Group Media",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "facebook"
+   ],
+   "pool": false,
+   "rate": 0.4,
+   "rate_max": 0.4,
+   "spent": 20200.0,
+   "budget": 21000.0,
+   "clippers": 89,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "instagram": {
+     "rate": 0.4,
+     "min_payout": 4.0,
+     "max_payout": 100.0
+    },
+    "facebook": {
+     "rate": 0.4,
+     "min_payout": 4.0,
+     "max_payout": 100.0
+    },
+    "tiktok": {
+     "rate": 0.4,
+     "min_payout": 4.0,
+     "max_payout": 100.0
+    },
+    "youtube": {
+     "rate": 0.4,
+     "min_payout": 4.0,
+     "max_payout": 100.0
+    }
+   },
+   "description": "Find campaigns, submit clips, and track what you have earned.",
+   "status": "Accepting clips",
+   "launched": "1 month ago",
+   "category": "Poker",
+   "files": 2,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 200.0,
+   "left": 800.0,
+   "views_needed": 10000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "gesperrt: poker",
+    "Rate 0.4 $ zu niedrig"
+   ],
+   "flags": [
+    "Material liegt bei (2 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 5.4,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-12-16T01:23:19+00:00",
    "id": "926e1b7f-1030-4333-a557-f99d9f891437",
    "url": "https://contentrewards.com/c/campaigns/926e1b7f-1030-4333-a557-f99d9f891437",
@@ -3736,7 +3887,7 @@
    "budget": 3000.0,
    "clippers": 44,
    "age": "4mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -3789,7 +3940,7 @@
    "budget": 1000.0,
    "clippers": 14,
    "age": "2w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -3827,6 +3978,110 @@
    "gone": false
   },
   {
+   "first": "2026-12-25T21:59:24+00:00",
+   "id": "067e5679-a21d-401a-92ea-96a587fcd4b0",
+   "url": "https://contentrewards.com/c/campaigns/067e5679-a21d-401a-92ea-96a587fcd4b0",
+   "title": "FACE TO FACE – KHAMZAT CHIMAEV x JOSH HOKIT",
+   "brand": "BC.GAME",
+   "verified": false,
+   "platforms": [
+    "instagram",
+    "x"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 1400.0,
+   "budget": 2000.0,
+   "clippers": 97,
+   "age": "5d",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 10.0,
+     "max_payout": 20.0
+    },
+    "x": {
+     "rate": 1.0,
+     "min_payout": 10.0,
+     "max_payout": 20.0
+    }
+   },
+   "description": "BC.GAME campaign on Instagram, X. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "3 days ago",
+   "category": "MMA & UFC",
+   "files": 1,
+   "detail_at": "2026-12-25T21:59:24+00:00",
+   "paid_24h": 100.0,
+   "left": 600.0,
+   "views_needed": 10000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "gesperrt: bc.game"
+   ],
+   "flags": [
+    "Material liegt bei (1 Dateien)"
+   ],
+   "score": 5.4,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-11-16T07:48:38+00:00",
+   "id": "25533ec6-2d77-471d-9c90-7e095b522e66",
+   "url": "https://contentrewards.com/c/campaigns/25533ec6-2d77-471d-9c90-7e095b522e66",
+   "title": "Clippe Bryan",
+   "brand": "Bryan Clipping",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 2000.0,
+   "budget": 2900.0,
+   "clippers": 22,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 10.0,
+     "max_payout": 110.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 10.0,
+     "max_payout": 110.0
+    }
+   },
+   "description": "Bryan Clipping campaign on TikTok, Instagram. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 month ago",
+   "category": "Business",
+   "files": 1,
+   "detail_at": "2026-12-24T22:03:22+00:00",
+   "paid_24h": 0,
+   "left": 900.0,
+   "views_needed": 10000,
+   "account": "Sonstige",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (1 Dateien)"
+   ],
+   "score": 5.3,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-11-16T07:48:38+00:00",
    "id": "19859ab5-057c-4cff-847c-93155c896827",
    "url": "https://contentrewards.com/c/campaigns/19859ab5-057c-4cff-847c-93155c896827",
@@ -3845,7 +4100,7 @@
    "budget": 2500.0,
    "clippers": 141,
    "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [
     "NEWEST EPISODE - CLIP THIS ONE:",
     "youtu.be/6B-CiNL3-4I",
@@ -3901,111 +4156,6 @@
    "gone": false
   },
   {
-   "first": "2026-11-18T06:24:15+00:00",
-   "id": "968799e4-24fa-4121-9b9d-8911354ebcfd",
-   "url": "https://contentrewards.com/c/campaigns/968799e4-24fa-4121-9b9d-8911354ebcfd",
-   "title": "Aladins Kliping",
-   "brand": "LKK Kliping",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram"
-   ],
-   "pool": false,
-   "rate": 0.6,
-   "rate_max": 0.8,
-   "spent": 2700.0,
-   "budget": 2800.0,
-   "clippers": 37,
-   "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 0.6,
-     "min_payout": 1.0,
-     "max_payout": 60.0
-    },
-    "instagram": {
-     "rate": 0.8,
-     "min_payout": 1.0,
-     "max_payout": 80.0
-    }
-   },
-   "description": "LKK Kliping campaign on TikTok, Instagram. Accepting clips. $0.60–$0.80 per 1,000 views; varies by platform.",
-   "status": "Accepting clips",
-   "launched": "2 months ago",
-   "category": "Entertainment",
-   "files": 1,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 200.0,
-   "left": 100.0,
-   "views_needed": 1250,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "nur noch 100 $ im Topf"
-   ],
-   "flags": [
-    "Material liegt bei (1 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 5.3,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-23T21:59:40+00:00",
-   "id": "c5f98462-b6d1-4ac8-a937-1d31015f56a5",
-   "url": "https://contentrewards.com/c/campaigns/c5f98462-b6d1-4ac8-a937-1d31015f56a5",
-   "title": "[EASY $$$] KEVIN GATES TIKTOK TREND",
-   "brand": "Duetti",
-   "verified": false,
-   "platforms": [
-    "tiktok"
-   ],
-   "pool": false,
-   "rate": 1.25,
-   "rate_max": 1.25,
-   "spent": 824.0,
-   "budget": 1000.0,
-   "clippers": 20,
-   "age": "4d",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.25,
-     "min_payout": 1.25,
-     "max_payout": 100.0
-    }
-   },
-   "description": "Duetti campaign on TikTok. Accepting clips. $1.25 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "2 days ago",
-   "category": "Music",
-   "files": 2,
-   "hidden_rules": 2,
-   "detail_at": "2026-12-23T21:59:40+00:00",
-   "paid_24h": 52.0,
-   "left": 176.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "Musik",
-    "nur noch 176 $ im Topf"
-   ],
-   "flags": [
-    "Material liegt bei (2 Dateien)",
-    "2 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 5.3,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-12-24T12:37:58+00:00",
    "id": "e8d74b92-038a-4ffa-9c85-d0b6cdbc03b6",
    "url": "https://contentrewards.com/c/campaigns/e8d74b92-038a-4ffa-9c85-d0b6cdbc03b6",
@@ -4024,7 +4174,7 @@
    "budget": 1000.0,
    "clippers": 19,
    "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4062,120 +4212,6 @@
     "Material liegt bei (2 Dateien)"
    ],
    "score": 5.3,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-16T07:48:38+00:00",
-   "id": "f7ac5280-4d8b-4f96-9c49-351a0c1f6477",
-   "url": "https://contentrewards.com/c/campaigns/f7ac5280-4d8b-4f96-9c49-351a0c1f6477",
-   "title": "Patrick Habirora X Jake Paul Clipping",
-   "brand": "Clipflow",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube",
-    "x"
-   ],
-   "pool": false,
-   "rate": 1.5,
-   "rate_max": 1.5,
-   "spent": 1700.0,
-   "budget": 2000.0,
-   "clippers": 775,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.5,
-     "min_payout": 1.5,
-     "max_payout": 300.0
-    },
-    "instagram": {
-     "rate": 1.5,
-     "min_payout": 1.5,
-     "max_payout": 300.0
-    },
-    "youtube": {
-     "rate": 1.5,
-     "min_payout": 1.5,
-     "max_payout": 300.0
-    },
-    "x": {
-     "rate": 1.5,
-     "min_payout": 1.5,
-     "max_payout": 300.0
-    }
-   },
-   "description": "Clipflow campaign on TikTok, Instagram, YouTube, X. Accepting clips. $1.50 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Entertainment",
-   "files": 2,
-   "detail_at": "2026-12-24T22:03:22+00:00",
-   "paid_24h": 0,
-   "left": 300.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (2 Dateien)"
-   ],
-   "score": 5.2,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-23T12:29:30+00:00",
-   "id": "174a13c6-a4bb-4e91-88de-3c7200542c0e",
-   "url": "https://contentrewards.com/c/campaigns/174a13c6-a4bb-4e91-88de-3c7200542c0e",
-   "title": "[EASY $$$] SPANISH TIKTOK TREND",
-   "brand": "Duetti",
-   "verified": false,
-   "platforms": [
-    "tiktok"
-   ],
-   "pool": false,
-   "rate": 1.25,
-   "rate_max": 1.25,
-   "spent": 730.0,
-   "budget": 1000.0,
-   "clippers": 24,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.25,
-     "min_payout": 1.25,
-     "max_payout": 100.0
-    }
-   },
-   "description": "Duetti campaign on TikTok. Accepting clips. $1.25 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 week ago",
-   "category": "Music",
-   "files": 5,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 35.0,
-   "left": 270.0,
-   "views_needed": 1000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "nicht englisch: spanish",
-    "Musik",
-    "nur noch 270 $ im Topf"
-   ],
-   "flags": [
-    "Material liegt bei (5 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 5.2,
    "joined": null,
    "gone": false
   },
@@ -4239,6 +4275,171 @@
    "gone": true
   },
   {
+   "first": "2026-12-18T21:14:11+00:00",
+   "id": "1098f73f-0fde-4a7f-82fe-441206c08e39",
+   "url": "https://contentrewards.com/c/campaigns/1098f73f-0fde-4a7f-82fe-441206c08e39",
+   "title": "FUGGLER V8 CLIPPING",
+   "brand": "Clip Influence",
+   "verified": true,
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 19800.0,
+   "budget": 20000.0,
+   "clippers": 112,
+   "age": "1w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 250.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 250.0
+    }
+   },
+   "description": "FUGGLER V8 CLIPPING — Clip Influence campaign on TikTok, Instagram. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 week ago",
+   "category": "Entertainment",
+   "files": 3,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 0,
+   "left": 200.0,
+   "views_needed": 1000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "nur noch 200 $ im Topf"
+   ],
+   "flags": [
+    "Material liegt bei (3 Dateien)"
+   ],
+   "score": 5.1,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-23T12:29:30+00:00",
+   "id": "f8ec7833-3295-42d0-98b5-0bf3e2025926",
+   "url": "https://contentrewards.com/c/campaigns/f8ec7833-3295-42d0-98b5-0bf3e2025926",
+   "title": "Roll a Dice (Roblox)",
+   "brand": "ClipMatrix",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 1400.0,
+   "budget": 1500.0,
+   "clippers": 239,
+   "age": "1w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 150.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 1.0,
+     "max_payout": 150.0
+    },
+    "youtube": {
+     "rate": 1.0,
+     "min_payout": 2.0,
+     "max_payout": 150.0
+    }
+   },
+   "description": "ClipMatrix campaign on TikTok, Instagram, YouTube. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 week ago",
+   "category": "Roblox",
+   "files": 4,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 100.0,
+   "left": 100.0,
+   "views_needed": 1000,
+   "account": "Pusnik G",
+   "ok": false,
+   "why_not": [
+    "nur noch 100 $ im Topf"
+   ],
+   "flags": [
+    "Material liegt bei (4 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 5.1,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-23T12:29:30+00:00",
+   "id": "174a13c6-a4bb-4e91-88de-3c7200542c0e",
+   "url": "https://contentrewards.com/c/campaigns/174a13c6-a4bb-4e91-88de-3c7200542c0e",
+   "title": "[EASY $$$] SPANISH TIKTOK TREND",
+   "brand": "Duetti",
+   "verified": false,
+   "platforms": [
+    "tiktok"
+   ],
+   "pool": false,
+   "rate": 1.25,
+   "rate_max": 1.25,
+   "spent": 743.0,
+   "budget": 1000.0,
+   "clippers": 24,
+   "age": "1w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.25,
+     "min_payout": 1.25,
+     "max_payout": 100.0
+    }
+   },
+   "description": "Duetti campaign on TikTok. Accepting clips. $1.25 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "1 week ago",
+   "category": "Music",
+   "files": 5,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-26T20:58:58+00:00",
+   "paid_24h": 28.0,
+   "left": 257.0,
+   "views_needed": 1000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "nicht englisch: spanish",
+    "Musik",
+    "nur noch 257 $ im Topf"
+   ],
+   "flags": [
+    "Material liegt bei (5 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 5.1,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-11-24T18:10:27+00:00",
    "id": "6c0cb168-82d6-45ae-9e7c-b407aa1c6616",
    "url": "https://contentrewards.com/c/campaigns/6c0cb168-82d6-45ae-9e7c-b407aa1c6616",
@@ -4253,11 +4454,11 @@
    "pool": false,
    "rate": 0.5,
    "rate_max": 0.5,
-   "spent": 2100.0,
+   "spent": 2200.0,
    "budget": 3000.0,
-   "clippers": 36,
+   "clippers": 37,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4283,7 +4484,7 @@
    "files": 2,
    "detail_at": "2026-12-25T12:24:13+00:00",
    "paid_24h": 100.0,
-   "left": 900.0,
+   "left": 800.0,
    "views_needed": 1000,
    "account": "Sonstige",
    "ok": true,
@@ -4291,150 +4492,60 @@
    "flags": [
     "Material liegt bei (2 Dateien)"
    ],
-   "score": 5.0,
+   "score": 4.8,
    "joined": null,
    "gone": false
   },
   {
-   "first": "2026-12-20T10:56:18+00:00",
-   "id": "f83b0119-767b-4232-90fa-8468e4bdceba",
-   "url": "https://contentrewards.com/c/campaigns/f83b0119-767b-4232-90fa-8468e4bdceba",
-   "title": "Hop In The Cybertruck — ThatBoyDrew22",
-   "brand": "ClipNest",
+   "first": "2026-11-18T06:24:15+00:00",
+   "id": "40046522-56d9-45ad-9198-faea8eca90c6",
+   "url": "https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6",
+   "title": "GTA 6 Music Clipping Campaign",
+   "brand": "Placements",
    "verified": false,
    "platforms": [
     "tiktok",
-    "instagram",
-    "x"
-   ],
-   "pool": false,
-   "rate": 0.7,
-   "rate_max": 1.5,
-   "spent": 989.0,
-   "budget": 2000.0,
-   "clippers": 22,
-   "age": "2w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [
-    "Create original short-form videos promoting ThatBoyDrew22's song \"Hop In The Cybertruck.\"",
-    "CONTENT GUIDELINES",
-    "Use only the official campaign audio provided for TikTok and Instagram. Alternative audio versions are not allowed.",
-    "Create movie edits, memes, dancing and vibing edits, anime edits, music edits, Gta 6 edits and other creative edits.",
-    "Videos must be at least 15 seconds long.",
-    "Use a strong hook within the first 2 seconds.",
-    "Sync the song's drops and beats with the visuals.",
-    "Content must be in English.",
-    "ACCOUNT REQUIREMENTS",
-    "You MUST post on your existing social media pages with an established following.",
-    "Your page must have an audience and niche relevant to the content you are posting.",
-    "Suitable pages include:",
-    "Meme pages",
-    "Movie edit pages",
-    "Anime edit pages",
-    "Music edit pages",
-    "Dance and entertainment pages",
-    "Pop culture and viral entertainment pages",
-    "Do not create new accounts specifically for this campaign.",
-    "Do not post on unrelated or inactive pages."
-   ],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.5,
-     "min_payout": 15.0,
-     "max_payout": 75.0
-    },
-    "instagram": {
-     "rate": 0.7,
-     "min_payout": 15.0,
-     "max_payout": 75.0
-    },
-    "x": {
-     "rate": 1.0,
-     "min_payout": 15.0,
-     "max_payout": 75.0
-    }
-   },
-   "description": "ClipNest campaign on TikTok, Instagram, X. Accepting clips. $0.70–$1.50 per 1,000 views; varies by platform.",
-   "status": "Accepting clips",
-   "launched": "2 weeks ago",
-   "category": "Music",
-   "files": 1,
-   "views": 1200000,
-   "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 7.0,
-   "hidden_rules": 2,
-   "left": 1011.0,
-   "views_needed": 10000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "Musik/UGC: song",
-    "Musik"
-   ],
-   "flags": [
-    "Material liegt bei (1 Dateien)",
-    "2 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 4.9,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-16T18:15:41+00:00",
-   "id": "3f3e1a99-d5e0-4252-8605-719ef9f1ac6f",
-   "url": "https://contentrewards.com/c/campaigns/3f3e1a99-d5e0-4252-8605-719ef9f1ac6f",
-   "title": "DiMaggioVoss Clipping",
-   "brand": "DiMaggio Clips",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
+    "instagram"
    ],
    "pool": false,
    "rate": 0.5,
-   "rate_max": 0.8,
-   "spent": 5600.0,
-   "budget": 6100.0,
-   "clippers": 27,
-   "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "rate_max": 0.5,
+   "spent": 5900.0,
+   "budget": 6600.0,
+   "clippers": 40,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
-     "rate": 0.7,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    },
-    "instagram": {
-     "rate": 0.8,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    },
-    "youtube": {
      "rate": 0.5,
      "min_payout": 2.0,
-     "max_payout": 150.0
+     "max_payout": 36.0
+    },
+    "instagram": {
+     "rate": 0.5,
+     "min_payout": 2.0,
+     "max_payout": 36.0
     }
    },
-   "description": "DiMaggio Clips campaign on TikTok, Instagram, YouTube. Accepting clips. $0.50–$0.80 per 1,000 views; varies by platform.",
+   "description": "Placements campaign on TikTok, Instagram. Accepting clips. $0.50 per 1,000 views.",
    "status": "Accepting clips",
    "launched": "1 month ago",
-   "category": "Personal Brand",
-   "files": 4,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-25T12:24:13+00:00",
+   "category": "Music",
+   "files": 1,
+   "detail_at": "2026-12-24T22:03:22+00:00",
    "paid_24h": 100.0,
-   "left": 500.0,
-   "views_needed": 1250,
-   "account": "Pusnik IRL",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (4 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
+   "left": 700.0,
+   "views_needed": 4000,
+   "account": "Pusnik G",
+   "ok": false,
+   "why_not": [
+    "Musik"
    ],
-   "score": 4.6,
+   "flags": [
+    "Material liegt bei (1 Dateien)"
+   ],
+   "score": 4.7,
    "joined": null,
    "gone": false
   },
@@ -4458,7 +4569,7 @@
    "budget": 1000.0,
    "clippers": 23,
    "age": "3mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4520,7 +4631,7 @@
    "budget": 1000.0,
    "clippers": 28,
    "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4561,110 +4672,6 @@
    "gone": false
   },
   {
-   "first": "2026-12-25T21:59:24+00:00",
-   "id": "067e5679-a21d-401a-92ea-96a587fcd4b0",
-   "url": "https://contentrewards.com/c/campaigns/067e5679-a21d-401a-92ea-96a587fcd4b0",
-   "title": "FACE TO FACE – KHAMZAT CHIMAEV x JOSH HOKIT",
-   "brand": "BC.GAME",
-   "verified": false,
-   "platforms": [
-    "instagram",
-    "x"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 1300.0,
-   "budget": 2000.0,
-   "clippers": 97,
-   "age": "4d",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "instagram": {
-     "rate": 1.0,
-     "min_payout": 10.0,
-     "max_payout": 20.0
-    },
-    "x": {
-     "rate": 1.0,
-     "min_payout": 10.0,
-     "max_payout": 20.0
-    }
-   },
-   "description": "BC.GAME campaign on Instagram, X. Accepting clips. $1.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "3 days ago",
-   "category": "MMA & UFC",
-   "files": 1,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 0,
-   "left": 700.0,
-   "views_needed": 10000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "gesperrt: bc.game"
-   ],
-   "flags": [
-    "Material liegt bei (1 Dateien)"
-   ],
-   "score": 4.5,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-26T20:58:58+00:00",
-   "id": "16372325-26c7-4171-876b-d345899673f1",
-   "url": "https://contentrewards.com/c/campaigns/16372325-26c7-4171-876b-d345899673f1",
-   "title": "16MB Games - Terra Campaign",
-   "brand": "16MB Games",
-   "verified": false,
-   "platforms": [
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 392.0,
-   "budget": 1000.0,
-   "clippers": 72,
-   "age": "2d",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "instagram": {
-     "rate": 1.0,
-     "min_payout": 3.0,
-     "max_payout": 75.0
-    },
-    "youtube": {
-     "rate": 1.0,
-     "min_payout": 3.0,
-     "max_payout": 75.0
-    }
-   },
-   "description": "16MB Games campaign on Instagram, YouTube. Accepting clips. $1.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "2 days ago",
-   "category": "Gaming",
-   "files": 2,
-   "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 0,
-   "left": 608.0,
-   "views_needed": 3000,
-   "account": "Pusnik G",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (2 Dateien)"
-   ],
-   "score": 4.5,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-11-16T07:48:38+00:00",
    "id": "485fd01a-6710-4cce-a0e7-723de8990827",
    "url": "https://contentrewards.com/c/campaigns/485fd01a-6710-4cce-a0e7-723de8990827",
@@ -4679,11 +4686,11 @@
    "pool": false,
    "rate": 1.0,
    "rate_max": 1.0,
-   "spent": 1353.0,
+   "spent": 1400.0,
    "budget": 2000.0,
    "clippers": 137,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [
     "MUST HAVE: \"The Other Side of Hard with Ken Rideout\" on screen for the full clip. Clips without it are rejected",
     "MUST BE 25 to 60 seconds. Shorter or longer clips are rejected",
@@ -4731,7 +4738,7 @@
    "views": 3200000,
    "detail_at": "2026-12-26T20:58:58+00:00",
    "paid_24h": 0,
-   "left": 647.0,
+   "left": 600.0,
    "views_needed": 10000,
    "account": "Pusnik IRL",
    "ok": true,
@@ -4762,7 +4769,7 @@
    "budget": 2000.0,
    "clippers": 23,
    "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4822,7 +4829,7 @@
    "budget": 2000.0,
    "clippers": 67,
    "age": "6mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4858,6 +4865,61 @@
    "gone": false
   },
   {
+   "first": "2026-12-27T11:54:33+00:00",
+   "id": "4cc2d971-d46b-4586-a96d-6d91ed221b55",
+   "url": "https://contentrewards.com/c/campaigns/4cc2d971-d46b-4586-a96d-6d91ed221b55",
+   "title": "KSHMR ft. Sarah Herz – My Baby's Gone | Clipping",
+   "brand": "Dance Advisor",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram"
+   ],
+   "pool": false,
+   "rate": 1.0,
+   "rate_max": 1.0,
+   "spent": 482.0,
+   "budget": 1000.0,
+   "clippers": 102,
+   "age": "3w",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 1.0,
+     "min_payout": 2.0,
+     "max_payout": 100.0
+    },
+    "instagram": {
+     "rate": 1.0,
+     "min_payout": 2.0,
+     "max_payout": 100.0
+    }
+   },
+   "description": "Dance Advisor campaign on TikTok, Instagram. Accepting clips. $1.00 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "3 weeks ago",
+   "category": "Music",
+   "files": 2,
+   "hidden_rules": 2,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 0,
+   "left": 518.0,
+   "views_needed": 2000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "Musik"
+   ],
+   "flags": [
+    "Material liegt bei (2 Dateien)",
+    "2 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 4.4,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-11-17T12:08:28+00:00",
    "id": "45508e74-e67d-4922-b89d-53dafe4cf70d",
    "url": "https://contentrewards.com/c/campaigns/45508e74-e67d-4922-b89d-53dafe4cf70d",
@@ -4875,7 +4937,7 @@
    "budget": 1500.0,
    "clippers": 26,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -4929,7 +4991,7 @@
    "budget": 5000.0,
    "clippers": 41,
    "age": "4mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "youtube": {
@@ -4989,7 +5051,7 @@
    "budget": 1000.0,
    "clippers": 43,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5048,7 +5110,7 @@
    "budget": 2000.0,
    "clippers": 984,
    "age": "6mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "youtube": {
@@ -5096,7 +5158,7 @@
    "budget": 2700.0,
    "clippers": 14,
    "age": "9mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5132,67 +5194,6 @@
    "gone": false
   },
   {
-   "first": "2026-12-23T12:29:30+00:00",
-   "id": "f8ec7833-3295-42d0-98b5-0bf3e2025926",
-   "url": "https://contentrewards.com/c/campaigns/f8ec7833-3295-42d0-98b5-0bf3e2025926",
-   "title": "Roll a Dice (Roblox)",
-   "brand": "ClipMatrix",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 1.0,
-   "rate_max": 1.0,
-   "spent": 1346.0,
-   "budget": 1500.0,
-   "clippers": 239,
-   "age": "1w",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    },
-    "instagram": {
-     "rate": 1.0,
-     "min_payout": 1.0,
-     "max_payout": 150.0
-    },
-    "youtube": {
-     "rate": 1.0,
-     "min_payout": 2.0,
-     "max_payout": 150.0
-    }
-   },
-   "description": "ClipMatrix campaign on TikTok, Instagram, YouTube. Accepting clips. $1.00 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 week ago",
-   "category": "Roblox",
-   "files": 4,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-26T20:58:58+00:00",
-   "paid_24h": 0,
-   "left": 154.0,
-   "views_needed": 1000,
-   "account": "Pusnik G",
-   "ok": false,
-   "why_not": [
-    "nur noch 154 $ im Topf"
-   ],
-   "flags": [
-    "Material liegt bei (4 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
-   ],
-   "score": 4.1,
-   "joined": null,
-   "gone": false
-  },
-  {
    "first": "2026-11-25T06:19:38+00:00",
    "id": "8e776e0c-9225-4ec0-8dce-2beba746435b",
    "url": "https://contentrewards.com/c/campaigns/8e776e0c-9225-4ec0-8dce-2beba746435b",
@@ -5211,7 +5212,7 @@
    "budget": 1000.0,
    "clippers": 15,
    "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5252,70 +5253,108 @@
    "gone": false
   },
   {
-   "first": "2026-11-28T06:20:17+00:00",
-   "id": "94a42668-3fd9-43a2-ad83-d1644cef6b81",
-   "url": "https://contentrewards.com/c/campaigns/94a42668-3fd9-43a2-ad83-d1644cef6b81",
-   "title": "CoinPoker | Poker Highlights Only",
-   "brand": "Coin Group Media",
+   "first": "2026-12-22T12:49:47+00:00",
+   "id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "url": "https://contentrewards.com/c/campaigns/954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
+   "title": "BrettLiftsXP Fortnite Infinite Clipping Campaign",
+   "brand": "Funnel Clips Community",
    "verified": false,
    "platforms": [
     "tiktok",
     "instagram",
-    "youtube",
-    "facebook"
+    "youtube"
    ],
    "pool": false,
-   "rate": 0.4,
-   "rate_max": 0.4,
-   "spent": 20000.0,
-   "budget": 21000.0,
-   "clippers": 89,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "rate": 0.5,
+   "rate_max": 2.0,
+   "spent": 468.0,
+   "budget": 1000.0,
+   "clippers": 92,
+   "age": "2mo",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
-    "instagram": {
-     "rate": 0.4,
-     "min_payout": 4.0,
-     "max_payout": 100.0
-    },
-    "facebook": {
-     "rate": 0.4,
-     "min_payout": 4.0,
-     "max_payout": 100.0
-    },
     "tiktok": {
-     "rate": 0.4,
-     "min_payout": 4.0,
+     "rate": 2.0,
+     "min_payout": 2.0,
+     "max_payout": 100.0
+    },
+    "instagram": {
+     "rate": 0.5,
+     "min_payout": 1.0,
      "max_payout": 100.0
     },
     "youtube": {
-     "rate": 0.4,
-     "min_payout": 4.0,
+     "rate": 0.5,
+     "min_payout": 1.0,
      "max_payout": 100.0
     }
    },
-   "description": "Find campaigns, submit clips, and track what you have earned.",
+   "description": "Funnel Clips Community campaign on TikTok, Instagram, YouTube. Accepting clips. $0.50–$2.00 per 1,000 views; varies by platform.",
+   "status": "Accepting clips",
+   "launched": "2 months ago",
+   "category": "Fortnite",
+   "files": 4,
+   "detail_at": "2026-12-25T21:59:24+00:00",
+   "paid_24h": 0,
+   "left": 532.0,
+   "views_needed": 1000,
+   "account": "Pusnik G",
+   "ok": true,
+   "why_not": [],
+   "flags": [
+    "Material liegt bei (4 Dateien)"
+   ],
+   "score": 3.4,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-11-25T06:19:38+00:00",
+   "id": "6e79148f-eac9-4ba0-8794-ea50f423a8bc",
+   "url": "https://contentrewards.com/c/campaigns/6e79148f-eac9-4ba0-8794-ea50f423a8bc",
+   "title": "The Hunting Wives - Syd Taylor - \"Heaven\"",
+   "brand": "Verge Records",
+   "verified": false,
+   "platforms": [
+    "tiktok"
+   ],
+   "pool": false,
+   "rate": 0.5,
+   "rate_max": 0.5,
+   "spent": 1200.0,
+   "budget": 1500.0,
+   "clippers": 57,
+   "age": "1mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 0.5,
+     "min_payout": 5.0,
+     "max_payout": 250.0
+    }
+   },
+   "description": "Verge Records campaign on TikTok. Accepting clips. $0.50 per 1,000 views.",
    "status": "Accepting clips",
    "launched": "1 month ago",
-   "category": "Poker",
+   "category": "Music",
    "files": 2,
-   "hidden_rules": 1,
-   "detail_at": "2026-12-26T20:58:58+00:00",
+   "hidden_rules": 2,
+   "detail_at": "2026-12-24T22:03:22+00:00",
    "paid_24h": 0,
-   "left": 1000.0,
+   "left": 300.0,
    "views_needed": 10000,
    "account": "Sonstige",
    "ok": false,
    "why_not": [
-    "gesperrt: poker",
-    "Rate 0.4 $ zu niedrig"
+    "Musik"
    ],
    "flags": [
     "Material liegt bei (2 Dateien)",
-    "1 Regel(n) erst nach Beitritt sichtbar"
+    "2 Regel(n) erst nach Beitritt sichtbar"
    ],
-   "score": 3.5,
+   "score": 3.3,
    "joined": null,
    "gone": false
   },
@@ -5336,11 +5375,11 @@
    "pool": false,
    "rate": 0.4,
    "rate_max": 2.0,
-   "spent": 274.0,
+   "spent": 275.0,
    "budget": 1000.0,
    "clippers": 153,
    "age": "4mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "youtube": {
@@ -5375,8 +5414,8 @@
    "category": "Lifestyle",
    "files": 2,
    "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 13.0,
-   "left": 726.0,
+   "paid_24h": 3.0,
+   "left": 725.0,
    "views_needed": 2000,
    "account": "Sonstige",
    "ok": false,
@@ -5385,112 +5424,6 @@
    ],
    "flags": [
     "Material liegt bei (2 Dateien)"
-   ],
-   "score": 3.4,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-12-22T12:49:47+00:00",
-   "id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "url": "https://contentrewards.com/c/campaigns/954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
-   "title": "BrettLiftsXP Fortnite Infinite Clipping Campaign",
-   "brand": "Funnel Clips Community",
-   "verified": false,
-   "platforms": [
-    "tiktok",
-    "instagram",
-    "youtube"
-   ],
-   "pool": false,
-   "rate": 0.5,
-   "rate_max": 2.0,
-   "spent": 468.0,
-   "budget": 1000.0,
-   "clippers": 92,
-   "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 2.0,
-     "min_payout": 2.0,
-     "max_payout": 100.0
-    },
-    "instagram": {
-     "rate": 0.5,
-     "min_payout": 1.0,
-     "max_payout": 100.0
-    },
-    "youtube": {
-     "rate": 0.5,
-     "min_payout": 1.0,
-     "max_payout": 100.0
-    }
-   },
-   "description": "Funnel Clips Community campaign on TikTok, Instagram, YouTube. Accepting clips. $0.50–$2.00 per 1,000 views; varies by platform.",
-   "status": "Accepting clips",
-   "launched": "2 months ago",
-   "category": "Fortnite",
-   "files": 4,
-   "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 1.0,
-   "left": 532.0,
-   "views_needed": 1000,
-   "account": "Pusnik G",
-   "ok": true,
-   "why_not": [],
-   "flags": [
-    "Material liegt bei (4 Dateien)"
-   ],
-   "score": 3.4,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-25T06:19:38+00:00",
-   "id": "6e79148f-eac9-4ba0-8794-ea50f423a8bc",
-   "url": "https://contentrewards.com/c/campaigns/6e79148f-eac9-4ba0-8794-ea50f423a8bc",
-   "title": "The Hunting Wives - Syd Taylor - \"Heaven\"",
-   "brand": "Verge Records",
-   "verified": false,
-   "platforms": [
-    "tiktok"
-   ],
-   "pool": false,
-   "rate": 0.5,
-   "rate_max": 0.5,
-   "spent": 1200.0,
-   "budget": 1500.0,
-   "clippers": 57,
-   "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 0.5,
-     "min_payout": 5.0,
-     "max_payout": 250.0
-    }
-   },
-   "description": "Verge Records campaign on TikTok. Accepting clips. $0.50 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "1 month ago",
-   "category": "Music",
-   "files": 2,
-   "hidden_rules": 2,
-   "detail_at": "2026-12-24T22:03:22+00:00",
-   "paid_24h": 0,
-   "left": 300.0,
-   "views_needed": 10000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "Musik"
-   ],
-   "flags": [
-    "Material liegt bei (2 Dateien)",
-    "2 Regel(n) erst nach Beitritt sichtbar"
    ],
    "score": 3.3,
    "joined": null,
@@ -5509,11 +5442,11 @@
    "pool": false,
    "rate": 0.5,
    "rate_max": 0.5,
-   "spent": 865.0,
+   "spent": 870.0,
    "budget": 1000.0,
    "clippers": 35,
    "age": "3w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5529,14 +5462,81 @@
    "files": 3,
    "hidden_rules": 1,
    "detail_at": "2026-12-26T11:47:35+00:00",
-   "paid_24h": 9.0,
-   "left": 135.0,
+   "paid_24h": 11.0,
+   "left": 130.0,
    "views_needed": 2000,
    "account": "Sonstige",
    "ok": false,
    "why_not": [
     "nicht englisch: arabic",
-    "nur noch 135 $ im Topf"
+    "nur noch 130 $ im Topf"
+   ],
+   "flags": [
+    "Material liegt bei (3 Dateien)",
+    "1 Regel(n) erst nach Beitritt sichtbar"
+   ],
+   "score": 3.2,
+   "joined": null,
+   "gone": false
+  },
+  {
+   "first": "2026-12-24T22:03:22+00:00",
+   "id": "e7d41210-0f7e-4385-87e7-f708d73f6720",
+   "url": "https://contentrewards.com/c/campaigns/e7d41210-0f7e-4385-87e7-f708d73f6720",
+   "title": "Clip Don's Raids (Twitch Raids but on YT)",
+   "brand": "(Parasocial with) Don Benitez",
+   "verified": false,
+   "platforms": [
+    "tiktok",
+    "instagram",
+    "youtube",
+    "x"
+   ],
+   "pool": false,
+   "rate": 0.25,
+   "rate_max": 0.5,
+   "spent": 215.0,
+   "budget": 1000.0,
+   "clippers": 58,
+   "age": "7mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 0.25,
+     "min_payout": 0.25,
+     "max_payout": 250.0
+    },
+    "instagram": {
+     "rate": 0.25,
+     "min_payout": 0.25,
+     "max_payout": 250.0
+    },
+    "youtube": {
+     "rate": 0.5,
+     "min_payout": 0.5,
+     "max_payout": 500.0
+    },
+    "x": {
+     "rate": 0.25,
+     "min_payout": 0.25,
+     "max_payout": 250.0
+    }
+   },
+   "description": "(Parasocial with) Don Benitez campaign on TikTok, Instagram, YouTube, X. Accepting clips. $0.25–$0.50 per 1,000 views; varies by platform.",
+   "status": "Accepting clips",
+   "launched": "7 months ago",
+   "category": "Entertainment",
+   "files": 3,
+   "hidden_rules": 1,
+   "detail_at": "2026-12-24T22:03:22+00:00",
+   "paid_24h": 0,
+   "left": 785.0,
+   "views_needed": 1000,
+   "account": "Pusnik IRL",
+   "ok": false,
+   "why_not": [
+    "Rate 0.25 $ zu niedrig"
    ],
    "flags": [
     "Material liegt bei (3 Dateien)",
@@ -5564,7 +5564,7 @@
    "budget": 1000.0,
    "clippers": 51,
    "age": "4mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5619,7 +5619,7 @@
    "budget": 1000.0,
    "clippers": 61,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -5645,12 +5645,12 @@
    },
    "description": "meow campaign on Instagram, YouTube, TikTok, X. Accepting clips. $0.20 per 1,000 views.",
    "status": "Accepting clips",
-   "launched": "3 weeks ago",
+   "launched": "1 month ago",
    "category": "Entertainment",
    "files": 1,
    "hidden_rules": 1,
-   "detail_at": "2026-12-23T21:59:40+00:00",
-   "paid_24h": 1.0,
+   "detail_at": "2026-12-27T11:54:33+00:00",
+   "paid_24h": 0,
    "left": 820.0,
    "views_needed": 5000,
    "account": "Sonstige",
@@ -5676,16 +5676,17 @@
    "platforms": [
     "tiktok",
     "instagram",
-    "youtube"
+    "youtube",
+    "x"
    ],
    "pool": false,
    "rate": null,
    "rate_max": null,
    "spent": null,
    "budget": null,
-   "clippers": 1200,
+   "clippers": 1300,
    "age": "4d",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {},
    "description": "Lacy — Reach campaign on TikTok, Instagram, YouTube. Accepting clips. $30,000.00 prize pool, split by views and paid when the pool ends.",
@@ -5709,54 +5710,6 @@
   },
   {
    "first": "2026-11-16T07:48:38+00:00",
-   "id": "407756b7-fee5-406b-b116-1c8eafcfac69",
-   "url": "https://contentrewards.com/c/campaigns/407756b7-fee5-406b-b116-1c8eafcfac69",
-   "title": "CIRCE by Zak Azoury — Anime / TV Edits",
-   "brand": "Zak Azoury",
-   "verified": false,
-   "platforms": [
-    "tiktok"
-   ],
-   "pool": false,
-   "rate": 0.25,
-   "rate_max": 0.25,
-   "spent": 621.0,
-   "budget": 1000.0,
-   "clippers": 159,
-   "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
-   "brief": [],
-   "platform_rates": {
-    "tiktok": {
-     "rate": 0.25,
-     "min_payout": 1.0,
-     "max_payout": 100.0
-    }
-   },
-   "description": "Zak Azoury campaign on TikTok. Accepting clips. $0.25 per 1,000 views.",
-   "status": "Accepting clips",
-   "launched": "2 months ago",
-   "category": "Music",
-   "files": 3,
-   "detail_at": "2026-12-24T22:03:22+00:00",
-   "paid_24h": 3.0,
-   "left": 379.0,
-   "views_needed": 4000,
-   "account": "Sonstige",
-   "ok": false,
-   "why_not": [
-    "Musik",
-    "Rate 0.25 $ zu niedrig"
-   ],
-   "flags": [
-    "Material liegt bei (3 Dateien)"
-   ],
-   "score": 2.8,
-   "joined": null,
-   "gone": false
-  },
-  {
-   "first": "2026-11-16T07:48:38+00:00",
    "id": "9efb4281-815f-49ed-85a7-de73c1fb87d8",
    "url": "https://contentrewards.com/c/campaigns/9efb4281-815f-49ed-85a7-de73c1fb87d8",
    "title": "Logo Campaign",
@@ -5775,7 +5728,7 @@
    "budget": 1000.0,
    "clippers": 58,
    "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -5823,6 +5776,54 @@
    "gone": false
   },
   {
+   "first": "2026-11-16T07:48:38+00:00",
+   "id": "407756b7-fee5-406b-b116-1c8eafcfac69",
+   "url": "https://contentrewards.com/c/campaigns/407756b7-fee5-406b-b116-1c8eafcfac69",
+   "title": "CIRCE by Zak Azoury — Anime / TV Edits",
+   "brand": "Zak Azoury",
+   "verified": false,
+   "platforms": [
+    "tiktok"
+   ],
+   "pool": false,
+   "rate": 0.25,
+   "rate_max": 0.25,
+   "spent": 621.0,
+   "budget": 1000.0,
+   "clippers": 159,
+   "age": "2mo",
+   "last": "2026-12-27T11:54:33+00:00",
+   "brief": [],
+   "platform_rates": {
+    "tiktok": {
+     "rate": 0.25,
+     "min_payout": 1.0,
+     "max_payout": 100.0
+    }
+   },
+   "description": "Zak Azoury campaign on TikTok. Accepting clips. $0.25 per 1,000 views.",
+   "status": "Accepting clips",
+   "launched": "2 months ago",
+   "category": "Music",
+   "files": 3,
+   "detail_at": "2026-12-24T22:03:22+00:00",
+   "paid_24h": 1.0,
+   "left": 379.0,
+   "views_needed": 4000,
+   "account": "Sonstige",
+   "ok": false,
+   "why_not": [
+    "Musik",
+    "Rate 0.25 $ zu niedrig"
+   ],
+   "flags": [
+    "Material liegt bei (3 Dateien)"
+   ],
+   "score": 2.7,
+   "joined": null,
+   "gone": false
+  },
+  {
    "first": "2026-11-19T12:18:46+00:00",
    "id": "93546c59-a734-4ec0-aa39-ef1c8265854c",
    "url": "https://contentrewards.com/c/campaigns/93546c59-a734-4ec0-aa39-ef1c8265854c",
@@ -5840,7 +5841,7 @@
    "budget": 4000.0,
    "clippers": 20,
    "age": "2mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "instagram": {
@@ -6024,7 +6025,7 @@
    "budget": null,
    "clippers": 40,
    "age": "3w",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {},
    "description": "Cupid Theory campaign on Instagram, TikTok, YouTube. Accepting clips. $1,000.00 prize pool, split by views and paid when the pool ends.",
@@ -6105,11 +6106,11 @@
    "pool": false,
    "rate": 0.2,
    "rate_max": 0.2,
-   "spent": 538.0,
+   "spent": 540.0,
    "budget": 1000.0,
    "clippers": 29,
    "age": "1mo",
-   "last": "2026-12-26T20:58:58+00:00",
+   "last": "2026-12-27T11:54:33+00:00",
    "brief": [],
    "platform_rates": {
     "tiktok": {
@@ -6130,8 +6131,8 @@
    "files": 1,
    "hidden_rules": 2,
    "detail_at": "2026-12-25T21:59:24+00:00",
-   "paid_24h": 1.0,
-   "left": 462.0,
+   "paid_24h": 2.0,
+   "left": 460.0,
    "views_needed": 25000,
    "account": "Sonstige",
    "ok": false,
