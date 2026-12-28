@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T20:02:46+00:00",
+ "at": "2026-12-28T13:42:57+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 429",
-  "reddit r/GTA6: HTTP 429",
+  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/GTA6: HTTP 404",
   "reddit r/GTA: HTTP 404"
  ],
  "items": [
@@ -10,14 +10,66 @@
    "src": "news",
    "area": "gaming",
    "site": "Insider Gaming",
-   "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
-   "page": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
-   "age_h": 6.4,
-   "id": "n:gta-6-update-has-secretly-fixed-vignette-effect-dataminer-cl",
+   "title": "Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained",
+   "page": "https://insider-gaming.com/mutated-strawberry-gta-6/",
+   "age_h": 1.7,
+   "id": "n:should-you-eat-mutated-strawberry-in-gta-6-both-answers-solu",
    "sites": [
     "Insider Gaming"
    ],
    "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "IGN",
+   "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+   "page": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+   "age_h": 14.2,
+   "id": "n:emergency-doctors-say-they-want-violent-hospital-missions-re",
+   "sites": [
+    "IGN"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+   "page": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+   "age_h": 14.4,
+   "id": "n:youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-don",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
+   "page": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
+   "age_h": 15.7,
+   "id": "n:cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-se",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+   "page": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
+   "age_h": 24.1,
+   "id": "n:gta-6-update-has-secretly-fixed-vignette-effect-dataminer-cl",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": false
   }
  ]
 }
