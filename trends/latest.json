@@ -1,7 +1,7 @@
 {
- "at": "2026-12-28T13:42:57+00:00",
+ "at": "2026-12-29T00:21:01+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 404",
+  "reddit r/LivestreamFail: HTTP 429",
   "reddit r/GTA6: HTTP 404",
   "reddit r/GTA: HTTP 404"
  ],
@@ -9,11 +9,24 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "Polygon",
+   "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
+   "page": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
+   "age_h": 4.1,
+   "id": "n:one-of-gta-6-s-best-missions-is-officially-getting-backlash-",
+   "sites": [
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "Insider Gaming",
-   "title": "Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained",
-   "page": "https://insider-gaming.com/mutated-strawberry-gta-6/",
-   "age_h": 1.7,
-   "id": "n:should-you-eat-mutated-strawberry-in-gta-6-both-answers-solu",
+   "title": "All Safehouses & Places To Sleep in GTA 6",
+   "page": "https://insider-gaming.com/safehouses-gta-6/",
+   "age_h": 4.4,
+   "id": "n:all-safehouses-places-to-sleep-in-gta-6",
    "sites": [
     "Insider Gaming"
    ],
@@ -22,11 +35,24 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "Polygon",
+   "title": "How to hunt animals in GTA 6",
+   "page": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
+   "age_h": 4.6,
+   "id": "n:how-to-hunt-animals-in-gta-6",
+   "sites": [
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "IGN",
-   "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
-   "page": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
-   "age_h": 14.2,
-   "id": "n:emergency-doctors-say-they-want-violent-hospital-missions-re",
+   "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
+   "page": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
+   "age_h": 6.1,
+   "id": "n:gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-pla",
    "sites": [
     "IGN"
    ],
@@ -36,23 +62,10 @@
    "src": "news",
    "area": "gaming",
    "site": "Kotaku",
-   "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
-   "page": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
-   "age_h": 14.4,
-   "id": "n:youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-don",
-   "sites": [
-    "Kotaku"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Kotaku",
-   "title": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
-   "page": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
-   "age_h": 15.7,
-   "id": "n:cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-se",
+   "title": "Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’",
+   "page": "https://kotaku.com/grand-theft-auto-6-gta6-kordell-voice-actor-michael-jai-white-2001014165",
+   "age_h": 8.8,
+   "id": "n:grand-theft-auto-6-actor-says-he-s-not-gonna-play-it-to-me-t",
    "sites": [
     "Kotaku"
    ],
@@ -62,12 +75,51 @@
    "src": "news",
    "area": "gaming",
    "site": "Insider Gaming",
-   "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
-   "page": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
-   "age_h": 24.1,
-   "id": "n:gta-6-update-has-secretly-fixed-vignette-effect-dataminer-cl",
+   "title": "Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained",
+   "page": "https://insider-gaming.com/mutated-strawberry-gta-6/",
+   "age_h": 12.4,
+   "id": "n:should-you-eat-mutated-strawberry-in-gta-6-both-answers-solu",
    "sites": [
     "Insider Gaming"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "IGN",
+   "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+   "page": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+   "age_h": 24.9,
+   "id": "n:emergency-doctors-say-they-want-violent-hospital-missions-re",
+   "sites": [
+    "IGN"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+   "page": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+   "age_h": 25.1,
+   "id": "n:youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-don",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": false
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
+   "page": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
+   "age_h": 26.3,
+   "id": "n:cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-se",
+   "sites": [
+    "Kotaku"
    ],
    "new": false
   }
