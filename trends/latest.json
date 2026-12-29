@@ -1,72 +1,21 @@
 {
- "at": "2026-12-29T13:03:59+00:00",
+ "at": "2026-12-29T21:58:17+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 429",
+  "reddit r/LivestreamFail: HTTP 404",
   "reddit r/GTA6: HTTP 404",
-  "reddit r/GTA: HTTP 404"
+  "reddit r/GTA: HTTP 429"
  ],
  "items": [
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Where is Mandy’s House in GTA 6? Location & How To Enter, Explained",
-   "page": "https://insider-gaming.com/mandys-house-gta-6-location/",
-   "age_h": 1.1,
-   "id": "n:where-is-mandy-s-house-in-gta-6-location-how-to-enter-explai",
+   "site": "Kotaku",
+   "title": "Actor Claims Rockstar Stole His Likeness For GTA 6′s Boobie Ike In New Lawsuit",
+   "page": "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446",
+   "age_h": 6.0,
+   "id": "n:actor-claims-rockstar-stole-his-likeness-for-gta-6-s-boobie-",
    "sites": [
-    "Insider Gaming"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
-   "page": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
-   "age_h": 2.8,
-   "id": "n:-i-took-one-picture-gta-6-cal-actor-bobby-moynihan-says-he-w",
-   "sites": [
-    "IGN"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "Doctors Send Letter to Sam Houser Over GTA VI Hospital Violence",
-   "page": "https://rockstarintel.com/doctors-send-letter-to-sam-houser-over-gta-vi-hospital-violence/",
-   "age_h": 3.0,
-   "id": "n:doctors-send-letter-to-sam-houser-over-gta-vi-hospital-viole",
-   "sites": [
-    "RockstarINTEL"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "RockstarINTEL",
-   "title": "Nexus Mods Is Getting Ready for GTA VI With a New Dedicated Hub",
-   "page": "https://rockstarintel.com/nexus-mods-is-getting-ready-for-gta-vi-with-a-new-dedicated-hub/",
-   "age_h": 3.0,
-   "id": "n:nexus-mods-is-getting-ready-for-gta-vi-with-a-new-dedicated-",
-   "sites": [
-    "RockstarINTEL"
-   ],
-   "new": true
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Eurogamer",
-   "title": "My favourite moment of the year was the worst part of GTA 6",
-   "page": "https://www.eurogamer.net/gta-6-best-of-2026",
-   "age_h": 3.1,
-   "id": "n:my-favourite-moment-of-the-year-was-the-worst-part-of-gta-6",
-   "sites": [
+    "Kotaku",
     "Eurogamer"
    ],
    "new": true
@@ -74,11 +23,76 @@
   {
    "src": "news",
    "area": "gaming",
+   "site": "PC Gamer",
+   "title": "GTA 6 just made me love Crimson Desert even more",
+   "page": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+   "age_h": 4.0,
+   "id": "n:gta-6-just-made-me-love-crimson-desert-even-more",
+   "sites": [
+    "PC Gamer"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "GTA VI Had a Ridiculous Christmas And Here’s How Many Copies It Sold",
+   "page": "https://rockstarintel.com/gta-vi-had-a-ridiculous-christmas-and-heres-how-many-copies-it-sold/",
+   "age_h": 4.4,
+   "id": "n:gta-vi-had-a-ridiculous-christmas-and-here-s-how-many-copies",
+   "sites": [
+    "RockstarINTEL"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Polygon",
+   "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
+   "page": "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
+   "age_h": 4.8,
+   "id": "n:an-unexpected-gta-6-character-can-t-seem-to-stay-out-of-the-",
+   "sites": [
+    "Polygon"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "RockstarINTEL",
+   "title": "Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic",
+   "page": "https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/",
+   "age_h": 5.0,
+   "id": "n:rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic",
+   "sites": [
+    "RockstarINTEL"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Kotaku",
+   "title": "Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: ‘This Is Not A Game, It Is A Reality We Face Every Day’",
+   "page": "https://kotaku.com/grand-theft-auto-6-gta6-hospital-mission-scene-violence-2001014480",
+   "age_h": 5.5,
+   "id": "n:emergency-physicians-ask-rockstar-to-remove-hospital-violenc",
+   "sites": [
+    "Kotaku"
+   ],
+   "new": true
+  },
+  {
+   "src": "news",
+   "area": "gaming",
    "site": "IGN",
-   "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
-   "page": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
-   "age_h": 13.0,
-   "id": "n:actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-",
+   "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
+   "page": "https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
+   "age_h": 6.6,
+   "id": "n:-make-the-fighting-like-gta-6-and-def-jam-vendetta-soulja-bo",
    "sites": [
     "IGN"
    ],
@@ -87,54 +101,41 @@
   {
    "src": "news",
    "area": "gaming",
-   "site": "Polygon",
-   "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
-   "page": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
-   "age_h": 16.8,
-   "id": "n:one-of-gta-6-s-best-missions-is-officially-getting-backlash-",
+   "site": "RockstarINTEL",
+   "title": "GTA VI Actor Suing Rockstar Over Main Character Appearance",
+   "page": "https://rockstarintel.com/gta-vi-actor-suing-rockstar-over-main-character-appearance/",
+   "age_h": 6.7,
+   "id": "n:gta-vi-actor-suing-rockstar-over-main-character-appearance",
    "sites": [
-    "Polygon"
+    "RockstarINTEL"
    ],
-   "new": false
+   "new": true
   },
   {
    "src": "news",
    "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "All Safehouses & Places To Sleep in GTA 6",
-   "page": "https://insider-gaming.com/safehouses-gta-6/",
-   "age_h": 17.1,
-   "id": "n:all-safehouses-places-to-sleep-in-gta-6",
+   "site": "RockstarINTEL",
+   "title": "A Real-World Transit Agency Appears in GTA VI",
+   "page": "https://rockstarintel.com/a-real-world-transit-agency-appears-in-gta-vi/",
+   "age_h": 6.8,
+   "id": "n:a-real-world-transit-agency-appears-in-gta-vi",
    "sites": [
-    "Insider Gaming"
+    "RockstarINTEL"
    ],
-   "new": false
+   "new": true
   },
   {
    "src": "news",
    "area": "gaming",
    "site": "IGN",
-   "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
-   "page": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
-   "age_h": 18.8,
-   "id": "n:gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-pla",
+   "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
+   "page": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
+   "age_h": 7.0,
+   "id": "n:gta-6-is-an-entirely-different-world-when-you-explore-it-on-",
    "sites": [
     "IGN"
    ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Kotaku",
-   "title": "Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’",
-   "page": "https://kotaku.com/grand-theft-auto-6-gta6-kordell-voice-actor-michael-jai-white-2001014165",
-   "age_h": 21.6,
-   "id": "n:grand-theft-auto-6-actor-says-he-s-not-gonna-play-it-to-me-t",
-   "sites": [
-    "Kotaku"
-   ],
-   "new": false
+   "new": true
   }
  ]
 }
