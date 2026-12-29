@@ -1,19 +1,20 @@
-# Trendscout – 29.12.2026 00:21 UTC
+# Trendscout – 29.12.2026 13:03 UTC
 
 Automatisch gesammelt (Reddit, Kick, YouTube-Feeds, Gaming-News), ohne Login/Credits. NEW = beim letzten Lauf noch nicht dabei.
 
 ## GTA-6-News (letzte 30 h, Gaming-Newsseiten)
 Mehrere Quellen = große Geschichte. Für Shorts nur Fakten verwenden, die im verlinkten Artikel stehen; Leaks/Gerüchte als solche benennen.
 
-- NEW One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL – Polygon, vor 4 h → https://www.polygon.com/gta-6-hospital-violence-acep-letter/
-- NEW All Safehouses & Places To Sleep in GTA 6 – Insider Gaming, vor 4 h → https://insider-gaming.com/safehouses-gta-6/
-- NEW How to hunt animals in GTA 6 – Polygon, vor 5 h → https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/
-- NEW GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself – IGN, vor 6 h → https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself
-- NEW Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’ – Kotaku, vor 9 h → https://kotaku.com/grand-theft-auto-6-gta6-kordell-voice-actor-michael-jai-white-2001014165
-- Should You Eat Mutated Strawberry in GTA 6? Both Answers & Solution, Explained – Insider Gaming, vor 12 h → https://insider-gaming.com/mutated-strawberry-gta-6/
-- Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar – IGN, vor 25 h → https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar
-- YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’ – Kotaku, vor 25 h → https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952
-- Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’ – Kotaku, vor 26 h → https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949
+- NEW Where is Mandy’s House in GTA 6? Location & How To Enter, Explained – Insider Gaming, vor 1 h → https://insider-gaming.com/mandys-house-gta-6-location/
+- NEW 'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie – IGN, vor 3 h → https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar
+- NEW Doctors Send Letter to Sam Houser Over GTA VI Hospital Violence – RockstarINTEL, vor 3 h → https://rockstarintel.com/doctors-send-letter-to-sam-houser-over-gta-vi-hospital-violence/
+- NEW Nexus Mods Is Getting Ready for GTA VI With a New Dedicated Hub – RockstarINTEL, vor 3 h → https://rockstarintel.com/nexus-mods-is-getting-ready-for-gta-vi-with-a-new-dedicated-hub/
+- NEW My favourite moment of the year was the worst part of GTA 6 – Eurogamer, vor 3 h → https://www.eurogamer.net/gta-6-best-of-2026
+- NEW Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie – IGN, vor 13 h → https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie
+- One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL – Polygon, vor 17 h → https://www.polygon.com/gta-6-hospital-violence-acep-letter/
+- All Safehouses & Places To Sleep in GTA 6 – Insider Gaming, vor 17 h → https://insider-gaming.com/safehouses-gta-6/
+- GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself – IGN, vor 19 h → https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself
+- Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’ – Kotaku, vor 22 h → https://kotaku.com/grand-theft-auto-6-gta6-kordell-voice-actor-michael-jai-white-2001014165
 
 ## Nicht erreichbar
 
