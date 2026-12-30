@@ -1,23 +1,23 @@
-# Trendscout – 29.12.2026 21:58 UTC
+# Trendscout – 30.12.2026 12:16 UTC
 
 Automatisch gesammelt (Reddit, Kick, YouTube-Feeds, Gaming-News), ohne Login/Credits. NEW = beim letzten Lauf noch nicht dabei.
 
 ## GTA-6-News (letzte 30 h, Gaming-Newsseiten)
 Mehrere Quellen = große Geschichte. Für Shorts nur Fakten verwenden, die im verlinkten Artikel stehen; Leaks/Gerüchte als solche benennen.
 
-- NEW [2 Quellen] Actor Claims Rockstar Stole His Likeness For GTA 6′s Boobie Ike In New Lawsuit – Kotaku, Eurogamer, vor 6 h → https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446
-- NEW GTA 6 just made me love Crimson Desert even more – PC Gamer, vor 4 h → https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/
-- NEW GTA VI Had a Ridiculous Christmas And Here’s How Many Copies It Sold – RockstarINTEL, vor 4 h → https://rockstarintel.com/gta-vi-had-a-ridiculous-christmas-and-heres-how-many-copies-it-sold/
-- NEW An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines – Polygon, vor 5 h → https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/
-- NEW Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic – RockstarINTEL, vor 5 h → https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/
-- NEW Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: ‘This Is Not A Game, It Is A Reality We Face … – Kotaku, vor 6 h → https://kotaku.com/grand-theft-auto-6-gta6-hospital-mission-scene-violence-2001014480
-- NEW 'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game – IGN, vor 7 h → https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar
-- NEW GTA VI Actor Suing Rockstar Over Main Character Appearance – RockstarINTEL, vor 7 h → https://rockstarintel.com/gta-vi-actor-suing-rockstar-over-main-character-appearance/
-- NEW A Real-World Transit Agency Appears in GTA VI – RockstarINTEL, vor 7 h → https://rockstarintel.com/a-real-world-transit-agency-appears-in-gta-vi/
-- NEW GTA 6 Is an Entirely Different World When You Explore It on Foot – IGN, vor 7 h → https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot
+- NEW [4 Quellen] GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness – IGN, RockstarINTEL, Kotaku, Eurogamer, vor 13 h → https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness
+- NEW How To Find Nudist Key Lento Bar In GTA 6—Tiki Touchdown Location – Insider Gaming, vor 0 h → https://insider-gaming.com/nudist-key-lento-location-gta-6-tiki-touchdown/
+- NEW How To Pole Dance As Lucia In GTA VI – RockstarINTEL, vor 1 h → https://rockstarintel.com/how-to-pole-dance-as-lucia-in-gta-vi/
+- NEW GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th) – RockstarINTEL, vor 2 h → https://rockstarintel.com/gta-online-event-week-new-year-2027-weekly-update-december-30th-january-6th/
+- NEW GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC – IGN, vor 3 h → https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc
+- NEW GTA VI’s Unreleased Reduce Vignetting Setting Shown in Action – RockstarINTEL, vor 14 h → https://rockstarintel.com/gta-vis-unreleased-reduce-vignetting-setting-shown-in-action/
+- NEW YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video – Kotaku, vor 14 h → https://kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458
+- GTA 6 just made me love Crimson Desert even more – PC Gamer, vor 18 h → https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/
+- GTA VI Had a Ridiculous Christmas And Here’s How Many Copies It Sold – RockstarINTEL, vor 19 h → https://rockstarintel.com/gta-vi-had-a-ridiculous-christmas-and-heres-how-many-copies-it-sold/
+- Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic – RockstarINTEL, vor 19 h → https://rockstarintel.com/rockstar-updates-gta-vi-to-silently-nerf-gameplay-mechanic/
 
 ## Nicht erreichbar
 
-- reddit r/LivestreamFail: HTTP 404
+- reddit r/LivestreamFail: HTTP 429
 - reddit r/GTA6: HTTP 404
-- reddit r/GTA: HTTP 429
+- reddit r/GTA: HTTP 404
