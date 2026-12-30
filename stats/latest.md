@@ -1,4 +1,4 @@
-# Zahlen – Stand 30.12.2026 13:56 (Europe/Berlin)
+# Zahlen – Stand 30.12.2026 23:12 (Europe/Berlin)
 
 Öffentliche Zahlen der eigenen Posts, ohne Login gesammelt. `+24h` = Zuwachs seit der Messung vor etwa einem Tag, `24h` = Views einen Tag nach Veröffentlichung.
 
@@ -33,7 +33,7 @@ Posts gezählt: 35 · Views gesamt: 12.268 · Zuwachs 24 h: 0
 | 2026-11-18 | youtube | TJR On His Older Brother ❤️ #TJR #shorts | 0 | 0 | 0 | 0 | TJR |
 
 ## Pusnik G
-Posts gezählt: 55 · Views gesamt: 26.266 · Zuwachs 24 h: 11
+Posts gezählt: 55 · Views gesamt: 26.268 · Zuwachs 24 h: 7
 
 | Datum | Plattform | Titel | Views | +24h | 24h | Likes | Kampagne |
 |---|---|---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Posts gezählt: 55 · Views gesamt: 26.266 · Zuwachs 24 h: 11
 | 2026-11-29 | youtube | GTA 6 on PC? Remember GTA V's 19-Month Wait #sho | 365 | 0 | 221 | 3 |  |
 | 2026-11-28 | tiktok | GTA 6 Game Awards nominations: 8, the most of an | 482 | 1 | 228 | 13 |  |
 | 2026-11-28 | youtube | GTA 6 Game Awards: 8 Nominations Before Launch # | 268 | 0 | 265 | 0 |  |
-| 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 245 | 2 | 223 | 3 |  |
+| 2026-11-27 | tiktok | GTA protagonists ranked: Tommy, CJ, Niko, the GT | 245 | 0 | 223 | 3 |  |
 | 2026-11-27 | youtube | GTA Protagonists Ranked: Is CJ Still #1? #shorts | 1.282 | 0 | 1.205 | 25 |  |
 | 2026-11-26 | tiktok | GTA 5 vs GTA 6: thirteen years and three console | 254 | 0 | 192 | 2 |  |
 | 2026-11-26 | youtube | GTA 5 to GTA 6: 13 Years Later #shorts | 1.003 | 0 | 865 | 9 |  |
@@ -57,7 +57,7 @@ Posts gezählt: 55 · Views gesamt: 26.266 · Zuwachs 24 h: 11
 | 2026-11-23 | youtube | GTA 6 Map: Where Are You Going First? #shorts | 214 | 0 | 193 | 0 |  |
 | 2026-11-22 | tiktok | GTA 6 story or pure chaos, what are you doing fi | 217 | 0 | 216 | 0 |  |
 | 2026-11-22 | youtube | GTA 6: Story First or Chaos First? #shorts | 87 | 0 | 85 | 2 |  |
-| 2026-11-21 | tiktok | GTA 6 characters debate: Jason or Lucia, who's t | 224 | 1 | 217 | 5 |  |
+| 2026-11-21 | tiktok | GTA 6 characters debate: Jason or Lucia, who's t | 224 | 0 | 217 | 5 |  |
 | 2026-11-21 | youtube | GTA 6 Characters: Jason or Lucia? #shorts | 497 | 0 | 486 | 12 |  |
 | 2026-11-20 | tiktok | GTA 6 story tip: don't rush it, explore Leonida  | 254 | 0 | 243 | 8 |  |
 | 2026-11-20 | youtube | Don't Rush GTA 6. Here's Why #shorts | 368 | 0 | 356 | 3 |  |
@@ -66,7 +66,7 @@ Posts gezählt: 55 · Views gesamt: 26.266 · Zuwachs 24 h: 11
 | Kampagne | Clips | Views gesamt | bester Clip | über der Schwelle |
 |---|---|---|---|---|
 | Streamhouse LA | 17 | 6.446 | 856 | – |
-| Kai Cenat GTA 6 | 8 | 11.972 | 6.578 | – |
+| Kai Cenat GTA 6 | 8 | 11.974 | 6.578 | – |
 | TJR | 17 | 4.973 | 748 | 0 von 17 |
 | Warzone S1 | 6 | 1.487 | 255 | – |
 | MW4 DMZ | 3 | 783 | 278 | – |
