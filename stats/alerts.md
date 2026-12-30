@@ -1,6 +1,6 @@
-# Alarme – Stand 30.12.2026 14:11 (Europe/Berlin)
+# Alarme – Stand 30.12.2026 19:40 (Europe/Berlin)
 
-stand_utc: 2026-12-30T13:11:49Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2026-12-30T18:40:44Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
