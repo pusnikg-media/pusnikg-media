@@ -1477,10 +1477,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-11-27T12:19:00+00:00",
-349700.0
-],
-[
 "2026-11-27T18:09:42+00:00",
 349800.0
 ],
@@ -1635,6 +1631,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 378100.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+380400.0
 ]
 ],
 "id": "14f743b2-c5ca-4f3e-8c0d-3010c485005d",
@@ -1651,11 +1651,11 @@
 "pool": false,
 "rate": 0.7,
 "rate_max": 0.7,
-"spent": 378100.0,
+"spent": 380400.0,
 "budget": 387400.0,
-"clippers": 368,
+"clippers": 369,
 "age": "1y",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [
 "Ne pas dénigrer l'image de Yomi Denzel et d'autres créateurs",
 "Content requirements",
@@ -1692,7 +1692,7 @@
 "hidden_rules": 0,
 "views": 797600000,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 0
+"paid_24h": 2300.0
 },
 "791ad52c-a938-48b3-8f7e-f43ca10b110c": {
 "first": "2026-11-16T07:48:38+00:00",
@@ -2778,10 +2778,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-30500.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 31400.0
 ],
@@ -2936,6 +2932,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 35100.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+35300.0
 ]
 ],
 "id": "188c3e39-7850-4896-94df-e7a5be0cfec3",
@@ -2952,11 +2952,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 35145.0,
-"budget": 110065.0,
+"spent": 35300.0,
+"budget": 110100.0,
 "clippers": 1100,
 "age": "5mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "youtube": {
@@ -2987,7 +2987,7 @@
 "files": 2,
 "hidden_rules": 1,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 300.0
+"paid_24h": 400.0
 },
 "a1cefc3b-4533-438f-8e70-a7299550f1cf": {
 "first": "2026-11-16T07:48:38+00:00",
@@ -3484,10 +3484,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-16800.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 16800.0
 ],
@@ -3642,6 +3638,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 20200.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+20300.0
 ]
 ],
 "id": "0afd04db-e183-4411-9957-0b890ef272b5",
@@ -3657,11 +3657,11 @@
 "pool": false,
 "rate": 0.8,
 "rate_max": 0.8,
-"spent": 20215.0,
+"spent": 20300.0,
 "budget": 26300.0,
 "clippers": 150,
 "age": "3mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -3686,15 +3686,11 @@
 "category": "Entertainment",
 "files": 2,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 500.0
+"paid_24h": 600.0
 },
 "485fd01a-6710-4cce-a0e7-723de8990827": {
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
-[
-"2026-12-11T22:08:51+00:00",
-501.0
-],
 [
 "2026-12-12T20:54:02+00:00",
 511.0
@@ -3850,6 +3846,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1700.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1700.0
 ]
 ],
 "id": "485fd01a-6710-4cce-a0e7-723de8990827",
@@ -3865,15 +3865,15 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 1700.0,
+"spent": 1717.0,
 "budget": 2000.0,
-"clippers": 144,
+"clippers": 145,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [
 "MUST HAVE: \"The Other Side of Hard with Ken Rideout\" on screen for the full clip. Clips without it are rejected",
 "MUST BE 25 to 60 seconds. Shorter or longer clips are rejected",
-"Clip only from the nine linked full episodes: Dustin Poirier, Missy Franklin, Trent Dilfer, Todd Chrisley, Shawn Johnson East, Chris Herren, Greg Kelley, Rich Roll and Casey Neistat",
+"Clip only from the ten linked full episodes: Mike Posner, Dustin Poirier, Missy Franklin, Todd Chrisley, Trent Dilfer, Shawn Johnson East, Chris Herren, Greg Kelley, Rich Roll and Casey Neistat",
 "Open on a confession, a hard number or a strong claim in the first 3 seconds",
 "One complete story per clip with a clear ending",
 "9:16 vertical, burned-in captions, original audio",
@@ -3885,12 +3885,12 @@
 "Greg Kelley was wrongly convicted and later exonerated. Clips must make that clear. Never caption or title him as guilty",
 "Dustin Poirier clips about his 2026 airport arrest must tell it the way he does in the episode. No mocking or bait titles",
 "Priority episode this week: Dustin Poirier. Strong moments: boot camp on prison grounds (06:09), letters from Jolie (08:08), still working a day job in the UFC (34:16), beating Conor (1:00:45), in bed with the belt (1:06:18), Khabib sells the shirt (1:12:16), retiring was not a relief (1:23:36), not a drop since (1:27:56)",
+"TOP PRIORITY: Mike Posner on why Dave Portnoy still has a problem with him (2:26:42 to 2:31:00). Ken asks why Portnoy is still upset with him. Mike says he doesn't remember what happened, that his head was \"pretty far up my own behind\" back then, that he may owe Portnoy an apology and wants to clear it up, then explains how promoters booked him into shows that were too big. Ken posted his own version on Instagram (linked under Reference materials) - cut your own version from the full episode, don't repost his. Other strong Posner moments: celebrity famous, funeral famous (10:34), meeting Jay-Z (1:09:39), \"nobody has heard it\" (1:19:33), \"Am I going to die?\" \"I don't know, sir.\" (1:53:18), the summit is only halfway (2:17:29)",
 "Also a priority: Missy Franklin, her clips are performing well. Strong moments: Olympic Trials at 13 (09:31), London gold and the world record (19:42), learning to fail (37:19), turning down the money to stay amateur (39:40), Rio and the hardest eight days of her life (45:27), retiring at 23 (50:36)",
 "New: Trent Dilfer. Strong moments: $472 a month before the draft (33:17), Brady with a scalpel (46:32), Sam Gash grabs his pads at the Super Bowl (1:21:51), he won the Super Bowl at 60 percent (1:24:31), 218 rounds of golf (1:35:24), sleeping in his office (1:46:46)",
 "New: Todd Chrisley. Strong moments: money is an amplifier (01:48), the $800 tip and the red carpet (13:05), the walk from the library (1:49:57), time, not chores (1:57:26), not her last love (2:20:25)",
 "Dustin's Tijuana and sweat lodge segments: tell it as his story only. No health or medical claims",
-"Trent Dilfer: do not clip the section about losing his son Trevin (2:06:45 to 2:16:42). Skip his pain medication talk, the Aaron Rodgers section and the Titans ownership talk. Do not name his high school players. Say the Ravens did not re-sign him, never that he was cut or released",
-"Todd Chrisley: no statement on guilt or innocence. Tell the conviction and the pardon the way he does, with no political bait titles. Do not clip Julie's diagnosis, and do not name or mock prison staff"
+"Trent Dilfer: do not clip the section about losing his son Trevin (2:06:45 to 2:16:42). Skip his pain medication talk, the Aaron Rodgers section and the Titans ownership talk. Do not name his high school players. Say the Ravens did not re-sign him, never that he was cut or released"
 ],
 "platform_rates": {
 "tiktok": {
@@ -3913,18 +3913,14 @@
 "status": "Accepting clips",
 "launched": "1 month ago",
 "category": "Interview Podcast",
-"files": 9,
-"views": 3400000,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"files": 11,
+"views": 3700000,
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 100.0
 },
 "18496202-6029-4a29-a44c-9fc33678fcb9": {
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
-[
-"2026-12-11T22:08:51+00:00",
-18100.0
-],
 [
 "2026-12-12T20:54:02+00:00",
 18100.0
@@ -4080,6 +4076,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 19900.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+19900.0
 ]
 ],
 "id": "18496202-6029-4a29-a44c-9fc33678fcb9",
@@ -4095,11 +4095,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 19902.0,
+"spent": 19900.0,
 "budget": 23000.0,
 "clippers": 98,
 "age": "4mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -5187,10 +5187,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-8500.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 8500.0
 ],
@@ -5345,6 +5341,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 8900.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+8900.0
 ]
 ],
 "id": "488d8a64-6c64-446d-8038-b74001934705",
@@ -5362,11 +5362,11 @@
 "pool": false,
 "rate": 0.7,
 "rate_max": 1.5,
-"spent": 8891.0,
+"spent": 8900.0,
 "budget": 11500.0,
 "clippers": 94,
 "age": "3mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -5610,10 +5610,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-11-24T06:18:36+00:00",
-2500.0
-],
-[
 "2026-11-24T12:21:05+00:00",
 2200.0
 ],
@@ -5768,6 +5764,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1700.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1700.0
 ]
 ],
 "id": "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a",
@@ -5783,11 +5783,11 @@
 "pool": false,
 "rate": 2.0,
 "rate_max": 2.0,
-"spent": 1700.0,
+"spent": 1676.0,
 "budget": 5000.0,
 "clippers": 75,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -5812,7 +5812,7 @@
 "category": "Politics",
 "files": 2,
 "hidden_rules": 1,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "2ade1fa0-ef91-40c6-af02-6ec52d2f5685": {
@@ -6145,10 +6145,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-2600.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 2700.0
 ],
@@ -6303,6 +6299,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 2900.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+2900.0
 ]
 ],
 "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
@@ -6318,11 +6318,11 @@
 "pool": false,
 "rate": 3.0,
 "rate_max": 3.0,
-"spent": 2880.0,
+"spent": 2900.0,
 "budget": 4000.0,
 "clippers": 3300,
 "age": "7mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -6348,7 +6348,7 @@
 "files": 2,
 "hidden_rules": 4,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 100.0
+"paid_24h": 0
 },
 "5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91": {
 "first": "2026-11-16T07:48:38+00:00",
@@ -7423,10 +7423,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-1500.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 1500.0
 ],
@@ -7581,6 +7577,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1800.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1800.0
 ]
 ],
 "id": "722616d3-c98e-4821-810c-f2d88c0edee5",
@@ -7594,11 +7594,11 @@
 "pool": false,
 "rate": 1.5,
 "rate_max": 1.5,
-"spent": 1840.0,
+"spent": 1800.0,
 "budget": 3000.0,
 "clippers": 1100,
 "age": "3mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -7828,10 +7828,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-1600.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 1600.0
 ],
@@ -7986,6 +7982,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1700.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1700.0
 ]
 ],
 "id": "5e5be7d5-2a2e-4bf1-b017-5e5d956ec269",
@@ -8003,7 +8003,7 @@
 "budget": 2000.0,
 "clippers": 988,
 "age": "7mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "youtube": {
@@ -8620,10 +8620,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-1700.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 1800.0
 ],
@@ -8778,6 +8774,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 2100.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+2100.0
 ]
 ],
 "id": "25533ec6-2d77-471d-9c90-7e095b522e66",
@@ -8796,7 +8796,7 @@
 "budget": 2900.0,
 "clippers": 22,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -9402,10 +9402,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-637.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 637.0
 ],
@@ -9559,6 +9555,10 @@
 ],
 [
 "2027-01-01T13:48:46+00:00",
+647.0
+],
+[
+"2027-01-01T22:48:50+00:00",
 647.0
 ]
 ],
@@ -9578,7 +9578,7 @@
 "budget": 1000.0,
 "clippers": 51,
 "age": "4mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -9597,16 +9597,12 @@
 "launched": "4 months ago",
 "category": "Gaming",
 "files": 2,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "9efb4281-815f-49ed-85a7-de73c1fb87d8": {
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
-[
-"2026-12-11T22:08:51+00:00",
-816.0
-],
 [
 "2026-12-12T20:54:02+00:00",
 816.0
@@ -9761,6 +9757,10 @@
 ],
 [
 "2027-01-01T13:48:46+00:00",
+816.0
+],
+[
+"2027-01-01T22:48:50+00:00",
 816.0
 ]
 ],
@@ -9782,7 +9782,7 @@
 "budget": 1000.0,
 "clippers": 58,
 "age": "3mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -9817,10 +9817,6 @@
 "407756b7-fee5-406b-b116-1c8eafcfac69": {
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
-[
-"2026-12-11T22:08:51+00:00",
-572.0
-],
 [
 "2026-12-12T20:54:02+00:00",
 581.0
@@ -9976,6 +9972,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 636.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+636.0
 ]
 ],
 "id": "407756b7-fee5-406b-b116-1c8eafcfac69",
@@ -9993,7 +9993,7 @@
 "budget": 1000.0,
 "clippers": 159,
 "age": "3mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -11760,10 +11760,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-1900.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 1900.0
 ],
@@ -11918,6 +11914,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 2000.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+2000.0
 ]
 ],
 "id": "19859ab5-057c-4cff-847c-93155c896827",
@@ -11933,11 +11933,11 @@
 "pool": false,
 "rate": 1.5,
 "rate_max": 1.5,
-"spent": 1980.0,
+"spent": 2000.0,
 "budget": 2500.0,
 "clippers": 141,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [
 "NEWEST EPISODE - CLIP THIS ONE:",
 "youtu.be/6B-CiNL3-4I",
@@ -11984,10 +11984,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-4800.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 4800.0
 ],
@@ -12142,6 +12138,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 4800.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+4800.0
 ]
 ],
 "id": "a696e6af-18aa-4320-a61e-32e3bcf40a44",
@@ -12162,7 +12162,7 @@
 "budget": 5000.0,
 "clippers": 27,
 "age": "3mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -13222,10 +13222,6 @@
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-1600.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 1600.0
 ],
@@ -13380,6 +13376,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1700.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1700.0
 ]
 ],
 "id": "b237ddaf-6320-48da-b7d7-a8d8791eb30e",
@@ -13399,7 +13399,7 @@
 "budget": 2000.0,
 "clippers": 23,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -15229,77 +15229,6 @@
 "detail_at": "2026-11-16T07:48:38+00:00",
 "paid_24h": 100.0
 },
-"3eed4d79-3d77-4704-9356-e1da545e6043": {
-"first": "2026-11-16T07:48:38+00:00",
-"hist": [
-[
-"2026-11-16T07:48:38+00:00",
-694.0
-],
-[
-"2026-11-16T07:54:24+00:00",
-694.0
-],
-[
-"2026-11-16T12:14:18+00:00",
-702.0
-],
-[
-"2026-11-16T12:36:42+00:00",
-692.0
-],
-[
-"2026-11-17T06:21:27+00:00",
-607.0
-],
-[
-"2026-11-17T18:15:18+00:00",
-615.0
-]
-],
-"id": "3eed4d79-3d77-4704-9356-e1da545e6043",
-"url": "https://contentrewards.com/c/campaigns/3eed4d79-3d77-4704-9356-e1da545e6043",
-"title": "Marc Simoncini ultimate x Virality®",
-"brand": "ViralClips",
-"verified": false,
-"platforms": [
-"instagram"
-],
-"pool": false,
-"rate": 1.0,
-"rate_max": 1.0,
-"spent": 615.0,
-"budget": 2000.0,
-"clippers": 50,
-"age": "2w",
-"last": "2026-11-17T18:15:18+00:00",
-"brief": [
-"🎬 Brief de campagne – Marc Simoncini x UNBX",
-"Merci de respecter les consignes suivantes pour que vos vidéos soient validées :",
-"ONLY FRENCH ACCOUNT",
-"🇫🇷 Comptes français uniquement : les publications doivent être réalisées depuis des comptes français.",
-"📱 Instagram uniquement : les clips doivent être publiés exclusivement sur Instagram (Reels).",
-"🏷️ Tag obligatoire : mentionnez @Marc_simoncini sur chaque clip publié.",
-"🎙️ Contenu : utilisez les passages de Marc Simoncini dans le podcast UNBX qui sont en lien de cette campagne !",
-"🚫 Contenus interdits : aucun contenu raciste, haineux, discriminatoire, violent ou offensant ne sera accepté.",
-"⚠️ Toute vidéo ne respectant pas ces consignes pourra être refusée et ne sera pas comptabilisée dans la campagne."
-],
-"platform_rates": {
-"instagram": {
-"rate": 1.0,
-"min_payout": 3.0,
-"max_payout": 100.0
-}
-},
-"description": "Campagne de clipping pour Marc Simoncini",
-"status": "Accepting clips",
-"launched": "2 weeks ago",
-"category": "Entertainment",
-"files": 1,
-"views": 860900,
-"detail_at": "2026-11-16T07:48:38+00:00",
-"paid_24h": 8.0
-},
 "6711aef7-f017-4b92-a02b-2dad1e211ea9": {
 "first": "2026-11-16T07:48:38+00:00",
 "hist": [
@@ -15871,6 +15800,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 4600.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+4600.0
 ]
 ],
 "id": "f460c271-fa15-4af4-8de3-4b13c448747d",
@@ -15891,7 +15824,7 @@
 "budget": 7000.0,
 "clippers": 71,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -15926,10 +15859,6 @@
 "796d5d55-c4ae-4172-9670-4afd85668a4d": {
 "first": "2026-11-16T18:15:41+00:00",
 "hist": [
-[
-"2026-11-28T12:07:16+00:00",
-5100.0
-],
 [
 "2026-11-28T18:03:32+00:00",
 5100.0
@@ -16085,6 +16014,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 8800.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+8800.0
 ]
 ],
 "id": "796d5d55-c4ae-4172-9670-4afd85668a4d",
@@ -16105,7 +16038,7 @@
 "budget": 10000.0,
 "clippers": 121,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -16135,7 +16068,7 @@
 "category": "Hip-Hop & Rap",
 "files": 4,
 "detail_at": "2026-12-30T22:49:02+00:00",
-"paid_24h": 0
+"paid_24h": 100.0
 },
 "51fa8c57-fb2f-44e0-b3a8-158f96cbf018": {
 "first": "2026-11-16T18:15:41+00:00",
@@ -16884,10 +16817,6 @@
 "first": "2026-11-17T06:21:27+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-326.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 326.0
 ],
@@ -17042,6 +16971,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 330.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+330.0
 ]
 ],
 "id": "bb11120c-865b-4d12-911f-aec4e701767c",
@@ -17060,7 +16993,7 @@
 "budget": 1000.0,
 "clippers": 149,
 "age": "4mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -17080,7 +17013,7 @@
 "category": "Sports",
 "files": 1,
 "hidden_rules": 2,
-"detail_at": "2026-12-29T13:44:00+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "8caf0f44-74d4-4632-b3a0-8fd9e953101d": {
@@ -17357,72 +17290,9 @@
 "detail_at": "2026-11-17T12:08:28+00:00",
 "paid_24h": 277.0
 },
-"42086467-e927-4418-92e1-b6a5700ccc57": {
-"first": "2026-11-17T12:08:28+00:00",
-"hist": [
-[
-"2026-11-17T12:08:28+00:00",
-12500.0
-],
-[
-"2026-11-17T18:15:18+00:00",
-13700.0
-]
-],
-"id": "42086467-e927-4418-92e1-b6a5700ccc57",
-"url": "https://contentrewards.com/c/campaigns/42086467-e927-4418-92e1-b6a5700ccc57",
-"title": "Ring - Drone Cam Launch Clipping",
-"brand": "Clipping Culture",
-"verified": true,
-"platforms": [
-"tiktok",
-"instagram",
-"youtube"
-],
-"pool": false,
-"rate": 2.5,
-"rate_max": 2.5,
-"spent": 13700.0,
-"budget": 26300.0,
-"clippers": 259,
-"age": "6d",
-"last": "2026-11-17T18:15:18+00:00",
-"brief": [],
-"platform_rates": {
-"tiktok": {
-"rate": 2.5,
-"up_to": true,
-"min_payout": 2.5,
-"max_payout": 1250.0
-},
-"instagram": {
-"rate": 1.85,
-"min_payout": 1.85,
-"max_payout": 1250.0
-},
-"youtube": {
-"rate": 2.5,
-"up_to": true,
-"min_payout": 2.5,
-"max_payout": 1250.0
-}
-},
-"description": "Clip videos of the new Ring Drone Cam. Make the Ring Drone Cam the main product in every post. Post to TikTok, Instagram Reels, and/or YouTube Shorts.",
-"status": "Accepting clips",
-"launched": "6 days ago",
-"category": "Entertainment",
-"by_country": "TikTok YouTube Pak, Ind, Ban Bangladesh, India, Pakistan Not paid Other countries $2.50/1K No country data Not paid",
-"files": 1,
-"detail_at": "2026-11-17T12:08:28+00:00",
-"paid_24h": 1200.0
-},
 "45508e74-e67d-4922-b89d-53dafe4cf70d": {
 "first": "2026-11-17T12:08:28+00:00",
 "hist": [
-[
-"2026-12-11T22:08:51+00:00",
-1200.0
-],
 [
 "2026-12-12T20:54:02+00:00",
 1200.0
@@ -17578,6 +17448,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1300.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1300.0
 ]
 ],
 "id": "45508e74-e67d-4922-b89d-53dafe4cf70d",
@@ -17596,7 +17470,7 @@
 "budget": 1500.0,
 "clippers": 26,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -18393,47 +18267,6 @@
 "detail_at": "2026-12-29T13:44:00+00:00",
 "paid_24h": 0
 },
-"60918377-62b2-48c4-abc9-9a2f7ad10b50": {
-"first": "2026-11-17T18:15:18+00:00",
-"hist": [
-[
-"2026-11-17T18:15:18+00:00",
-895.0
-]
-],
-"id": "60918377-62b2-48c4-abc9-9a2f7ad10b50",
-"url": "https://contentrewards.com/c/campaigns/60918377-62b2-48c4-abc9-9a2f7ad10b50",
-"title": "[EASY $] POST VIRAL SHE WANT TREND",
-"brand": "Duetti",
-"verified": false,
-"platforms": [
-"tiktok"
-],
-"pool": false,
-"rate": 1.25,
-"rate_max": 1.25,
-"spent": 895.0,
-"budget": 1000.0,
-"clippers": 18,
-"age": "4d",
-"last": "2026-11-17T18:15:18+00:00",
-"brief": [],
-"platform_rates": {
-"tiktok": {
-"rate": 1.25,
-"min_payout": 1.25,
-"max_payout": 100.0
-}
-},
-"description": "Jump on the “she want…” trend with Nardo Wick – “Wicked Witch” 🧙‍♀️ Make slideshows of celebrities rocking different brands, timed to each brand drop in the song. No face needed. Use the official sound, keep it audible, originals only. No reposts or fake views. Get paid per view 💸",
-"status": "Accepting clips",
-"launched": "4 days ago",
-"category": "Music",
-"files": 3,
-"hidden_rules": 1,
-"detail_at": "2026-11-17T18:15:18+00:00",
-"paid_24h": 0
-},
 "14d3e6c7-be7a-4650-b9fd-e35cb38a0ed2": {
 "first": "2026-11-17T18:15:18+00:00",
 "hist": [
@@ -18594,10 +18427,6 @@
 "first": "2026-11-18T06:24:15+00:00",
 "hist": [
 [
-"2026-12-10T21:02:13+00:00",
-3200.0
-],
-[
 "2026-12-11T22:08:51+00:00",
 3200.0
 ],
@@ -18752,6 +18581,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 7300.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+7500.0
 ]
 ],
 "id": "40046522-56d9-45ad-9198-faea8eca90c6",
@@ -18764,13 +18597,13 @@
 "instagram"
 ],
 "pool": false,
-"rate": 0.5,
-"rate_max": 0.5,
-"spent": 7300.0,
-"budget": 7900.0,
-"clippers": 42,
+"rate": 0.3,
+"rate_max": 0.3,
+"spent": 7500.0,
+"budget": 9400.0,
+"clippers": 43,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -18790,7 +18623,7 @@
 "category": "Music",
 "files": 1,
 "detail_at": "2026-12-31T22:43:09+00:00",
-"paid_24h": 0
+"paid_24h": 200.0
 },
 "985dc674-c75e-44fc-ac87-1b1506324389": {
 "first": "2026-11-18T06:24:15+00:00",
@@ -20639,10 +20472,6 @@
 "first": "2026-11-19T12:18:46+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-3600.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 3700.0
 ],
@@ -20797,6 +20626,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 3800.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+3800.0
 ]
 ],
 "id": "93546c59-a734-4ec0-aa39-ef1c8265854c",
@@ -20815,7 +20648,7 @@
 "budget": 4000.0,
 "clippers": 20,
 "age": "3mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -20831,10 +20664,10 @@
 },
 "description": "Deniz Inan Clipping campaign on Instagram, TikTok. Accepting clips. $1.00 per 1,000 views.",
 "status": "Accepting clips",
-"launched": "2 months ago",
+"launched": "3 months ago",
 "category": "Lifestyle",
 "files": 3,
-"detail_at": "2026-12-29T13:44:00+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "6d11ea9e-b814-494a-a135-30dcbcc39645": {
@@ -21728,10 +21561,6 @@
 "first": "2026-11-20T06:24:15+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-4600.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 4700.0
 ],
@@ -21886,6 +21715,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 9500.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+9600.0
 ]
 ],
 "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
@@ -21902,11 +21735,11 @@
 "pool": false,
 "rate": 2.0,
 "rate_max": 2.0,
-"spent": 9500.0,
+"spent": 9600.0,
 "budget": 12400.0,
-"clippers": 121,
+"clippers": 122,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -21936,7 +21769,7 @@
 "category": "Music",
 "files": 2,
 "detail_at": "2026-12-31T22:43:09+00:00",
-"paid_24h": 0
+"paid_24h": 300.0
 },
 "c8248144-389f-411c-9940-5abbb0a5f2ce": {
 "first": "2026-11-20T06:24:15+00:00",
@@ -22013,10 +21846,6 @@
 "1077608b-3026-4535-9cf4-7990aa95d64f": {
 "first": "2026-11-20T06:24:15+00:00",
 "hist": [
-[
-"2026-12-11T22:08:51+00:00",
-2600.0
-],
 [
 "2026-12-12T20:54:02+00:00",
 2600.0
@@ -22172,6 +22001,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 2600.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+2600.0
 ]
 ],
 "id": "1077608b-3026-4535-9cf4-7990aa95d64f",
@@ -22190,7 +22023,7 @@
 "budget": 2700.0,
 "clippers": 14,
 "age": "9mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -22209,7 +22042,7 @@
 "launched": "9 months ago",
 "category": "Entertainment",
 "files": 1,
-"detail_at": "2026-12-29T13:44:00+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "e9a910b6-2d87-41af-9438-6b568f3436c3": {
@@ -22672,10 +22505,6 @@
 "first": "2026-11-20T18:17:02+00:00",
 "hist": [
 [
-"2026-11-28T06:20:17+00:00",
-1300.0
-],
-[
 "2026-11-28T12:07:16+00:00",
 1400.0
 ],
@@ -22830,6 +22659,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 3500.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+3500.0
 ]
 ],
 "id": "586210f7-cf29-438c-886d-66f18f73839a",
@@ -22844,11 +22677,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 3500.0,
+"spent": 3516.0,
 "budget": 4000.0,
 "clippers": 93,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -22867,7 +22700,7 @@
 "launched": "1 month ago",
 "category": "Lifestyle",
 "files": 1,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "168599e4-92fa-4e52-9ef6-2556a30381e7": {
@@ -23184,10 +23017,6 @@
 "first": "2026-11-21T18:00:14+00:00",
 "hist": [
 [
-"2026-12-06T14:32:10+00:00",
-1100.0
-],
-[
 "2026-12-06T23:28:05+00:00",
 1100.0
 ],
@@ -23342,6 +23171,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 3100.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+3100.0
 ]
 ],
 "id": "079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
@@ -23357,11 +23190,11 @@
 "pool": false,
 "rate": 1.5,
 "rate_max": 1.5,
-"spent": 3100.0,
+"spent": 3135.0,
 "budget": 4600.0,
 "clippers": 122,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -23382,10 +23215,10 @@
 },
 "description": "Clipperazzi campaign on TikTok, Instagram, YouTube. Accepting clips. $1.50 per 1,000 views.",
 "status": "Accepting clips",
-"launched": "1 month ago",
+"launched": "2 months ago",
 "category": "Mobile App",
 "files": 1,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 100.0,
 "hidden_rules": 1
 },
@@ -25373,10 +25206,6 @@
 "first": "2026-11-24T06:18:36+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-3500.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 3500.0
 ],
@@ -25531,6 +25360,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 3500.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+3500.0
 ]
 ],
 "id": "ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4",
@@ -25546,11 +25379,11 @@
 "pool": false,
 "rate": 0.5,
 "rate_max": 1.5,
-"spent": 3500.0,
+"spent": 3534.0,
 "budget": 5000.0,
 "clippers": 17,
 "age": "4mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -25574,7 +25407,7 @@
 "launched": "4 months ago",
 "category": "Personal Brand",
 "files": 1,
-"detail_at": "2026-12-29T13:44:00+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "93b81d7f-211f-4961-95c7-93b2b78f087d": {
@@ -25906,10 +25739,6 @@
 "first": "2026-11-24T12:21:05+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-1400.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 1400.0
 ],
@@ -26064,6 +25893,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1600.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1600.0
 ]
 ],
 "id": "ebc7dd27-5d08-4d06-86d5-659706286077",
@@ -26082,7 +25915,7 @@
 "budget": 2000.0,
 "clippers": 70,
 "age": "6mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -26102,7 +25935,7 @@
 "category": "Lifestyle",
 "files": 4,
 "detail_at": "2026-12-31T22:43:09+00:00",
-"paid_24h": 100.0
+"paid_24h": 0
 },
 "71e3d612-5b75-4b30-941b-afb7e0cac36d": {
 "first": "2026-11-24T12:21:05+00:00",
@@ -26281,10 +26114,6 @@
 "first": "2026-11-24T18:10:27+00:00",
 "hist": [
 [
-"2026-11-30T12:28:36+00:00",
-886.0
-],
-[
 "2026-11-30T18:20:16+00:00",
 891.0
 ],
@@ -26439,6 +26268,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 2400.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+2400.0
 ]
 ],
 "id": "6c0cb168-82d6-45ae-9e7c-b407aa1c6616",
@@ -26458,7 +26291,7 @@
 "budget": 3000.0,
 "clippers": 38,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -26838,10 +26671,6 @@
 "first": "2026-11-25T06:19:38+00:00",
 "hist": [
 [
-"2026-11-30T06:40:42+00:00",
-401.0
-],
-[
 "2026-11-30T12:28:36+00:00",
 402.0
 ],
@@ -26996,6 +26825,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1200.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1200.0
 ]
 ],
 "id": "6e79148f-eac9-4ba0-8794-ea50f423a8bc",
@@ -27013,7 +26846,7 @@
 "budget": 1500.0,
 "clippers": 57,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -27170,10 +27003,6 @@
 "first": "2026-11-25T06:19:38+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-491.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 491.0
 ],
@@ -27328,6 +27157,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 638.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+638.0
 ]
 ],
 "id": "8e776e0c-9225-4ec0-8dce-2beba746435b",
@@ -27347,7 +27180,7 @@
 "budget": 1000.0,
 "clippers": 16,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -27372,7 +27205,7 @@
 "category": "Personal Brand",
 "files": 1,
 "hidden_rules": 1,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "1fd67e9d-d2b1-4694-8f6f-ae90dae12bcc": {
@@ -30410,10 +30243,6 @@
 "first": "2026-11-28T06:20:17+00:00",
 "hist": [
 [
-"2026-11-30T12:28:36+00:00",
-1000.0
-],
-[
 "2026-12-01T07:41:04+00:00",
 1100.0
 ],
@@ -30568,6 +30397,10 @@
 [
 "2026-12-28T14:35:20+00:00",
 19600.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+19800.0
 ]
 ],
 "id": "94a42668-3fd9-43a2-ad83-d1644cef6b81",
@@ -30584,11 +30417,11 @@
 "pool": false,
 "rate": 0.4,
 "rate_max": 0.4,
-"spent": 19600.0,
+"spent": 19800.0,
 "budget": 21000.0,
-"clippers": 84,
+"clippers": 78,
 "age": "1mo",
-"last": "2026-12-28T14:35:20+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -30616,9 +30449,9 @@
 "status": "Accepting clips",
 "launched": "1 month ago",
 "category": "Poker",
-"files": 2,
+"files": 4,
 "hidden_rules": 1,
-"detail_at": "2026-12-26T20:58:58+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "bd74e532-4a7c-4da7-9d25-76a99142b79b": {
@@ -31337,10 +31170,6 @@
 "first": "2026-11-29T12:08:42+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-791.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 814.0
 ],
@@ -31495,6 +31324,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1200.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1200.0
 ]
 ],
 "id": "5ef17705-4888-44d0-836a-8ecdc074e547",
@@ -31508,11 +31341,11 @@
 "pool": false,
 "rate": 2.0,
 "rate_max": 2.0,
-"spent": 1200.0,
+"spent": 1218.0,
 "budget": 2000.0,
 "clippers": 31,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -31526,7 +31359,7 @@
 "launched": "1 month ago",
 "category": "Technology",
 "files": 4,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0,
 "hidden_rules": 1
 },
@@ -32522,10 +32355,6 @@
 "first": "2026-12-01T13:27:37+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-326.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 351.0
 ],
@@ -32680,6 +32509,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1200.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1200.0
 ]
 ],
 "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
@@ -32695,11 +32528,11 @@
 "pool": false,
 "rate": 2.0,
 "rate_max": 2.0,
-"spent": 1236.0,
+"spent": 1200.0,
 "budget": 4500.0,
 "clippers": 275,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -32729,10 +32562,6 @@
 "d0db699f-c8a5-4105-9f5f-5e34e589abf8": {
 "first": "2026-12-01T19:10:45+00:00",
 "hist": [
-[
-"2026-12-11T22:08:51+00:00",
-714.0
-],
 [
 "2026-12-12T20:54:02+00:00",
 714.0
@@ -32888,6 +32717,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 822.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+822.0
 ]
 ],
 "id": "d0db699f-c8a5-4105-9f5f-5e34e589abf8",
@@ -32907,7 +32740,7 @@
 "budget": 1000.0,
 "clippers": 38,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -32964,6 +32797,10 @@
 [
 "2026-12-18T11:27:58+00:00",
 1200.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1500.0
 ]
 ],
 "id": "1cc66d1c-d7bb-4cd6-addb-68093cb50908",
@@ -32979,11 +32816,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 3.0,
-"spent": 1200.0,
+"spent": 1535.0,
 "budget": 2000.0,
-"clippers": 666,
-"age": "2mo",
-"last": "2026-12-18T11:27:58+00:00",
+"clippers": 661,
+"age": "3mo",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -33002,13 +32839,13 @@
 "max_payout": 700.0
 }
 },
-"description": "Tradever is a futures prop firm. They fund traders with capital and pay out weekly. Your job is to post content that makes traders already using other firms want to switch, and makes new traders choose Tradever first.",
+"description": "Motion Clipping campaign on TikTok, Instagram, YouTube. Accepting clips. $1.00–$3.00 per 1,000 views; varies by platform.",
 "status": "Accepting clips",
-"launched": "2 months ago",
+"launched": "3 months ago",
 "category": "Finance",
-"files": 4,
-"detail_at": "2026-12-16T23:28:18+00:00",
-"paid_24h": 200.0
+"files": 3,
+"detail_at": "2027-01-01T22:48:50+00:00",
+"paid_24h": 0
 },
 "cc01471a-0dd5-471d-95b7-90955b037974": {
 "first": "2026-12-02T07:39:21+00:00",
@@ -35313,6 +35150,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 4600.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+4600.0
 ]
 ],
 "id": "b10e2698-1f7d-4f10-86c3-582e177d2c9d",
@@ -35331,8 +35172,8 @@
 "spent": 4600.0,
 "budget": 5000.0,
 "clippers": 15,
-"age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"age": "2mo",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -36060,6 +35901,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1100.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1100.0
 ]
 ],
 "id": "c78dfc62-45dc-45cd-896c-75b63a4f674c",
@@ -36077,7 +35922,7 @@
 "budget": 2500.0,
 "clippers": 327,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -36093,7 +35938,7 @@
 "files": 4,
 "hidden_rules": 1,
 "detail_at": "2026-12-30T12:57:49+00:00",
-"paid_24h": 100.0
+"paid_24h": 0
 },
 "f54dd017-cca5-4bf9-abc3-6b69545f814b": {
 "first": "2026-12-05T14:30:43+00:00",
@@ -36189,6 +36034,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 4100.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+4100.0
 ]
 ],
 "id": "f54dd017-cca5-4bf9-abc3-6b69545f814b",
@@ -36208,7 +36057,7 @@
 "budget": 4300.0,
 "clippers": 141,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -36531,10 +36380,6 @@
 "first": "2026-12-05T23:19:35+00:00",
 "hist": [
 [
-"2026-12-10T21:02:13+00:00",
-3700.0
-],
-[
 "2026-12-11T22:08:51+00:00",
 4100.0
 ],
@@ -36689,6 +36534,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 31600.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+32200.000000000004
 ]
 ],
 "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
@@ -36704,11 +36553,11 @@
 "pool": false,
 "rate": 2.4,
 "rate_max": 2.4,
-"spent": 31600.0,
-"budget": 46200.0,
-"clippers": 442,
+"spent": 32188.0,
+"budget": 46167.0,
+"clippers": 468,
 "age": "4w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -36732,12 +36581,12 @@
 },
 "description": "Clipping Culture campaign on TikTok, Instagram, YouTube. Accepting clips. Up to $2.40 per 1,000 views; varies by audience country.",
 "status": "Accepting clips",
-"launched": "3 weeks ago",
+"launched": "4 weeks ago",
 "category": "Entertainment",
 "files": 2,
 "hidden_rules": 2,
-"detail_at": "2026-12-29T22:44:51+00:00",
-"paid_24h": 19200.0
+"detail_at": "2027-01-01T22:48:50+00:00",
+"paid_24h": 6700.0
 },
 "2cf93185-6bb3-4507-ae54-40c46aac0a33": {
 "first": "2026-12-05T23:19:35+00:00",
@@ -37103,10 +36952,6 @@
 "first": "2026-12-06T23:28:05+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-579.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 579.0
 ],
@@ -37261,6 +37106,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 526.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+526.0
 ]
 ],
 "id": "ec435568-738a-4aeb-85af-cc4ef281d29d",
@@ -37281,7 +37130,7 @@
 "budget": 1000.0,
 "clippers": 23,
 "age": "3mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -37408,10 +37257,6 @@
 "1a4c73b9-2a34-4231-93f0-0c2385047c24": {
 "first": "2026-12-07T17:17:31+00:00",
 "hist": [
-[
-"2026-12-11T22:08:51+00:00",
-483.0
-],
 [
 "2026-12-12T20:54:02+00:00",
 544.0
@@ -37567,6 +37412,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 894.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+896.0
 ]
 ],
 "id": "1a4c73b9-2a34-4231-93f0-0c2385047c24",
@@ -37580,11 +37429,11 @@
 "pool": false,
 "rate": 0.5,
 "rate_max": 0.5,
-"spent": 894.0,
+"spent": 896.0,
 "budget": 1000.0,
 "clippers": 35,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -37600,7 +37449,7 @@
 "files": 3,
 "hidden_rules": 1,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 4.0
+"paid_24h": 5.0
 },
 "39d25e56-f342-409f-8705-c15c1a1c1c6d": {
 "first": "2026-12-07T17:17:31+00:00",
@@ -38789,10 +38638,6 @@
 "first": "2026-12-08T22:29:40+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-3300.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 3300.0
 ],
@@ -38947,6 +38792,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 4500.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+4600.0
 ]
 ],
 "id": "7610267f-aa08-45b4-9975-6acf0faeca1a",
@@ -38962,11 +38811,11 @@
 "pool": false,
 "rate": 0.1,
 "rate_max": 1.0,
-"spent": 4500.0,
+"spent": 4600.0,
 "budget": 5000.0,
 "clippers": 41,
 "age": "4mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "youtube": {
@@ -38991,7 +38840,7 @@
 "category": "Personal Brand",
 "files": 1,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 300.0
+"paid_24h": 400.0
 },
 "1ac16fd4-1149-4f53-8960-3c4d693e3221": {
 "first": "2026-12-08T22:29:40+00:00",
@@ -39151,6 +39000,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1300.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1300.0
 ]
 ],
 "id": "1ac16fd4-1149-4f53-8960-3c4d693e3221",
@@ -39167,9 +39020,9 @@
 "rate_max": 1.0,
 "spent": 1300.0,
 "budget": 2000.0,
-"clippers": 101,
+"clippers": 106,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "youtube": {
@@ -39662,10 +39515,6 @@
 "first": "2026-12-09T19:08:06+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-0.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 43.0
 ],
@@ -39820,6 +39669,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 507.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+508.0
 ]
 ],
 "id": "66e35ada-546a-4fb6-be9e-9974798c03f3",
@@ -39834,11 +39687,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 507.0,
+"spent": 508.0,
 "budget": 2000.0,
 "clippers": 13,
-"age": "3w",
-"last": "2027-01-01T13:48:46+00:00",
+"age": "4w",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -39854,11 +39707,11 @@
 },
 "description": "Countdown NYE '26 · Repository Edits + Reposts — Artist Influence campaign on TikTok, Instagram. Accepting clips. $1.00 per 1,000 views.",
 "status": "Accepting clips",
-"launched": "3 weeks ago",
+"launched": "4 weeks ago",
 "category": "Music",
 "files": 3,
-"detail_at": "2026-12-29T22:44:51+00:00",
-"paid_24h": 1.0
+"detail_at": "2027-01-01T22:48:50+00:00",
+"paid_24h": 2.0
 },
 "664cc1b4-a1a3-41a1-b981-b7c1f869a03e": {
 "first": "2026-12-09T19:08:06+00:00",
@@ -39878,27 +39731,23 @@
 "rate_max": null,
 "spent": null,
 "budget": 8000.0,
-"clippers": 617,
+"clippers": 649,
 "age": "3w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {},
 "description": "Clipping Culture campaign on TikTok, Instagram, YouTube. Accepting clips. $8,000.00 prize pool, split by views and paid when the pool ends.",
 "status": "Accepting clips",
-"launched": "2 weeks ago",
+"launched": "3 weeks ago",
 "category": "Entertainment",
 "files": 1,
 "hidden_rules": 1,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "508cacc7-530a-42f5-95b4-9b9c59488cbc": {
 "first": "2026-12-09T19:08:06+00:00",
 "hist": [
-[
-"2026-12-11T22:08:51+00:00",
-4.0
-],
 [
 "2026-12-12T20:54:02+00:00",
 4.0
@@ -40054,6 +39903,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 258.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+258.0
 ]
 ],
 "id": "508cacc7-530a-42f5-95b4-9b9c59488cbc",
@@ -40069,10 +39922,10 @@
 "rate": 1.0,
 "rate_max": 1.0,
 "spent": 258.0,
-"budget": 1200.0,
+"budget": 1150.0,
 "clippers": 2,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -40091,7 +39944,7 @@
 "launched": "1 month ago",
 "category": "Music",
 "files": 3,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "36e09fcf-b28d-4a46-a4f1-d439618b4c5f": {
@@ -40476,10 +40329,6 @@
 "first": "2026-12-10T21:02:13+00:00",
 "hist": [
 [
-"2026-12-11T22:08:51+00:00",
-60.0
-],
-[
 "2026-12-12T20:54:02+00:00",
 60.0
 ],
@@ -40634,6 +40483,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 109.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+110.0
 ]
 ],
 "id": "d2faac69-c6a1-45e9-9c12-6e31055a700d",
@@ -40648,11 +40501,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 109.0,
+"spent": 110.0,
 "budget": 1100.0,
 "clippers": 8,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -41079,6 +40932,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 541.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+541.0
 ]
 ],
 "id": "ba257cd1-07f2-4688-8e24-ca9989c7f14d",
@@ -41097,7 +40954,7 @@
 "budget": 1000.0,
 "clippers": 29,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -41556,6 +41413,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 15000.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+15300.0
 ]
 ],
 "id": "b069e7cb-f580-48b5-9a0c-87b9f74678a5",
@@ -41570,11 +41431,11 @@
 "pool": false,
 "rate": 1.6,
 "rate_max": 1.6,
-"spent": 15000.0,
+"spent": 15300.0,
 "budget": 20000.0,
 "clippers": 78,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -41594,7 +41455,7 @@
 "category": "Entertainment",
 "files": 3,
 "detail_at": "2026-12-30T22:49:02+00:00",
-"paid_24h": 400.0
+"paid_24h": 600.0
 },
 "214bf1e1-be34-4cb0-be20-2fff2e2c9c35": {
 "first": "2026-12-12T20:54:02+00:00",
@@ -41971,8 +41832,8 @@
 "spent": null,
 "budget": 30000.0,
 "clippers": 2000,
-"age": "2w",
-"last": "2027-01-01T13:48:46+00:00",
+"age": "3w",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {},
 "description": "CORE — Reach campaign on TikTok, Instagram, X, YouTube. Accepting clips. $30,000.00 prize pool, split by views and paid when the pool ends.",
@@ -42329,6 +42190,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1400.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1600.0
 ]
 ],
 "id": "63d6a48f-54de-4e75-84f9-eca6ef13023b",
@@ -42344,11 +42209,11 @@
 "pool": false,
 "rate": 1.5,
 "rate_max": 1.5,
-"spent": 1400.0,
+"spent": 1609.0,
 "budget": 2000.0,
-"clippers": 26,
+"clippers": 29,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -42372,8 +42237,8 @@
 "launched": "1 month ago",
 "category": "Business",
 "files": 2,
-"detail_at": "2026-12-29T22:44:51+00:00",
-"paid_24h": 0
+"detail_at": "2027-01-01T22:48:50+00:00",
+"paid_24h": 200.0
 },
 "d95a817d-c922-4d7f-a533-26f5ffb7c3ec": {
 "first": "2026-12-14T22:58:05+00:00",
@@ -43101,6 +42966,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1100.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1100.0
 ]
 ],
 "id": "926e1b7f-1030-4333-a557-f99d9f891437",
@@ -43115,11 +42984,11 @@
 "pool": false,
 "rate": 0.75,
 "rate_max": 0.75,
-"spent": 1056.0,
+"spent": 1100.0,
 "budget": 3000.0,
 "clippers": 47,
 "age": "4mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -43383,6 +43252,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 516.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+527.0
 ]
 ],
 "id": "4da4d429-ca05-496c-bf3a-060d104761a5",
@@ -43400,11 +43273,11 @@
 "pool": false,
 "rate": 0.4,
 "rate_max": 2.0,
-"spent": 516.0,
+"spent": 527.0,
 "budget": 1000.0,
 "clippers": 275,
 "age": "4mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "youtube": {
@@ -43439,7 +43312,7 @@
 "category": "Lifestyle",
 "files": 2,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 76.0
+"paid_24h": 47.0
 },
 "519ae3d1-8e01-4781-94e9-720838ab48ac": {
 "first": "2026-12-16T01:23:19+00:00",
@@ -43695,6 +43568,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 2800.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+2800.0
 ]
 ],
 "id": "d425dd80-81d0-41ca-8d1e-b9a91660fd62",
@@ -43714,7 +43591,7 @@
 "budget": 3200.0,
 "clippers": 31,
 "age": "6mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -44037,6 +43914,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 3100.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+3400.0
 ]
 ],
 "id": "2ee5b0a2-e10c-4c94-af25-44f3e90941c0",
@@ -44053,11 +43934,11 @@
 "pool": false,
 "rate": 0.3,
 "rate_max": 0.8,
-"spent": 3100.0,
+"spent": 3400.0,
 "budget": 5000.0,
-"clippers": 18,
+"clippers": 20,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -44087,7 +43968,7 @@
 "category": "Personal Brand",
 "files": 1,
 "detail_at": "2026-12-30T22:49:02+00:00",
-"paid_24h": 0
+"paid_24h": 300.0
 },
 "0123c725-0bb8-49fc-b60a-5affd894b66d": {
 "first": "2026-12-16T16:07:57+00:00",
@@ -44599,6 +44480,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1400.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1400.0
 ]
 ],
 "id": "d19077f3-1249-4292-8cd8-efd0a01542bd",
@@ -44618,7 +44503,7 @@
 "budget": 1900.0,
 "clippers": 156,
 "age": "3w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -44775,6 +44660,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 30.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+31.0
 ]
 ],
 "id": "72400b5a-845f-4120-8ddb-fa0ebd675f4e",
@@ -44789,11 +44678,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 30.0,
+"spent": 31.0,
 "budget": 1000.0,
 "clippers": 15,
 "age": "3w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -44814,7 +44703,7 @@
 "files": 3,
 "hidden_rules": 1,
 "detail_at": "2026-12-31T22:43:09+00:00",
-"paid_24h": 30.0
+"paid_24h": 31.0
 },
 "2b659dc3-cdd6-4eeb-b788-06aa2397929c": {
 "first": "2026-12-17T21:21:52+00:00",
@@ -46189,6 +46078,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 235.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+240.0
 ]
 ],
 "id": "89828341-736e-4de1-b295-98b11b918617",
@@ -46205,11 +46098,11 @@
 "pool": false,
 "rate": 0.2,
 "rate_max": 0.2,
-"spent": 235.0,
+"spent": 240.0,
 "budget": 1000.0,
 "clippers": 83,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -46240,7 +46133,7 @@
 "files": 2,
 "hidden_rules": 1,
 "detail_at": "2026-12-30T12:57:49+00:00",
-"paid_24h": 39.0
+"paid_24h": 7.0
 },
 "076b5d08-ff13-453b-9350-2f8c4961535a": {
 "first": "2026-12-20T16:14:14+00:00",
@@ -47038,6 +46931,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 3300.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+3800.0
 ]
 ],
 "id": "0920f245-8601-407a-8531-c1ecd26233de",
@@ -47053,11 +46950,11 @@
 "pool": false,
 "rate": 1.35,
 "rate_max": 1.35,
-"spent": 3300.0,
+"spent": 3800.0,
 "budget": 7000.0,
-"clippers": 73,
+"clippers": 83,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -47235,6 +47132,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 4700.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+4700.0
 ]
 ],
 "id": "20d56579-a0c2-46dd-96d3-3f68df810602",
@@ -47252,9 +47153,9 @@
 "rate_max": 1.5,
 "spent": 4700.0,
 "budget": 120000.0,
-"clippers": 272,
+"clippers": 274,
 "age": "2w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -47372,6 +47273,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 2300.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+2300.0
 ]
 ],
 "id": "3e947a48-1ff4-42b3-a7e6-33539fa36c9b",
@@ -47391,7 +47296,7 @@
 "budget": 3000.0,
 "clippers": 45,
 "age": "2w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -47416,7 +47321,7 @@
 "category": "Sports",
 "files": 6,
 "detail_at": "2026-12-31T22:43:09+00:00",
-"paid_24h": 900.0
+"paid_24h": 0
 },
 "cf35a4d1-bc1b-4806-9ea3-4562328254a4": {
 "first": "2026-12-21T23:40:31+00:00",
@@ -47713,6 +47618,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 7100.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+7200.0
 ]
 ],
 "id": "8b5b59b6-2171-4353-a148-f8b52c4b0dba",
@@ -47727,11 +47636,11 @@
 "pool": false,
 "rate": 3.0,
 "rate_max": 3.0,
-"spent": 7100.0,
+"spent": 7200.0,
 "budget": 7500.0,
 "clippers": 221,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -47751,7 +47660,7 @@
 "category": "Movies & TV",
 "files": 2,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 300.0
+"paid_24h": 400.0
 },
 "48d6c182-203f-42b6-9470-cc1a5bfbfba7": {
 "first": "2026-12-22T12:49:47+00:00",
@@ -47915,6 +47824,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 521.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+525.0
 ]
 ],
 "id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
@@ -47930,11 +47843,11 @@
 "pool": false,
 "rate": 0.5,
 "rate_max": 2.0,
-"spent": 521.0,
+"spent": 525.0,
 "budget": 1000.0,
-"clippers": 97,
+"clippers": 99,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -47959,7 +47872,7 @@
 "category": "Fortnite",
 "files": 4,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 14.0
+"paid_24h": 17.0
 },
 "2609068d-e13d-45d1-9ad4-f2375a391f92": {
 "first": "2026-12-22T22:11:49+00:00",
@@ -47987,6 +47900,10 @@
 [
 "2026-12-25T12:24:13+00:00",
 107.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+565.0
 ]
 ],
 "id": "2609068d-e13d-45d1-9ad4-f2375a391f92",
@@ -48000,38 +47917,38 @@
 "youtube"
 ],
 "pool": false,
-"rate": 1.6,
-"rate_max": 1.8,
-"spent": 107.0,
+"rate": 1.1,
+"rate_max": 1.5,
+"spent": 565.0,
 "budget": 1000.0,
-"clippers": 20,
-"age": "5d",
-"last": "2026-12-25T12:24:13+00:00",
+"clippers": 34,
+"age": "1w",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
-"rate": 1.6,
-"min_payout": 1.6,
+"rate": 1.4,
+"min_payout": 1.4,
 "max_payout": 300.0
 },
 "instagram": {
-"rate": 1.6,
-"min_payout": 1.6,
+"rate": 1.5,
+"min_payout": 1.5,
 "max_payout": 300.0
 },
 "youtube": {
-"rate": 1.6,
-"min_payout": 1.6,
+"rate": 1.1,
+"min_payout": 1.1,
 "max_payout": 300.0
 }
 },
-"description": "ClipScales campaign on TikTok, Instagram, YouTube. Accepting clips. $1.60 per 1,000 views.",
+"description": "ClipScales campaign on TikTok, Instagram, YouTube. Accepting clips. $1.10–$1.50 per 1,000 views; varies by platform.",
 "status": "Accepting clips",
-"launched": "2 days ago",
+"launched": "1 week ago",
 "category": "Apps",
 "files": 1,
-"detail_at": "2026-12-22T22:11:49+00:00",
-"paid_24h": 38.0
+"detail_at": "2027-01-01T22:48:50+00:00",
+"paid_24h": 0
 },
 "a66e1d53-6c08-46dd-b291-a41f9fb643e6": {
 "first": "2026-12-22T22:11:49+00:00",
@@ -48220,17 +48137,16 @@
 "platforms": [
 "tiktok",
 "instagram",
-"youtube",
-"x"
+"youtube"
 ],
 "pool": false,
 "rate": null,
 "rate_max": null,
 "spent": null,
 "budget": null,
-"clippers": 2800,
+"clippers": 2900,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {},
 "description": "Lacy — Reach campaign on TikTok, Instagram, YouTube. Accepting clips. $30,000.00 prize pool, split by views and paid when the pool ends.",
@@ -48238,7 +48154,7 @@
 "launched": "1 week ago",
 "category": "Streamer",
 "files": 6,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "f8ec7833-3295-42d0-98b5-0bf3e2025926": {
@@ -48721,6 +48637,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 551.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+566.0
 ]
 ],
 "id": "3cf464b7-9573-4bc0-b345-ecd64e9429d0",
@@ -48736,11 +48656,11 @@
 "pool": false,
 "rate": 1.5,
 "rate_max": 1.5,
-"spent": 551.0,
+"spent": 566.0,
 "budget": 1000.0,
 "clippers": 545,
 "age": "2w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "youtube": {
@@ -48765,7 +48685,7 @@
 "category": "Podcasts",
 "files": 5,
 "detail_at": "2026-12-30T12:57:49+00:00",
-"paid_24h": 28.0
+"paid_24h": 26.0
 },
 "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d": {
 "first": "2026-12-24T12:37:58+00:00",
@@ -48837,6 +48757,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 2400.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+2400.0
 ]
 ],
 "id": "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d",
@@ -48857,7 +48781,7 @@
 "budget": 3500.0,
 "clippers": 38,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -48959,6 +48883,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 806.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+806.0
 ]
 ],
 "id": "e8d74b92-038a-4ffa-9c85-d0b6cdbc03b6",
@@ -48978,7 +48906,7 @@
 "budget": 1000.0,
 "clippers": 19,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -49075,6 +49003,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1300.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1300.0
 ]
 ],
 "id": "749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
@@ -49093,7 +49025,7 @@
 "budget": 12600.0,
 "clippers": 64,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -49481,6 +49413,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 362.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+362.0
 ]
 ],
 "id": "d71362ee-26cf-40a1-9a83-ab526625d197",
@@ -49497,10 +49433,10 @@
 "rate": 1.5,
 "rate_max": 1.5,
 "spent": 362.0,
-"budget": 1080.0,
+"budget": 1100.0,
 "clippers": 34,
 "age": "1mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -49816,8 +49752,8 @@
 "spent": null,
 "budget": null,
 "clippers": 39,
-"age": "4w",
-"last": "2027-01-01T13:48:46+00:00",
+"age": "1mo",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {},
 "description": "Cupid Theory campaign on Instagram, TikTok, YouTube. Accepting clips. $1,000.00 prize pool, split by views and paid when the pool ends.",
@@ -49948,6 +49884,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 9300.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+9500.0
 ]
 ],
 "id": "de90f251-a49f-420d-af26-1da73ba09e8f",
@@ -49963,11 +49903,11 @@
 "pool": false,
 "rate": 0.25,
 "rate_max": 0.5,
-"spent": 9300.0,
+"spent": 9500.0,
 "budget": 10000.0,
 "clippers": 43,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [
 "Caption must mention @carlos_espaarraga4",
 "El clip debe durar minimo 10 segundos.",
@@ -49992,9 +49932,9 @@
 "max_payout": 50.0
 },
 "instagram": {
-"rate": 1.0,
-"min_payout": 10.0,
-"max_payout": 100.0
+"rate": 0.5,
+"min_payout": 0.5,
+"max_payout": 85.0
 },
 "youtube": {
 "rate": 0.25,
@@ -50002,14 +49942,14 @@
 "max_payout": 35.0
 }
 },
-"description": "Carlos Esparraga Clipping campaign on TikTok, Instagram, YouTube. Accepting clips. $0.25–$1.00 per 1,000 views; varies by platform.",
+"description": "Carlos Esparraga Clipping campaign on TikTok, Instagram, YouTube. Accepting clips. $0.25–$0.50 per 1,000 views; varies by platform.",
 "status": "Accepting clips",
-"launched": "5 days ago",
+"launched": "1 week ago",
 "category": "Personal Brand",
 "files": 1,
-"views": 16200000,
-"detail_at": "2026-12-29T22:44:51+00:00",
-"paid_24h": 1600.0
+"views": 28800000,
+"detail_at": "2027-01-01T22:48:50+00:00",
+"paid_24h": 800.0
 },
 "16372325-26c7-4171-876b-d345899673f1": {
 "first": "2026-12-26T20:58:58+00:00",
@@ -50045,6 +49985,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 306.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+309.0
 ]
 ],
 "id": "16372325-26c7-4171-876b-d345899673f1",
@@ -50059,11 +50003,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 306.0,
+"spent": 309.0,
 "budget": 1000.0,
 "clippers": 192,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -50180,6 +50124,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 9100.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+9100.0
 ]
 ],
 "id": "2950c5e8-e346-4494-9ebc-ed6665ff7b50",
@@ -50197,8 +50145,8 @@
 "spent": 9100.0,
 "budget": 10000.0,
 "clippers": 31,
-"age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"age": "2w",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -50212,12 +50160,12 @@
 "max_payout": 200.0
 }
 },
-"description": "o13 Sound — ClippedIn campaign on TikTok. Accepting clips. $1.00 per 1,000 views.",
+"description": "o13 Sound — ClippedIn campaign on Instagram. Accepting clips. $1.00 per 1,000 views.",
 "status": "Accepting clips",
-"launched": "1 week ago",
+"launched": "2 weeks ago",
 "category": "Music",
 "files": 2,
-"detail_at": "2026-12-29T22:44:51+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 },
 "d286059b-767b-4b53-a807-8a965c3b6fca": {
@@ -50311,6 +50259,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 539.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+520.0
 ]
 ],
 "id": "4cc2d971-d46b-4586-a96d-6d91ed221b55",
@@ -50325,11 +50277,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 539.0,
+"spent": 520.0,
 "budget": 1000.0,
-"clippers": 102,
+"clippers": 99,
 "age": "4w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -50508,6 +50460,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 2800.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+2800.0
 ]
 ],
 "id": "9e1b1db7-348a-4818-897e-3baf9590a71e",
@@ -50526,7 +50482,7 @@
 "budget": 4500.0,
 "clippers": 32,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -50546,7 +50502,7 @@
 "category": "Gaming",
 "files": 1,
 "detail_at": "2026-12-30T22:49:02+00:00",
-"paid_24h": 200.0
+"paid_24h": 100.0
 },
 "50ac0f1f-bac3-49af-a710-787f857f093b": {
 "first": "2026-12-27T21:29:25+00:00",
@@ -50747,6 +50703,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 480.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+480.0
 ]
 ],
 "id": "1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b",
@@ -50764,7 +50724,7 @@
 "budget": 1000.0,
 "clippers": 44,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -50780,7 +50740,7 @@
 "files": 1,
 "hidden_rules": 1,
 "detail_at": "2026-12-31T22:43:09+00:00",
-"paid_24h": 4.0
+"paid_24h": 2.0
 },
 "edf90ec0-6bcc-41ba-b97a-3d61fd421467": {
 "first": "2026-12-28T14:35:20+00:00",
@@ -50820,6 +50780,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 14700.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+14900.0
 ]
 ],
 "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
@@ -50836,11 +50800,11 @@
 "pool": false,
 "rate": 0.5,
 "rate_max": 0.5,
-"spent": 14700.0,
+"spent": 14900.0,
 "budget": 20000.0,
 "clippers": 137,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "instagram": {
@@ -50871,7 +50835,7 @@
 "files": 1,
 "hidden_rules": 1,
 "detail_at": "2026-12-31T22:43:09+00:00",
-"paid_24h": 800.0
+"paid_24h": 400.0
 },
 "7ea48b1f-51f6-485c-86ce-665fe92a4125": {
 "first": "2026-12-28T14:35:20+00:00",
@@ -50911,6 +50875,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 386.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+408.0
 ]
 ],
 "id": "7ea48b1f-51f6-485c-86ce-665fe92a4125",
@@ -50927,11 +50895,11 @@
 "pool": false,
 "rate": 1.5,
 "rate_max": 1.5,
-"spent": 386.0,
+"spent": 408.0,
 "budget": 1000.0,
 "clippers": 42,
-"age": "4d",
-"last": "2027-01-01T13:48:46+00:00",
+"age": "5d",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -50962,7 +50930,7 @@
 "files": 5,
 "hidden_rules": 1,
 "detail_at": "2026-12-31T22:43:09+00:00",
-"paid_24h": 47.0
+"paid_24h": 49.0
 },
 "f27fd3d6-2eff-4d11-8cfa-2fa31a64cd3d": {
 "first": "2026-12-28T14:35:20+00:00",
@@ -50998,6 +50966,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1400.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1400.0
 ]
 ],
 "id": "f27fd3d6-2eff-4d11-8cfa-2fa31a64cd3d",
@@ -51013,11 +50985,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 1381.0,
+"spent": 1400.0,
 "budget": 2000.0,
 "clippers": 41,
 "age": "3w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -51340,6 +51312,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 21600.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+24100.0
 ]
 ],
 "id": "5e1554aa-c435-4ae9-8430-7f251f60bc13",
@@ -51355,11 +51331,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 21572.0,
+"spent": 24100.0,
 "budget": 30000.0,
-"clippers": 160,
+"clippers": 180,
 "age": "6d",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -51384,7 +51360,7 @@
 "category": "Consumer Brand",
 "files": 3,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 5700.0
+"paid_24h": 7700.0
 },
 "736e22e1-bc63-4ff7-b6d2-679db5414744": {
 "first": "2026-12-29T01:09:27+00:00",
@@ -51420,6 +51396,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 4200.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+4200.0
 ]
 ],
 "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
@@ -51435,11 +51415,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 4221.0,
+"spent": 4200.0,
 "budget": 10000.0,
 "clippers": 68,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -51501,6 +51481,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 66.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+108.0
 ]
 ],
 "id": "efcdffcc-d036-4553-97eb-b85f5adb5b84",
@@ -51516,11 +51500,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 66.0,
+"spent": 108.0,
 "budget": 1000.0,
-"clippers": 839,
+"clippers": 845,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -51545,7 +51529,7 @@
 "category": "Gaming",
 "files": 3,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 25.0
+"paid_24h": 80.0
 },
 "fd5fd555-1ad9-4f4a-a21e-2b267c1be5ae": {
 "first": "2026-12-29T13:44:00+00:00",
@@ -51577,6 +51561,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 1600.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+1600.0
 ]
 ],
 "id": "fd5fd555-1ad9-4f4a-a21e-2b267c1be5ae",
@@ -51592,11 +51580,11 @@
 "pool": false,
 "rate": 0.5,
 "rate_max": 1.0,
-"spent": 1587.0,
+"spent": 1600.0,
 "budget": 2000.0,
 "clippers": 90,
 "age": "2w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -51622,7 +51610,7 @@
 "files": 3,
 "hidden_rules": 1,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 300.0
+"paid_24h": 100.0
 },
 "76ab0c80-c6c6-4ba1-a4fd-e9e48578dee4": {
 "first": "2026-12-29T13:44:00+00:00",
@@ -51765,6 +51753,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 222.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+223.0
 ]
 ],
 "id": "18a8213e-7e3f-4d13-a532-2cead64c2ebd",
@@ -51780,21 +51772,21 @@
 "pool": false,
 "rate": 0.5,
 "rate_max": 0.5,
-"spent": 222.0,
+"spent": 223.0,
 "budget": 3500.0,
 "clippers": 36,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
 "rate": 0.5,
-"min_payout": 0.75,
+"min_payout": 0.5,
 "max_payout": 300.0
 },
 "instagram": {
 "rate": 0.5,
-"min_payout": 0.75,
+"min_payout": 0.5,
 "max_payout": 300.0
 },
 "youtube": {
@@ -51805,10 +51797,10 @@
 },
 "description": "ClipLaunch campaign on TikTok, Instagram, YouTube. Accepting clips. $0.50 per 1,000 views.",
 "status": "Accepting clips",
-"launched": "4 days ago",
+"launched": "1 week ago",
 "category": "Gaming",
 "files": 1,
-"detail_at": "2026-12-29T13:44:00+00:00",
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 28.0
 },
 "a4559c6b-082e-4ba4-a6fd-040ae55a2cb6": {
@@ -52074,6 +52066,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 349.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+386.0
 ]
 ],
 "id": "20c83b6d-cc54-47a2-83e5-91befe9552f2",
@@ -52087,11 +52083,11 @@
 "pool": false,
 "rate": 1.5,
 "rate_max": 1.5,
-"spent": 349.0,
+"spent": 386.0,
 "budget": 2400.0,
-"clippers": 49,
+"clippers": 48,
 "age": "5d",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -52107,7 +52103,7 @@
 "files": 2,
 "hidden_rules": 1,
 "detail_at": "2026-12-30T12:57:49+00:00",
-"paid_24h": 52.0
+"paid_24h": 63.0
 },
 "027f8e38-8b9e-467a-967f-83aba816ce89": {
 "first": "2026-12-30T22:49:02+00:00",
@@ -52127,6 +52123,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 324.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+447.0
 ]
 ],
 "id": "027f8e38-8b9e-467a-967f-83aba816ce89",
@@ -52143,11 +52143,11 @@
 "pool": false,
 "rate": 0.1,
 "rate_max": 0.1,
-"spent": 324.0,
+"spent": 447.0,
 "budget": 1000.0,
-"clippers": 44,
+"clippers": 47,
 "age": "3d",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -52178,7 +52178,7 @@
 "files": 2,
 "hidden_rules": 1,
 "detail_at": "2026-12-30T22:49:02+00:00",
-"paid_24h": 27.0
+"paid_24h": 19.0
 },
 "9f4f7819-8e57-486e-8d69-f86f90a41038": {
 "first": "2026-12-30T22:49:02+00:00",
@@ -52194,6 +52194,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 720.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+830.0
 ]
 ],
 "id": "9f4f7819-8e57-486e-8d69-f86f90a41038",
@@ -52210,11 +52214,11 @@
 "pool": false,
 "rate": 1.5,
 "rate_max": 1.5,
-"spent": 720.0,
+"spent": 830.0,
 "budget": 1000.0,
-"clippers": 93,
+"clippers": 91,
 "age": "3d",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -52244,7 +52248,7 @@
 "category": "Entertainment",
 "files": 2,
 "detail_at": "2026-12-30T22:49:02+00:00",
-"paid_24h": 0
+"paid_24h": 79.0
 },
 "a849c31f-e39d-449b-898a-4b9aa0f5fed4": {
 "first": "2026-12-30T22:49:02+00:00",
@@ -52263,6 +52267,10 @@
 ],
 [
 "2027-01-01T13:48:46+00:00",
+218.0
+],
+[
+"2027-01-01T22:48:50+00:00",
 218.0
 ]
 ],
@@ -52284,7 +52292,7 @@
 "budget": 1000.0,
 "clippers": 23,
 "age": "2w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -52388,6 +52396,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 37.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+41.0
 ]
 ],
 "id": "eaa90991-b29d-4713-9985-92e2f5b72912",
@@ -52403,11 +52415,11 @@
 "pool": false,
 "rate": 1.5,
 "rate_max": 1.5,
-"spent": 37.0,
+"spent": 41.0,
 "budget": 2000.0,
 "clippers": 7,
 "age": "2d",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -52448,6 +52460,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 590.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+606.0
 ]
 ],
 "id": "e1afc70e-3809-49dd-99fa-1897c3853f78",
@@ -52461,11 +52477,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 590.0,
+"spent": 606.0,
 "budget": 1000.0,
 "clippers": 18,
-"age": "2w",
-"last": "2027-01-01T13:48:46+00:00",
+"age": "3w",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -52480,7 +52496,7 @@
 "category": "Technology",
 "files": 5,
 "detail_at": "2026-12-31T13:17:06+00:00",
-"paid_24h": 85.0
+"paid_24h": 27.0
 },
 "778eff52-25a2-4ff2-a8d1-bb396ab645c9": {
 "first": "2026-12-31T13:17:06+00:00",
@@ -52495,6 +52511,10 @@
 ],
 [
 "2027-01-01T13:48:46+00:00",
+7300.0
+],
+[
+"2027-01-01T22:48:50+00:00",
 7300.0
 ]
 ],
@@ -52515,7 +52535,7 @@
 "budget": 13900.0,
 "clippers": 27,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -52541,7 +52561,7 @@
 "files": 1,
 "hidden_rules": 1,
 "detail_at": "2026-12-31T13:17:06+00:00",
-"paid_24h": 1600.0
+"paid_24h": 1500.0
 },
 "9303fff6-5e14-4e1e-8f70-aef4fb066675": {
 "first": "2026-12-31T22:43:09+00:00",
@@ -52553,6 +52573,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 602.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+671.0
 ]
 ],
 "id": "9303fff6-5e14-4e1e-8f70-aef4fb066675",
@@ -52566,11 +52590,11 @@
 "pool": false,
 "rate": 1.25,
 "rate_max": 1.25,
-"spent": 602.0,
+"spent": 671.0,
 "budget": 1000.0,
 "clippers": 18,
-"age": "2d",
-"last": "2027-01-01T13:48:46+00:00",
+"age": "3d",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -52586,7 +52610,7 @@
 "files": 3,
 "hidden_rules": 2,
 "detail_at": "2026-12-31T22:43:09+00:00",
-"paid_24h": 201.0
+"paid_24h": 270.0
 },
 "edd1667e-1c99-44c8-8fee-def048118da9": {
 "first": "2026-12-31T22:43:09+00:00",
@@ -52598,6 +52622,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 506.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+562.0
 ]
 ],
 "id": "edd1667e-1c99-44c8-8fee-def048118da9",
@@ -52615,11 +52643,11 @@
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 506.0,
+"spent": 562.0,
 "budget": 1000.0,
 "clippers": 16,
-"age": "6d",
-"last": "2027-01-01T13:48:46+00:00",
+"age": "1w",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -52655,7 +52683,7 @@
 "files": 8,
 "hidden_rules": 1,
 "detail_at": "2026-12-31T22:43:09+00:00",
-"paid_24h": 19.0
+"paid_24h": 75.0
 },
 "f912d8c8-5fed-4ef2-8b36-74714f93fc56": {
 "first": "2027-01-01T13:48:46+00:00",
@@ -52727,6 +52755,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 297700.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+298000.0
 ]
 ],
 "id": "52a937dd-2e14-4e4b-8eaf-971ac5921208",
@@ -52736,16 +52768,17 @@
 "verified": true,
 "platforms": [
 "tiktok",
-"instagram"
+"instagram",
+"youtube"
 ],
 "pool": false,
 "rate": 1.0,
 "rate_max": 1.0,
-"spent": 297700.0,
+"spent": 298000.0,
 "budget": 301400.0,
 "clippers": 4700,
 "age": "2mo",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "tiktok": {
@@ -52766,7 +52799,7 @@
 "files": 1,
 "hidden_rules": 1,
 "detail_at": "2027-01-01T13:48:46+00:00",
-"paid_24h": 0
+"paid_24h": 300.0
 },
 "f03dccbe-50f9-4141-b929-b85126f02a22": {
 "first": "2027-01-01T13:48:46+00:00",
@@ -52774,6 +52807,10 @@
 [
 "2027-01-01T13:48:46+00:00",
 867.0
+],
+[
+"2027-01-01T22:48:50+00:00",
+902.0
 ]
 ],
 "id": "f03dccbe-50f9-4141-b929-b85126f02a22",
@@ -52787,11 +52824,11 @@
 "pool": false,
 "rate": 2.0,
 "rate_max": 2.0,
-"spent": 867.0,
+"spent": 902.0,
 "budget": 2500.0,
 "clippers": 20,
 "age": "1w",
-"last": "2027-01-01T13:48:46+00:00",
+"last": "2027-01-01T22:48:50+00:00",
 "brief": [],
 "platform_rates": {
 "x": {
@@ -52806,6 +52843,121 @@
 "category": "Technology",
 "files": 3,
 "detail_at": "2027-01-01T13:48:46+00:00",
+"paid_24h": 35.0
+},
+"d45013ea-0509-460e-a63c-b6ea949e5c26": {
+"first": "2027-01-01T22:48:50+00:00",
+"hist": [
+[
+"2027-01-01T22:48:50+00:00",
+384.0
+]
+],
+"id": "d45013ea-0509-460e-a63c-b6ea949e5c26",
+"url": "https://contentrewards.com/c/campaigns/d45013ea-0509-460e-a63c-b6ea949e5c26",
+"title": "Lighthouse App",
+"brand": "Milkneck",
+"verified": false,
+"platforms": [
+"tiktok",
+"instagram",
+"youtube",
+"facebook"
+],
+"pool": false,
+"rate": 1.0,
+"rate_max": 1.0,
+"spent": 384.0,
+"budget": 10000.0,
+"clippers": 48,
+"age": "2w",
+"last": "2027-01-01T22:48:50+00:00",
+"brief": [],
+"platform_rates": {
+"tiktok": {
+"rate": 1.0,
+"min_payout": 1.0,
+"max_payout": 100.0
+},
+"instagram": {
+"rate": 1.0,
+"min_payout": 1.0,
+"max_payout": 100.0
+},
+"youtube": {
+"rate": 1.0,
+"min_payout": 1.0,
+"max_payout": 100.0
+},
+"facebook": {
+"rate": 1.0,
+"min_payout": 1.0,
+"max_payout": 100.0
+}
+},
+"description": "Milkneck campaign on TikTok, Instagram, YouTube, Facebook. Accepting clips. $1.00 per 1,000 views.",
+"status": "Accepting clips",
+"launched": "2 weeks ago",
+"category": "Faith & Spirituality",
+"files": 2,
+"hidden_rules": 1,
+"detail_at": "2027-01-01T22:48:50+00:00",
+"paid_24h": 0
+},
+"36fcb21f-b84c-439f-94dd-cb9cd4ca8853": {
+"first": "2027-01-01T22:48:50+00:00",
+"hist": [
+[
+"2027-01-01T22:48:50+00:00",
+1500.0
+]
+],
+"id": "36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
+"url": "https://contentrewards.com/c/campaigns/36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
+"title": "SEGA - Persona 4 Revival TGA Orchestra Clipping",
+"brand": "Clipping Culture",
+"verified": true,
+"platforms": [
+"tiktok",
+"instagram",
+"youtube"
+],
+"pool": false,
+"rate": 2.5,
+"rate_max": 2.5,
+"spent": 1548.0,
+"budget": 12000.0,
+"clippers": 60,
+"age": "3w",
+"last": "2027-01-01T22:48:50+00:00",
+"brief": [],
+"platform_rates": {
+"tiktok": {
+"rate": 2.5,
+"up_to": true,
+"min_payout": 2.5,
+"max_payout": 600.0
+},
+"instagram": {
+"rate": 1.85,
+"up_to": true,
+"min_payout": 1.85,
+"max_payout": 600.0
+},
+"youtube": {
+"rate": 2.5,
+"up_to": true,
+"min_payout": 2.5,
+"max_payout": 600.0
+}
+},
+"description": "Clipping Culture campaign on TikTok, Instagram, YouTube. Accepting clips. Up to $2.50 per 1,000 views; varies by audience country.",
+"status": "Accepting clips",
+"launched": "3 weeks ago",
+"category": "Entertainment",
+"files": 2,
+"hidden_rules": 2,
+"detail_at": "2027-01-01T22:48:50+00:00",
 "paid_24h": 0
 }
 }
