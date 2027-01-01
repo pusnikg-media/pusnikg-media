@@ -1,18 +1,31 @@
 {
- "at": "2027-01-01T13:12:55+00:00",
+ "at": "2027-01-01T21:52:17+00:00",
  "errors": [
-  "reddit r/LivestreamFail: HTTP 429",
+  "reddit r/LivestreamFail: HTTP 404",
   "reddit r/GTA6: HTTP 404",
-  "reddit r/GTA: HTTP 404"
+  "reddit r/GTA: HTTP 429"
  ],
  "items": [
+  {
+   "src": "news",
+   "area": "gaming",
+   "site": "Insider Gaming",
+   "title": "How To Find Nudist Yachts In GTA 6—Topless Party Boat Location",
+   "page": "https://insider-gaming.com/nudist-yachts-gta-6-topless-party-boat/",
+   "age_h": 5.9,
+   "id": "n:how-to-find-nudist-yachts-in-gta-6-topless-party-boat-locati",
+   "sites": [
+    "Insider Gaming"
+   ],
+   "new": true
+  },
   {
    "src": "news",
    "area": "gaming",
    "site": "Kotaku",
    "title": "GTA 6‘s Podcasts Are A Nightmare, And I Need More Of Them",
    "page": "https://kotaku.com/gta-6s-podcasts-are-a-nightmare-and-i-need-more-of-them-2001014879",
-   "age_h": 19.2,
+   "age_h": 27.9,
    "id": "n:gta-6-s-podcasts-are-a-nightmare-and-i-need-more-of-them",
    "sites": [
     "Kotaku"
@@ -25,99 +38,8 @@
    "site": "Eurogamer",
    "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
    "page": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
-   "age_h": 19.8,
+   "age_h": 28.5,
    "id": "n:gta-6-has-sold-over-65-million-copies-according-to-new-analy",
-   "sites": [
-    "Eurogamer"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "Why GTA 6 Players Believe Rockstar Will Soon Add an Options Toggle to Reduce the Vignette Effect",
-   "page": "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
-   "age_h": 21.6,
-   "id": "n:why-gta-6-players-believe-rockstar-will-soon-add-an-options-",
-   "sites": [
-    "IGN"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "My Friend Died Before GTA 6. Now I’m Playing for Both of Us",
-   "page": "https://www.ign.com/articles/my-friend-died-before-gta-6-now-im-playing-for-both-of-us",
-   "age_h": 22.2,
-   "id": "n:my-friend-died-before-gta-6-now-i-m-playing-for-both-of-us",
-   "sites": [
-    "IGN"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "Year In Review: Did GTA 6 Live Up To The Hype?",
-   "page": "https://insider-gaming.com/year-in-review-did-gta-6-live-up-to-the-hype/",
-   "age_h": 23.2,
-   "id": "n:year-in-review-did-gta-6-live-up-to-the-hype-",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Insider Gaming",
-   "title": "How To Find Nudist Rooftop Bar In GTA 6—Calique Bar Location",
-   "page": "https://insider-gaming.com/nudist-rooftop-bar-gta-6-calique-bar-location/",
-   "age_h": 25.2,
-   "id": "n:how-to-find-nudist-rooftop-bar-in-gta-6-calique-bar-location",
-   "sites": [
-    "Insider Gaming"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Eurogamer",
-   "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
-   "page": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
-   "age_h": 25.7,
-   "id": "n:gta-6-is-eurogamer-s-game-of-the-year-2026-five-developers-f",
-   "sites": [
-    "Eurogamer"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "IGN",
-   "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
-   "page": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
-   "age_h": 26.2,
-   "id": "n:gta-6-kordell-actor-michael-jai-white-clarifies-comments-aft",
-   "sites": [
-    "IGN"
-   ],
-   "new": false
-  },
-  {
-   "src": "news",
-   "area": "gaming",
-   "site": "Eurogamer",
-   "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
-   "page": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
-   "age_h": 27.2,
-   "id": "n:we-cannot-allow-grand-theft-auto-6-to-be-the-last-game-of-it",
    "sites": [
     "Eurogamer"
    ],
