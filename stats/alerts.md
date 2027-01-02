@@ -1,6 +1,6 @@
-# Alarme – Stand 02.01.2027 13:23 (Europe/Berlin)
+# Alarme – Stand 02.01.2027 13:39 (Europe/Berlin)
 
-stand_utc: 2027-01-02T12:23:21Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
+stand_utc: 2027-01-02T12:39:11Z  (älter als ca. 15 h = Wächter tot, Alarmliste nicht vertrauen)
 
 Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene Probleme. Gelöstes verschwindet von selbst.
 
@@ -8,6 +8,7 @@ Vom Wächter (3× täglich: 06:47, 12:37, 20:47 Berlin, 0 Credits). Nur offene P
 - trends/latest.json: reddit r/LivestreamFail: HTTP 429; reddit r/GTA6: HTTP 429; reddit r/GTA: HTTP 404
 
 ## Action fehlgeschlagen oder lange nicht gelaufen
+- Action 'render': letzter erfolgreicher Lauf vor 3 h (erlaubt 3 h).
 - Action 'clipfabrik': letzter erfolgreicher Lauf vor 6 h (erlaubt 6 h).
 
 ## Repo wächst zu stark
